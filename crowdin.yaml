@@ -1,6 +1,7 @@
 files:
   - source: "**/*.md"
     ignore:
+      - contributing.md
       - README.md
       - unused.md
       - translated/**/*

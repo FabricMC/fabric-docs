@@ -126,6 +126,10 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
       from: /^([0-9.]+[/])?develop[/]porting[/]mappings(?=[/]|$)/,
       dest: "1.21.11/develop/porting/mappings",
     },
+    {
+      from: /contributing(?=[/]|$)/,
+      dest: "translations",
+    }
   ];
 
   const oldPath = decodeURIComponent(context.pathname)
