@@ -129,7 +129,7 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     {
       from: /contributing(?=[/]|$)/,
       dest: "translations",
-    }
+    },
   ];
 
   const oldPath = decodeURIComponent(context.pathname)
