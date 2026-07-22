@@ -117,9 +117,10 @@ fs.writeFileSync("./reference/latest/src/main/resources/fabric.mod.json", newFMJ
 console.log(`Migrating content to 'versions/${oldVersion}/'...`);
 for (const file of tinyglobby.globSync("**/*.md", {
   ignore: [
-    "**/contributing.md",
+    "contributing.md",
     "README.md",
     "unused.md",
+    "translated/*/translations.md",
     "versions/**/*",
     "+([0-9.])/**/*",
     "node_modules/**/*",
