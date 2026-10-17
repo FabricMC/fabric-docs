@@ -2,7 +2,7 @@
 # for GitHub
 TIP: "Read this on the website: https://docs.fabricmc.net/contributing"
 
-#region frontmatter_mandatory
+# #region frontmatter_mandatory
 # Page title.
 # Should be short, in title case, and uniform with other pages.
 # Should not contain class names or other obscure technical terms.
@@ -25,9 +25,9 @@ authors:
   - its-miroma
   - modmuss50
   - notlin4
-#endregion frontmatter_mandatory
+# #endregion frontmatter_mandatory
 
-#region frontmatter_optional
+# #region frontmatter_optional
 # Authors of the page who don't have a GitHub account.
 # Alphabetical list of contributors not associated to a GitHub account.
 # Oftentimes, this is a result of migrating an article from the Fabric Wiki.
@@ -50,7 +50,7 @@ files:
   - "@/reference/latest/build.gradle"
 
 # Files to be excluded from references.
-# When a list, can be used to ignore some automatically detected files.
+# When a list, can be used to exclude files that were detected automatically.
 # When set to `true`, disables the "Files Referenced" section entirely.
 filesExclude: true
 
@@ -58,7 +58,7 @@ filesExclude: true
 # https://vitepress.dev/reference/frontmatter-config
 # For example:
 editLink: false
-#endregion frontmatter_optional
+# #endregion frontmatter_optional
 ---
 
 <!-- markdownlint-configure-file { MD033: { allowed_elements: [ChoiceComponent, DownloadEntry, Icon, script, style, VideoPlayer, VPLink] } } -->
@@ -66,7 +66,7 @@ editLink: false
 <script setup lang="ts">
 import { Icon } from "@iconify/vue";
 import { useData } from "vitepress";
-import VPLink from "vitepress/dist/client/theme-default/components/VPLink.vue";
+import { VPLink } from "vitepress/theme";
 import { computed } from "vue";
 
 const data = useData();
@@ -87,7 +87,7 @@ The website uses [VitePress](https://vitepress.dev/), a static site generator th
 
 The standout feature of the Docs is that the code is placed in a [reference mod called `ExampleMod`](https://github.com/FabricMC/fabric-docs/tree/main/reference/latest), which is built on every commit to ensure the code is correct.
 
-We also support translating the Docs to other languages, and that happens on [Crowdin](https://crowdin.com/project/fabricmc). New translations may take up to a week or more to appear on the website.
+We also support [translating the Docs to other languages](#label-i18n-l10n) via [Crowdin](https://crowdin.com/project/fabricmc). New translations may take up to a week or more to appear on the website.
 
 When a new version of Minecraft is released, the old documentation is frozen in place and archived to be accessible through the version dropdown in the nav bar above. Old versions are usually set in stone, and new changes to the latest version are rarely backported.
 
@@ -108,13 +108,13 @@ Remember that many readers will discover pages through search engines rather tha
 
 ## How Can I Contribute? {#how-to}
 
-There are many ways you can contribute to the Fabric Docs: adding new pages, correcting information, fixing typos, translating to other languages, and much more...
+There are many ways you can contribute to the Docs: adding new pages, correcting information, fixing typos, translating to other languages, and much more...
 
-::: warning IMPORTANT
+::: important
 
 By contributing to any Fabric-owned repository, you acknowledge and agree to the [Fabric Code of Conduct](https://github.com/FabricMC/community/blob/main/CODE_OF_CONDUCT.md).
 
-By contributing to the Fabric Docs, you agree to release your pages and code under the [CC-BY-NC-SA 4.0 license adopted by Fabric Docs](https://github.com/FabricMC/fabric-docs/blob/main/LICENSE).
+By contributing to the Fabric Docs, you agree to release your pages and code under the [CC-BY-NC-SA 4.0 license](https://github.com/FabricMC/fabric-docs/blob/main/LICENSE).
 
 :::
 
@@ -160,12 +160,12 @@ Contributions follow the [GitHub flow](https://docs.github.com/en/get-started/us
 
 When creating a new page, you should do the following:
 
-- Add an entry to the sidebar in `.vitepress/sidebars/<sidebar>.ts`, and a translation key to `sidebar_translations.json`
+- Add an entry to the sidebar in `.vitepress/sidebars/[sidebar].ts`, and a translation to `sidebar_translations.json`
 - Consider opening a draft PR early in the writing instead of waiting for full completion, so you can get initial feedback and automatic CI checks
 - Follow the [style guidelines](#style), including but not limited to:
   - Adding proper credits to [`authors` in the frontmatter](#frontmatter), as GitHub usernames
   - Embedding code in the [`ExampleMod`](#develop), and referencing it with [snippets](#snippets)
-  - Format your code so it can [pass CI](#ci)
+  - Formatting your changes so they [pass CI](#ci)
 - Respect the licenses, especially if referencing other people's code
 - You might want to [work on the project locally](#local) to preview and test the pages and the code
 
@@ -206,17 +206,18 @@ The Docs contain two kinds of pages: player-oriented how-tos, and development-ai
 
 Pages for players are under `/players`. They must be simple to follow, and must take into account all three operating systems where relevant: Windows, macOS, and Linux. These pages will be reviewed with greater scrutiny because of how many people will come across them. Relevant paths:
 
-- `.vitepress/sidebars/player.ts`: the common sidebar for player pages
-- `sidebar_translations.json`, keys prefixed with `player.`: titles of the pages as seen in the sidebar
-- `public/assets/players/`: [assets](#assets) related to player pages, such as images, log files...
+- `.vitepress/sidebars/player.ts`: the sidebar common to all player pages
+- `sidebar_translations.json`, keys prefixed with `/players/`: titles of the pages as seen in the sidebar
+- `public/assets/players/`: [assets](#assets) related to player pages, such as screenshots, log files...
 
 ### Developer Pages {#develop}
 
 Pages for developers are under `/develop`. These have a greater scope: some are guides, and some are references. Relevant paths:
 
-- `.vitepress/sidebars/develop.ts`: the common sidebar for developer pages
-- `sidebar_translations.json`, keys prefixed with `develop.`: titles of the pages as seen in the sidebar
+- `.vitepress/sidebars/develop.ts`: the sidebar common to all developer pages
+- `sidebar_translations.json`, keys prefixed with `/develop/`: titles of the pages as seen in the sidebar
 - `public/assets/develop/`: [assets](#assets) related to developer pages, such as images, video clips...
+- `public/download/develop/`: downloadable assets related to developer pages
 - `reference/latest/`: `ExampleMod` containing the source code that will be [embedded in the pages](#snippets)
 
 ### Framework {#framework}
@@ -224,27 +225,32 @@ Pages for developers are under `/develop`. These have a greater scope: some are 
 You will also find the VitePress framework configuration under `.vitepress`. In there you'll find:
 
 - `config/`: contains general VitePress configuration (`index.ts`), localization setup (`i18n.ts`), and head transformations for SEO and redirects (`head.ts`)
-- `plugins/`: contains Vite plugins that should be used when retrieving data from files or transforming them _before_ the build
+- `plugins/`: contains Vite and markdown-it plugins that transform files before the build
+- `scripts/`: contains scripts that should be executed with `pnpm run [script]`
+  - `build`: builds the versions one-by-one, then merges them together
+  - `bump`: used when a new version of Minecraft is released; archives the current version and initiates a migration to the new one
 - `sidebars/`: contains sidebar configuration, as mentioned earlier
-- `theme/`: contains the theme configuration, and in particular it holds [custom components](#components) under `components/`
-- `bump.ts`: is used when a new version of Minecraft is released; archives the current version and initiates a migration to the new one
+- `theme/`: contains the theme configuration; in particular, it holds [custom components](#components) under `components/`
+- `constants.ts`: common constants used by the VitePress configuration. Cannot be accessed under `theme/`!
 - `../website_translations.json`: contains translations of the UI elements on the website
 
 ### Other Files {#no-chewing}
 
 Then, there are two other subsystems that shouldn't normally be touched manually:
 
-- `translated/`: contains the pages translated by contributors on [Crowdin](https://crowdin.com/project/fabricmc)
+- `translated/`: contains the pages [translated by contributors](#label-i18n-l10n)
 - `versions/`, `.vitepress/sidebars/versioned`, `reference/*.*/`: contain an archive of the documentation for older versions
 
 ### Linting {#ci}
 
 Finally, an intricate combination of CI and linting tools does a general check of the files to ensure formal correctness and uniform styling:
 
-- [`markdownlint`](https://github.com/DavidAnson/markdownlint) is configured to finely control the Markdown pages, even with some custom rules
-- [`prettier`](https://prettier.io/) is an opinionated code formatter that will take care of TypeScript, Vue, JSON, and other file types
-- [`checkstyle`](https://checkstyle.sourceforge.io/) is a tool that requires Java code to adhere to one same coding standard, defined in `reference/checkstyle.xml`. Checkstyle cannot fix issues automatically
-- [`spotless`](https://github.com/diffplug/spotless) is a tool that automatically applies fixes for some common formatting errors
+- `.github/workflows/format.yaml` runs multiple formatting tools to ensure consistency and correctness. This repo makes use of the following tools:
+  - [`markdownlint`](https://github.com/DavidAnson/markdownlint): a configurable linter for the Markdown pages
+  - [`prettier`](https://prettier.io/): an opinionated code formatter for TypeScript, Vue, JSON, and other file types
+  - [`stylelint`](https://stylelint.io/): a CSS linter that enforces modern, baseline conventions
+  - [`checkstyle`](https://checkstyle.sourceforge.io/): a tool that requires Java code to adhere to one same coding standard. Checkstyle cannot fix issues automatically
+  - [`spotless`](https://github.com/diffplug/spotless): a tool that automatically applies fixes for some common formatting errors
 - `.github/workflows/build.yaml` will run for every PR, and it will ensure that:
   - The mod and the pages build correctly
   - The mod passes tests
@@ -252,7 +258,7 @@ Finally, an intricate combination of CI and linting tools does a general check o
 
 ### Deployment {#deploy}
 
-The main website is hosted on [GitHub Pages](https://pages.github.com/), but PR previews are managed via [Netlify](https://www.netlify.com/). PR previews only render pages for the latest version.
+The main website is hosted on [GitHub Pages](https://pages.github.com/), but PR previews are managed via [Netlify](https://docs.netlify.com/deploy/deploy-types/deploy-previews/). PR previews only render pages for the latest version.
 
 ### Local Setup {#local}
 
@@ -261,8 +267,8 @@ If you want to preview your work locally before opening a PR, you can set up a c
 Assuming you've already [forked the repository](#label-new-content), you can clone your fork on your system:
 
 ```sh
-# Replace [YOUR-USERNAME] with your GitHub username
-git clone https://github.com/[YOUR-USERNAME]/fabric-docs.git
+# Replace [username] with your GitHub username
+git clone https://github.com/[username]/fabric-docs.git
 ```
 
 The first time you need to install the NPM dependencies:
@@ -274,7 +280,7 @@ pnpm install
 Now, when working on the pages, you can spin up a development environment, which supports hot-reload:
 
 ```sh
-pnpm dev
+pnpm run dev
 # Open the preview in your browser: http://fabric-docs.localhost:5173/
 ```
 
@@ -282,7 +288,7 @@ To work on the [`ExampleMod`](#develop), you'll need to [have a JDK installed](.
 
 Open the `reference` folder in your IDE, and place your code in the `latest` submodule.
 
-Regarding tasks, the [instructions for running the build task](./develop/getting-started/building-a-mod) will apply for any other task. The most commonly used ones include:
+To run tasks, you can follow the same steps as [running the build task](./develop/getting-started/building-a-mod). The most commonly used ones include:
 
 - `build`: Build the mod
 - `runDatagen`: Regenerate data files
@@ -349,9 +355,9 @@ Each page must start with a YAML frontmatter, which contains metadata related to
 
 ::: code-group
 
-<<< ./contributing.md#frontmatter-mandatory{yaml} [Mandatory]
+<<< ./contributing.md#frontmatter_mandatory{yaml} [Mandatory]
 
-<<< ./contributing.md#frontmatter-optional{yaml} [Advanced]
+<<< ./contributing.md#frontmatter_optional{yaml} [Advanced]
 
 :::
 
@@ -359,7 +365,7 @@ Each page must start with a YAML frontmatter, which contains metadata related to
 
 A documentation website works best when its pages are interconnected, which is why you should consider linking pages together.
 
-However, the versioning and localization systems require you to use **relative links** when referencing other pages. You should also not add the file extension to internal links either.
+Because of the [versioning and localization systems](#no-chewing) that are in place, you must use **relative links** when referencing other pages. You should also not add the file extension to internal links either.
 
 When linking to external websites, consider whether that resource is relevant enough to be added to the [`resources` section of the frontmatter](#frontmatter).
 
@@ -377,21 +383,101 @@ When linking to the image in the page, you should add [proper alternative text](
 
 ### Containers {#containers}
 
-VitePress supports [five custom containers](https://vitepress.dev/guide/markdown#custom-containers): `info`, `tip`, `warning`, `danger`, and the collapsible `details`. These stand out on the page because they have a different background color.
+The Docs support the following [custom containers](https://vitepress.dev/guide/markdown#custom-containers):
 
-::: tip
+:::: tabs
 
-Less is more. Containers are very colorful, so they must be used sparingly.
+== Info
 
-Readers might focus on the containers more than the surrounding text. Use them only when you need to highlight something important.
+::: info
+
+<!-- @include:./contributing.md#less_is_more -->
 
 :::
 
-We usually avoid custom titles for containers; the only ones allowed are:
+== Prerequisites
 
-- `::: info PREREQUISITES`
-- `::: warning IMPORTANT`
-- `::: details`, which must have a title
+::: prerequisites
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+Prerequisites containers should appear at the beginning of a page, or right under a heading.
+
+== Note
+
+::: note
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+== Tip
+
+::: tip
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+== Important
+
+::: important
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+== Caution
+
+::: caution
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+== Warning
+
+::: warning
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+== Danger
+
+::: danger
+
+<!-- @include:./contributing.md#less_is_more -->
+
+:::
+
+== Details
+
+<!-- #region container -->
+
+::: details Less is more
+
+<!-- #region less_is_more -->
+
+Containers are very colorful, so they must be used sparingly.
+
+Readers might focus on the containers more than the surrounding text. Use them only when you need to highlight something important.
+
+<!-- #endregion less_is_more -->
+
+:::
+
+<!-- #endregion container -->
+
+Details containers must have a summary. Click on the summary to expand the container.
+
+::::
+
+Custom containers use the following syntax:
+
+<<< ./contributing.md#container
 
 ### Code Snippets {#snippets}
 
@@ -456,6 +542,8 @@ Sometimes you might want to highlight specific lines in the code. To do this, yo
 
 == Preview
 
+<!-- #region highlight -->
+
 Here are some of the possible highlights in code blocks:
 
 ```ts
@@ -468,27 +556,17 @@ const var4 = 4; // [!code warning]
 const var5 = 5; // [!code error]
 ```
 
+<!-- #endregion highlight -->
+
 == Markdown
 
-Here are some of the possible highlights in code blocks:
-
-````md
-```ts
-const var1 = 1; // [!code highlight]  // [!code highlight]
-
-const var2 = 2; // [!code --]         // [!code --]
-const var3 = 3; // [!code ++]         // [!code ++]
-
-const var4 = 4; // [!code warning]    // [!code warning]
-const var5 = 5; // [!code error]      // [!code error]
-```
-````
+<<< ./contributing.md#highlight{text}
 
 :::
 
 ### Tabs {#tabs}
 
-You can add a `::: tabs` component, implemented by [`vitepress-plugin-tabs`](https://vitepress-plugins.sapphi.red/tabs/#syntax), like such:
+You can add a `::: tabs` component, implemented by [`vitepress-plugin-tabs`](https://vitepress-plugins.sapphi.red/tabs/), like such:
 
 :::: tabs
 
@@ -524,6 +602,8 @@ Follow these instructions to install Fabric:
 
 ### Code Groups {#code-groups}
 
+<!-- TODO: consider using `::: tabs variant:code` -->
+
 [Code groups](https://vitepress.dev/guide/markdown#code-groups) are very similar to tabs, but they should be used when the tabs only contain a code block:
 
 :::: tabs
@@ -550,13 +630,15 @@ You may run this command in your project's root to build your mod:
 
 == Markdown
 
-<<< ./contributing.md#code-group
+<<< ./contributing.md#code_group
 
 ::::
 
 ### Custom Components {#components}
 
-Fabric Docs has implemented some custom components that you might need to import within your page. These are available under `.vitepress/theme/components/`. Here are the most important ones:
+<!-- TODO: all of these are deprecated. Mention ![]() syntax for DownloadEntry and VideoPlayer -->
+
+The Docs support some custom components that you might want to use within your page. These are available under `.vitepress/theme/components/`. Here are the most important ones:
 
 #### `ChoiceComponent` {#choice}
 

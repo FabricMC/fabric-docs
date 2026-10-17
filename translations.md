@@ -15,7 +15,7 @@ editLink: false
 <script setup lang="ts">
 import { Icon } from "@iconify/vue";
 import { useData } from "vitepress";
-import VPLink from "vitepress/dist/client/theme-default/components/VPLink.vue";
+import { VPLink } from "vitepress/theme";
 import { computed } from "vue";
 
 const data = useData();
@@ -113,7 +113,7 @@ Find the file you want to translate, suggest translations for **all its sentence
 
 - **Q: Which files should be prioritized?**
 
-  A: Follow the priority indicators on Crowdin. In particular, you'll need to translate the home page for the language to appear on the website.
+  A: Follow the priority indicators on Crowdin. In particular, you'll need to translate the home page and the website translations for the language to appear on the website.
 
 - **Q: I cannot find my language on Crowdin.**
 
