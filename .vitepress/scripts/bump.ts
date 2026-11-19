@@ -38,7 +38,7 @@ console.log(`Current version: 'Minecraft ${oldVersion}'`);
 const launcherMetaUrl = "https://piston-meta.mojang.com/mc/game/version_manifest.json";
 const releaseVersions = ((await (await fetch(launcherMetaUrl)).json()).versions as any[])
   .filter((v) => v.type === "release")
-  .map<string>((v) => v.id);
+  .map((v) => v.id as string);
 const newVersion = process.argv[2]?.replace(/[.]0$/, "") || releaseVersions[0];
 if (!releaseVersions.includes(newVersion)) {
   throw new Error(`'${newVersion}' is not a stable Minecraft release!`);
@@ -131,6 +131,8 @@ for (const file of tinyglobby.globSync("**/*.md", {
 })) {
   fs.cpSync(`./${file}`, `./versions/${oldVersion}/${file}`);
 }
+
+// TODO: update the porting article automatically
 
 if (fs.existsSync(`./${newVersion}/`)) {
   console.log(`Moving in files from '${newVersion}/'...`);
