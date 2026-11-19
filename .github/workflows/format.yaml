@@ -3,7 +3,6 @@ name: Format
 on:
   pull_request:
     paths-ignore:
-      - .vitepress/sidebars/versioned/**
       - reference/*.*/**
       - reference/latest/src/main/generated/**
       - translated/**
