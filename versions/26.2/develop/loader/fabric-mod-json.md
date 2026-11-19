@@ -203,7 +203,7 @@ If you're not using Java, you should consult the language adapter's documentatio
 
 ### Provides {#provides}
 
-- **`provides`**： An array of mod IDs that will be aliases for the mod. Fabric Loader will treat these IDs as if the respective mods exist. If any other mod uses one of them, it will not be loaded.
+- **`provides`**: An array of mod IDs that will be aliases for the mod. Fabric Loader will treat these IDs as if the respective mods exist. If any other mod uses one of them, it will not be loaded.
 
 ```json
 "provides": [
