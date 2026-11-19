@@ -1,6 +1,6 @@
-import type { SidebarItem } from "../types.d.ts";
+import type { Sidebar } from "../types.d.ts";
 
-export const PLAYERS_SIDEBAR: SidebarItem = {
+export default {
   base: "/players",
   link: "/",
   items: [
@@ -21,4 +21,4 @@ export const PLAYERS_SIDEBAR: SidebarItem = {
     },
     "/faq",
   ],
-};
+} satisfies Sidebar;
