@@ -99,10 +99,6 @@ if (git("switch", "--force-create", newBranch, "main").status !== 0) {
   throw new Error(`Couldn't create branch '${newBranch}'!`);
 }
 
-// Must be imported after the branch was created
-const { LOCALES } = await import("../constants.ts");
-const { getSidebar } = await import("../config/i18n.ts");
-
 console.log(`Migrating ExampleMod to 'reference/${oldVersion}/'...`);
 fs.cpSync("./reference/latest", `./reference/${oldVersion}`, { recursive: true });
 
@@ -140,14 +136,6 @@ if (fs.existsSync(`./${newVersion}/`)) {
     fs.cpSync(`./${newVersion}/${file}`, `./${file}`);
   }
   fs.rmSync(`./${newVersion}`, { recursive: true });
-}
-
-console.log(`Creating sidebars at '.vitepress/sidebars/versioned/${oldVersion}.json'...`);
-for (const l of LOCALES) {
-  fs.writeFileSync(
-    `./.vitepress/sidebars/versioned/${oldVersion}${l === "en_us" ? "" : `-${l}`}.json`,
-    JSON.stringify(getSidebar(l), null, 2)
-  );
 }
 
 console.log("Updating links in content...");

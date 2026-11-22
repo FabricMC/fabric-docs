@@ -47,7 +47,10 @@ export default defineVersionedConfig(
     // Allow builds with incomplete translations
     ignoreDeadLinks: [
       (link, filePath) => {
-        if (link.startsWith("/assets/")) return true;
+        const maybeVersion = link.split("/").filter((c) => !["", ".", ".."].includes(c))[0];
+        if (link.startsWith("/assets/") || EXCLUDED_OLD_VERSIONS.includes(maybeVersion)) {
+          return true;
+        }
 
         const split = path.relative(AT, filePath).split("/");
         if (split[0] === "versions") {
@@ -144,24 +147,7 @@ export default defineVersionedConfig(
     versioning: {
       latestVersion: LATEST_VERSION,
       rewrites: { localePrefix: "translated" },
-      sidebars: {
-        sidebarContentProcessor: (s) =>
-          Object.fromEntries(
-            Object.entries(s).map(([k, v]) => [
-              (() => {
-                const split = k.split("/").filter(Boolean);
-                if (split[0] === split[2]) {
-                  split.splice(2, 1);
-                }
-
-                return `/${split.join("/")}/`;
-              })(),
-              v,
-            ])
-          ),
-        sidebarUrlProcessor: (url, version) =>
-          url.startsWith("/") ? `/${version}${/^[/].._..[/]/.test(url) ? url.slice(6) : url}` : url,
-      },
+      sidebars: false,
     },
 
     vite: {

@@ -1,6 +1,6 @@
-import type { SidebarItem } from "../types.d.ts";
+import type { Sidebar } from "../types.d.ts";
 
-export const DEVELOP_SIDEBAR: SidebarItem = {
+export default {
   base: "/develop",
   link: "/",
   items: [
@@ -286,5 +286,5 @@ export const DEVELOP_SIDEBAR: SidebarItem = {
         "/text-and-translations",
       ],
     },
-  ].map((i) => ({ collapsed: true, ...i }) as SidebarItem),
-};
+  ].map((i) => ({ collapsed: true, ...i })),
+} satisfies Sidebar;
