@@ -10,6 +10,7 @@ export default {
       base: "/develop/getting-started",
       items: [
         //
+        "/", // TODO: merge with /develop/
         "/creating-a-project",
         "/project-structure",
         "/setting-up",
@@ -232,24 +233,16 @@ export default {
           link: "/",
           items: [
             //
-            {
-              base: "/26.1/develop/porting",
-              link: "/fabric-api",
-            },
+            "/fabric-api",
           ],
         },
         {
-          link: "/mappings/",
+          base: "/develop/porting/mappings",
+          link: "/",
           items: [
             //
-            {
-              base: "/1.21.11/develop/porting/mappings",
-              link: "/loom",
-            },
-            {
-              base: "/1.21.11/develop/porting/mappings",
-              link: "/ravel",
-            },
+            "/loom",
+            "/ravel",
           ],
         },
       ],
