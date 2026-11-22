@@ -27,10 +27,10 @@ const getImageSrc = (author: Author) => {
 
   const url = new URL("https://wsrv.nl/");
   url.searchParams.set("af", "");
-  url.searchParams.set("w", "32");
-  url.searchParams.set("h", "32");
+  url.searchParams.set("w", "48");
+  url.searchParams.set("h", "48");
   url.searchParams.set("maxage", "7d");
-  url.searchParams.set("url", `https://github.com/${author.name}.png?size=32`);
+  url.searchParams.set("url", `https://github.com/${author.name}.png?size=48`);
   url.searchParams.set("default", "https://docs.fabricmc.net/assets/avatater.png");
 
   return url.toString();
