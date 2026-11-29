@@ -23,25 +23,21 @@ This guide covers how to add new painting variants with data generation and how 
 
 ## Setup {#setup}
 
-First, we will need to create two providers:
+First, we will need to create two providers: the painting variant provider, which will contain all of our painting variants, and the painting tag provider, which will contain all of our painting tags.
 
-::: tabs
-
-== Painting Variant Provider
+### Painting Variant Provider {#painting-variant-provider}
 
 We will be adding all of our painting variants here:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModPaintingVariantProvider.java#setup
 
-== Painting Tag Provider
+### Painting Tag Provider {#painting-tag-provider}
 
 We will be adding all of our painting tags here:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModPaintingTagProvider.java#setup
 
-:::
-
-Remember to add them all to your pack in your `DataGeneratorEntrypoint` within the `onInitializeDataGenerator` method.
+Remember to add them both to your pack in your `DataGeneratorEntrypoint` within the `onInitializeDataGenerator` method.
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModDataGenerator.java#datagen_painting_register
 
