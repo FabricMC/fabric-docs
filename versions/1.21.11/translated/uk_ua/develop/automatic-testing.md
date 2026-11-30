@@ -51,7 +51,7 @@ authors:
 
 @[code lang=java transcludeWith=:::automatic-testing:4](@/reference/1.21.11/src/test/java/com/example/docs/codec/BeanTypeTest.java)
 
-Щоб отримати пояснення того, що насправді робить цей код, перегляньте [кодеки](./codecs#registry-dispatch).
+Щоб отримати пояснення того, що насправді робить цей код, перегляньте [кодеки](./serialization/codecs#registry-dispatch).
 
 #### Налаштування реєстрів {#setting-up-registries}
 

@@ -58,7 +58,7 @@ Command<ServerCommandSource> command = context -> {
 명령어는 Fabric API에서 제공하는 `CommandRegistrationCallback` 을 통해 등록됩니다.
 
 :::info
-콜백을 등록하는 방법은 [이벤트](../events) 가이드를 참고하십시오.
+콜백을 등록하는 방법은 [이벤트](../events/) 가이드를 참고하십시오.
 :::
 
 이벤트는 모드 초기화 단계에 등록되어야 합니다.

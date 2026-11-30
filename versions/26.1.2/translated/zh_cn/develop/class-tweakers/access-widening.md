@@ -122,7 +122,7 @@ authors:
 
 ### mcsrc.dev {#mcsrc-dev}
 
-对于所有提供[未混淆 JAR](../porting/mappings/#whats-going-on-with-mappings) 的版本，也就是 1.21.11 及以上版本，[mcsrc](https://mcsrc.dev) 允许你在浏览器中反编译并浏览 Minecraft 源码，还可以将 Mixin、访问加宽器或访问转换器目标复制到剪贴板。
+对于所有提供[未混淆 JAR](../../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings) 的版本，也就是 1.21.11 及以上版本，[mcsrc](https://mcsrc.dev) 允许你在浏览器中反编译并浏览 Minecraft 源码，还可以将 Mixin、访问加宽器或访问转换器目标复制到剪贴板。
 
 若要复制访问加宽器条目，请先导航到你想要修改的类，然后右键点击目标以打开弹出菜单。
 

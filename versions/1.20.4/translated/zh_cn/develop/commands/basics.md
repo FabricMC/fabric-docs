@@ -59,7 +59,7 @@ Command<ServerCommandSource> command = context -> {
 可以通过 Fabric API 提供的 `CommandRegistrationCallback` 来注册命令 。
 
 :::info
-更多注册回调的信息，请查看 [事件](../events) 指南。
+更多注册回调的信息，请查看 [事件](../events/) 指南。
 :::
 
 该事件应该在您的 mod 的初始化程序中注册。
