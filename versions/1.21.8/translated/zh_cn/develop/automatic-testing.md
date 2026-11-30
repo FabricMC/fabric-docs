@@ -41,7 +41,7 @@ authors:
 
 另一个命名约定是有一个 `test` 包，例如 `src/test/java/com/example/docs/test/codec/BeanTypeTest.java`。 如果您使用 Java 模块，这可以避免使用相同包时可能出现的一些问题。
 
-创建测试类后，使用 <kbd>⌘/CTRL</kbd><kbd>N</kbd> 调出生成菜单。 选择测试并开始输入方法名称，通常以 `test` 开头。 完成时请按下 <kbd>ENTER</kbd> 键。 如需更多使用IDE的提示和技巧，见 [IDE提示与技巧](./ide-tips-and-tricks#code-generation)。
+创建测试类后，使用 <kbd>⌘/CTRL</kbd><kbd>N</kbd> 调出生成菜单。 选择测试并开始输入方法名称，通常以 `test` 开头。 完成时请按下 <kbd>ENTER</kbd> 键。 如需更多使用IDE的提示和技巧，见 [IDE提示与技巧](./getting-started/tips-and-tricks#code-generation)。
 
 ![正在生成一个测试方法](/assets/develop/misc/automatic-testing/unit_testing_01.png)
 
@@ -55,7 +55,7 @@ authors:
 
 @[code lang=java transcludeWith=:::automatic-testing:4](@/reference/1.21.8/src/test/java/com/example/docs/codec/BeanTypeTest.java)
 
-有关此代码实际作用的解释，请参阅 [Codecs](./codecs#registry-dispatch)。
+有关此代码实际作用的解释，请参阅 [Codecs](./serialization/codecs#registry-dispatch)。
 
 #### 设置注册表 {#setting-up-registries}
 

@@ -21,7 +21,7 @@ Dieses Dokumentation behandelt die Migration von **1.21.11** auf **26.1**. Wenn 
 
 ## Voraussetzungen {#prerequisites}
 
-Wenn dein Mod noch die Yarn-Mappings von Fabric verwendet, musst du zunächst [deinen Mod auf die offiziellen Mappings von Mojang migrieren](../../../develop/porting/mappings/), bevor du ihn auf die 26.1 portieren kannst.
+Wenn dein Mod noch die Yarn-Mappings von Fabric verwendet, musst du zunächst [deinen Mod auf die offiziellen Mappings von Mojang migrieren](../../../1.21.11/develop/porting/mappings/), bevor du ihn auf die 26.1 portieren kannst.
 
 Wenn du die IntelliJ IDEA verwendest, musst du sie ebenfalls auf die Version `2025.3` oder höher aktualisieren, um die vollständige Unterstützung für Java 25 zu erhalten.
 

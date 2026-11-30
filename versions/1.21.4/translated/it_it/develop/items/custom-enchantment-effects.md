@@ -17,7 +17,7 @@ Assicurati di controllare se gli effetti predefiniti di Minecraft soddisfano le 
 
 Inizia con la creazione di una cartella `enchantment`, e in essa crea una cartella `effect`. In questa creeremo il record `LightningEnchantmentEffect`.
 
-Poi possiamo creare un costruttore e fare override dei metodi dell'interfaccia `EnchantmentEntityEffect`. Creeremo anche una variabile `CODEC` per codificare e decodificare il nostro effetto; puoi leggere di più [riguardo ai Codec qui](../codecs).
+Poi possiamo creare un costruttore e fare override dei metodi dell'interfaccia `EnchantmentEntityEffect`. Creeremo anche una variabile `CODEC` per codificare e decodificare il nostro effetto; puoi leggere di più [riguardo ai Codec qui](../serialization/codecs).
 
 La maggior parte del nostro codice andrà nell'evento `apply()`, che viene chiamato quando i criteri perché il tuo incantesimo funzioni sono soddisfatti. Dopo di che configureremo questo `Effect` in modo che sia chiamato quando un'entità è colpita, ma per ora scriviamo codice semplice per colpire l'obiettivo con un fulmine.
 

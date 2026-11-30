@@ -41,7 +41,7 @@ authors:
 
 Інша угода про іменування полягає в наявності пакета `test`, наприклад `src/test/java/com/example/docs/test/codec/BeanTypeTest.java`. Це запобігає деяким проблемам, які можуть виникнути під час використання того самого пакета, якщо ви використовуєте модулі Java.
 
-Після створення тестового класу натисніть <kbd>⌘/CTRL</kbd><kbd>N</kbd>, щоб відкрити меню «Згенерувати». Виберіть Test і почніть вводити назву методу, зазвичай починаючи з `test`. Натисніть <kbd>ENTER</kbd>, коли закінчите. Щоб отримати додаткові поради та підказки щодо використання IDE, перегляньте [поради та підказки IDE](./ide-tips-and-tricks#code-generation).
+Після створення тестового класу натисніть <kbd>⌘/CTRL</kbd><kbd>N</kbd>, щоб відкрити меню «Згенерувати». Виберіть Test і почніть вводити назву методу, зазвичай починаючи з `test`. Натисніть <kbd>ENTER</kbd>, коли закінчите. Щоб отримати додаткові поради та підказки щодо використання IDE, перегляньте [поради та підказки IDE](./getting-started/tips-and-tricks#code-generation).
 
 ![Створення методу тестування](/assets/develop/misc/automatic-testing/unit_testing_01.png)
 
@@ -55,7 +55,7 @@ authors:
 
 @[code lang=java transcludeWith=:::automatic-testing:4](@/reference/1.21.4/src/test/java/com/example/docs/codec/BeanTypeTest.java)
 
-Щоб отримати пояснення того, що насправді робить цей код, перегляньте [кодеки](./codecs#registry-dispatch).
+Щоб отримати пояснення того, що насправді робить цей код, перегляньте [кодеки](./serialization/codecs#registry-dispatch).
 
 #### Налаштування реєстрів {#setting-up-registries}
 

@@ -99,7 +99,7 @@ authors-nogithub:
 
 ::: info
 
-要了解有关 codec 的更多信息，请参阅 [Codec](../codecs) 页面。
+要了解有关 codec 的更多信息，请参阅 [Codec](../serialization/codecs) 页面。
 
 :::
 

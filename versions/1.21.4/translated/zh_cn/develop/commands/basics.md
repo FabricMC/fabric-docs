@@ -61,7 +61,7 @@ Command<ServerCommandSource> command = context -> {
 可以通过 Fabric API 提供的 `CommandRegistrationCallback` 来注册命令 。
 
 :::info
-关于如何注册回调，请查看[事件](../events) 指南。
+关于如何注册回调，请查看[事件](../events/) 指南。
 :::
 
 该事件应要在你的模组的[入口点](./getting-started/project-structure#entrypoints)中注册。
