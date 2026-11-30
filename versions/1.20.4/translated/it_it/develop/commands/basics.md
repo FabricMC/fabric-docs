@@ -60,7 +60,7 @@ Command<ServerCommandSource> command = context -> {
 I comandi sono registrati all'interno del `CommandRegistrationCallback` fornito dall'API di Fabric.
 
 :::info
-Per informazioni su come registrare i callback, vedi per favore la guida [Eventi](../events).
+Per informazioni su come registrare i callback, vedi per favore la guida [Eventi](../events/).
 :::
 
 L'evento dovrebbe essere registrato nell'initializer della tua mod.

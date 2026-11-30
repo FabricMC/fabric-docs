@@ -81,7 +81,7 @@ resources:
 
 ::: warning
 
-Blockbench 支持多种[映射](../porting/mappings/#mappings)（例如 Mojang Mappings、Yarn 等）。请确保选择与你的开发环境匹配的正确映射。本教程使用 Mojang Mappings。
+Blockbench 支持多种[映射](../../1.21.11/develop/porting/mappings/#mappings)（例如 Mojang Mappings、Yarn 等）。请确保选择与你的开发环境匹配的正确映射。本教程使用 Mojang Mappings。
 
 映射不一致可能会导致集成 Blockbench 生成的代码时出错。
 

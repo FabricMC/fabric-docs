@@ -98,7 +98,7 @@ Whew, that's a lot! Let's break it down.
 - `Conditions` also has a `CODEC`. This `Codec` is simply the codec for its one field, `playerPredicate`, with extra instructions to convert between them (`xmap`).
 
 ::: info
-To learn more about codecs, see the [Codecs](../codecs) page.
+To learn more about codecs, see the [Codecs](../serialization/codecs) page.
 :::
 
 We're going to need a way to check if the conditions are met. Let's add a helper method to `Conditions`:

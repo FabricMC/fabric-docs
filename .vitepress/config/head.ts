@@ -89,6 +89,34 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
       dest: "$1develop/serialization/$2",
     },
     {
+      from: /^([0-9.]+[/])?develop[/]getting-started[/]setting-up-a-development-environment(?=[/]|$)/,
+      dest: "$1develop/getting-started/setting-up/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]getting-started[/]setting-up-(intellij-idea|vscode)(?=[/]|$)/,
+      dest: "$1develop/getting-started/$2/setting-up",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]ide-tips-and-tricks(?=[/]|$)/,
+      dest: "$1develop/getting-started/tips-and-tricks/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]getting-started([/]introduction-to-fabric-and-modding)?[/]?$/,
+      dest: "$1develop/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]effects(?=[/]|$)/,
+      dest: "$1develop/entities/effects",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]potions(?=[/]|$)/,
+      dest: "$1develop/items/potions",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]particles[/]creating-particles(?=[/]|$)/,
+      dest: "$1develop/rendering/particles/creating-particles",
+    },
+    {
       from: /^([0-9.]+[/])?develop[/]porting[/]mappings(?=[/]|$)/,
       dest: "1.21.11/develop/porting/mappings",
     },

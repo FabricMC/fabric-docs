@@ -97,7 +97,7 @@ Wow, questo è un sacco! Analizziamolo poco per volta.
 - `Conditions` ha anche un `CODEC`. Questo `Codec` è semplicemente il codec per il suo unico attributo, `playerPredicate`, con istruzioni aggiuntive per convertirlo tra di essi (`xmap`).
 
 :::info
-Per saperne di più sui codec, controlla la pagina [Codec](../codecs).
+Per saperne di più sui codec, controlla la pagina [Codec](../serialization/codecs).
 :::
 
 Ci serve un modo per controllare se le condizioni sono soddisfatte. Aggiungiamo un metodo ausiliare a `Conditions`:
