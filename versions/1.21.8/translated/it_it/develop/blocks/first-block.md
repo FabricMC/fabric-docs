@@ -61,7 +61,7 @@ Per creare l'oggetto del blocco in automatico, possiamo passare `true` al parame
 
 Poiché il `BlockItem` viene creato e registrato in automatico, per aggiungerlo a un gruppo di oggetti devi usare il metodo `Block.asItem()` per ottenere l'istanza `BlockItem`.
 
-Per questo esempio, useremo un gruppo di oggetti personalizzato, che abbiamo creato nella pagina [Gruppi di Oggetti Personalizzati](../items/custom-item-groups).
+Per questo esempio, useremo un gruppo di oggetti personalizzato, che abbiamo creato nella pagina [Gruppi di Oggetti Personalizzati](../items/custom-creative-tabs).
 
 @[code transcludeWith=:::6](@/reference/1.21.8/src/main/java/com/example/docs/block/ModBlocks.java)
 

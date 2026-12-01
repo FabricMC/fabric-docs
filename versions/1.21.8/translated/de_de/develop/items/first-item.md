@@ -55,7 +55,7 @@ Der Aufruf einer Methode einer Klasse initialisiert diese statisch, wenn sie nic
 ## Ein Item zu einer Itemgruppe hinzufügen {#adding-the-item-to-an-item-group}
 
 :::info
-Wenn du den Artikel einer benutzerdefinierten `CreativeModeTab` hinzufügen möchtest, findest du weitere Informationen auf der Seite [Benutzerdefinierte Itemgruppe](./custom-item-groups).
+Wenn du den Artikel einer benutzerdefinierten `CreativeModeTab` hinzufügen möchtest, findest du weitere Informationen auf der Seite [Benutzerdefinierte Itemgruppe](./custom-creative-tabs).
 :::
 
 Für ein Beispiel, in dem wir dieses Element zu den Zutaten `CreativeModeTab` hinzufügen, musst du die Itemgruppen-Events der Fabric API verwenden - insbesondere `ItemGroupEvents.modifyEntriesEvent`.
