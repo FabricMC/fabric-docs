@@ -60,7 +60,7 @@ public class ModBlocks {
 
 `BlockItem` 이 자동으로 만들어졌고 등록되었기 때문에, 아이템 그룹에 추가시키기 위해, `Block.asItem()` 메서드를 사용하여 `BlockItem` 인스턴스를 가져올 것입니다.
 
-예시로, [사용자 지정 아이템 그룹](../items/custom-item-groups) 페이지에서 만든 사용자 지정 그룹을 사용할 것입니다.
+예시로, [사용자 지정 아이템 그룹](../items/custom-creative-tabs) 페이지에서 만든 사용자 지정 그룹을 사용할 것입니다.
 
 @[code transcludeWith=:::3](@/reference/1.21.8/src/main/java/com/example/docs/block/ModBlocks.java)
 

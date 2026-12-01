@@ -49,7 +49,7 @@ Chiamare un metodo su una classe la inizializza staticamente se non è mai stata
 ## Aggiungere l'Oggetto ad un Gruppo di Oggetti {#adding-the-item-to-an-item-group}
 
 :::info
-Se volessi aggiungere l'oggetto a un `CreativeModeTab` personalizzato, consulta la pagina [Gruppi di Oggetti Personalizzati](./custom-item-groups) per maggiori informazioni.
+Se volessi aggiungere l'oggetto a un `CreativeModeTab` personalizzato, consulta la pagina [Gruppi di Oggetti Personalizzati](./custom-creative-tabs) per maggiori informazioni.
 :::
 
 Per questo esempio, aggiungeremo questo oggetto all'`CreativeModeTab` ingredienti, dovrai usare gli eventi dei gruppi di oggetti dell'API di Fabric - in particolare `ItemGroupEvents.modifyEntriesEvent`
