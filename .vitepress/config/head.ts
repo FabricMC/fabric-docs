@@ -94,12 +94,18 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     },
   ];
 
-  // these replacements don't need to trigger a redirect
   const oldPath = decodeURIComponent(context.pathname)
-    .replace(/^[/]/, "")
-    .replace(/((?<=^|[/])index)?[.](html|md)$/, "");
+    .toLowerCase()
+    .replaceAll(/[/]+/g, "/")
+    .replace(/((?<=^|[/])index)?([.]html)?$/, "");
 
-  const split = oldPath.toLowerCase().replaceAll(/[/]+/g, "/").split("/");
+  // redirect immediately if the pathname is malformed
+  if (context.pathname !== oldPath) {
+    return `${oldPath}${context.search}${context.hash}`;
+  }
+
+  const split = oldPath.replace(/^[/]/, "").split("/");
+
   const localePrefix = /^(?!en)..[_-]..$/.test(split[0]) ? `/${split.shift()}/` : "/";
 
   split[0] = (
@@ -125,12 +131,12 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     return nextPath;
   }, split.join("/"));
 
-  if (localePrefix.includes("-") || `/${oldPath}` !== `${localePrefix}${newPath}`) {
+  if (localePrefix.includes("-") || oldPath !== `${localePrefix}${newPath}`) {
     if (context.isNotFound) {
       return `${localePrefix.replace("-", "_")}${newPath}${context.search}${context.hash}`;
     }
 
-    console.warn(`${oldPath}: unexpected redirection to '${localePrefix.slice(1)}${newPath}'`);
+    console.warn(`${oldPath}: unexpected redirection to '${localePrefix}${newPath}'`);
   }
 
   const href = `${context.origin}${localePrefix}${newPath}`;
@@ -222,7 +228,7 @@ export const getBuildTransformHead = (): Config["transformHead"] => (context) =>
 
   const returned = _getNewHead({
     latestVersion: LATEST_VERSION,
-    pathname: context.pageData.relativePath,
+    pathname: `/${context.pageData.relativePath}`.replace(/((?<=[/])index)?([.]md)?$/, ""),
     origin: context.siteConfig.sitemap!.hostname.replace(/[/]$/, ""),
     hash: "",
     search: "",
