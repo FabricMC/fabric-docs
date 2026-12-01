@@ -61,7 +61,7 @@ public class ModBlocks {
 
 由于 `BlockItem` 是自动创建和注册的，要将其添加到物品组中，必须使用 `Block.asItem()` 方法来获得 `BlockItem` 实例。
 
-例如，我们使用在[自定义物品组](../items/custom-item-groups)页面中创建的自定义物品组。
+例如，我们使用在[自定义物品组](../items/custom-creative-tabs)页面中创建的自定义物品组。
 
 @[code transcludeWith=:::6](@/reference/1.21.8/src/main/java/com/example/docs/block/ModBlocks.java)
 

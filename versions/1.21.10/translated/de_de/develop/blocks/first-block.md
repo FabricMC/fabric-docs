@@ -61,7 +61,7 @@ Um das Blockitem automatisch zu erstellen, können wir dem Parameter `shouldRegi
 
 Da das `BlockItem` automatisch erstellt und registriert wird, musst du, um ihn zu einer Itemgruppe hinzuzufügen, die Methode `Block.asItem()` verwenden, um die `BlockItem`-Instanz zu erhalten.
 
-In diesem Beispiel wird eine benutzerdefinierte Itemgruppe verwendet, die auf der Seite [Benutzerdefinierte Itemgruppe](../items/custom-item-groups) erstellt wurde.
+In diesem Beispiel wird eine benutzerdefinierte Itemgruppe verwendet, die auf der Seite [Benutzerdefinierte Itemgruppe](../items/custom-creative-tabs) erstellt wurde.
 
 @[code transcludeWith=:::6](@/reference/1.21.10/src/main/java/com/example/docs/block/ModBlocks.java)
 

@@ -58,7 +58,7 @@ Mojang 也是对物品这么做的！ 看看 `Items` 类以了解。
 
 ::: info
 
-如果想要将物品添加到自定义的 `CreativeModeTab`，请参阅[自定义创造标签页](./custom-item-groups)页面以了解更多。
+如果想要将物品添加到自定义的 `CreativeModeTab`，请参阅[自定义创造标签页](./custom-creative-tabs)页面以了解更多。
 
 :::
 

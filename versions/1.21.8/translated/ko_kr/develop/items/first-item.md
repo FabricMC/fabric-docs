@@ -50,7 +50,7 @@ If you want to change your item's stack size, you can use the `maxStackSize` met
 ## 아이템 그룹에 아이템 추가하기 {#adding-the-item-to-an-item-group}
 
 :::info
-아이템을 사용자 지정 `CreativeModeTab`에 추가하고자 한다면, 자세한 내용은 [사용자 지정 아이템 그룹](./custom-item-groups)을 참조하십시오.
+아이템을 사용자 지정 `CreativeModeTab`에 추가하고자 한다면, 자세한 내용은 [사용자 지정 아이템 그룹](./custom-creative-tabs)을 참조하십시오.
 :::
 
 예제에서는 아이템을 재료 `CreativeModeTab`에 추가할 것이며, 이를 위해선 Fabric API 아이템 그룹 이벤트(정확히는 `ItemGroupEvents.modifyEntriesEvent`)를 이용해야 합니다.
