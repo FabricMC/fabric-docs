@@ -140,7 +140,7 @@ static add (DDD)D
 
 We've seen that bytecode doesn't need the names of local variables because it identifies them by their LVT index. Despite this, many libraries will retain debug information, including the names of local variables, to ease debugging and allow you to target local variables by name when developing mixins.
 
-This is the case for Minecraft 26.1 and above, as these versions are not obfuscated. Note that [prior versions of Minecraft are obfuscated](../porting/mappings/#whats-going-on-with-mappings).
+This is the case for Minecraft 26.1 and above, as these versions are not obfuscated. Note that [prior versions of Minecraft are obfuscated](../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings).
 
 :::
 

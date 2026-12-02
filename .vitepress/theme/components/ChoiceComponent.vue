@@ -78,8 +78,8 @@ li + li {
 a.VPLink:hover,
 a.VPLink:focus-visible {
   transform: translateY(-0.25rem);
-  border-color: var(--color, var(--vp-c-brand-1));
-  color: var(--color, var(--vp-c-brand-1));
+  border-color: var(--color, var(--vp-c-neutral));
+  color: var(--color, var(--vp-c-neutral));
   box-shadow: 0 6px 16px rgb(0 0 0 / 12%);
 }
 

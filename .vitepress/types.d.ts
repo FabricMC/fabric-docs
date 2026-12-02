@@ -7,7 +7,7 @@ export interface Translations {
   website: typeof import("../website_translations.json");
 }
 
-export type SidebarItem =
+type SidebarItem =
   | string
   | (Omit<Versioned.SidebarItem, "text" | "link" | "base" | "items">
       & (
@@ -15,6 +15,11 @@ export type SidebarItem =
         | { text?: never; base?: string; link: string; items?: SidebarItem[] }
         | { text?: never; base: string; link?: never; items: SidebarItem[] }
       ));
+
+export type Sidebar = Extract<SidebarItem, { link: string }> & {
+  base: string;
+  items: SidebarItem[];
+};
 
 export interface ThemeConfig extends Versioned.ThemeConfig {
   authors: {

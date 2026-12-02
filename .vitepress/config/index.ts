@@ -16,11 +16,12 @@ import {
   LATEST_VERSION,
 } from "../constants.ts";
 import { downloadImagePlugin } from "../plugins/downloadImage.ts";
-import { transformFile, transformFilesPlugin } from "../plugins/transformFiles.ts";
+import { transformFilesPlugin } from "../plugins/transformFiles.ts";
 import { videoImagePlugin } from "../plugins/videoImage.ts";
 import type { Config } from "../types.d.ts";
 import { getBuildTransformHead, getClientTransformHead, pageToVersionsMap } from "./head.ts";
 import { getLocaleConfig } from "./i18n.ts";
+import { getSearchConfig } from "./search.ts";
 
 // https://vitepress.dev/reference/site-config
 // https://npmx.dev/package/vitepress-versioning-plugin
@@ -47,7 +48,10 @@ export default defineVersionedConfig(
     // Allow builds with incomplete translations
     ignoreDeadLinks: [
       (link, filePath) => {
-        if (link.startsWith("/assets/")) return true;
+        const maybeVersion = link.split("/").filter((c) => !["", ".", ".."].includes(c))[0];
+        if (link.startsWith("/assets/") || EXCLUDED_OLD_VERSIONS.includes(maybeVersion)) {
+          return true;
+        }
 
         const split = path.relative(AT, filePath).split("/");
         if (split[0] === "versions") {
@@ -124,17 +128,7 @@ export default defineVersionedConfig(
       externalLinkIcon: true,
       logo: "/logo.png",
       outline: { level: "deep" },
-      search: {
-        options: {
-          _render: async (src, env, md) => {
-            src = transformFile(src, env.path);
-            const html = await md.renderAsync(src, env);
-
-            return env.frontmatter?.search === false ? "" : html;
-          },
-        },
-        provider: "local",
-      },
+      search: getSearchConfig(),
       version: { latestVersion: LATEST_VERSION, allVersions: ALL_VERSIONS },
     },
 
@@ -144,24 +138,7 @@ export default defineVersionedConfig(
     versioning: {
       latestVersion: LATEST_VERSION,
       rewrites: { localePrefix: "translated" },
-      sidebars: {
-        sidebarContentProcessor: (s) =>
-          Object.fromEntries(
-            Object.entries(s).map(([k, v]) => [
-              (() => {
-                const split = k.split("/").filter(Boolean);
-                if (split[0] === split[2]) {
-                  split.splice(2, 1);
-                }
-
-                return `/${split.join("/")}/`;
-              })(),
-              v,
-            ])
-          ),
-        sidebarUrlProcessor: (url, version) =>
-          url.startsWith("/") ? `/${version}${/^[/].._..[/]/.test(url) ? url.slice(6) : url}` : url,
-      },
+      sidebars: false,
     },
 
     vite: {

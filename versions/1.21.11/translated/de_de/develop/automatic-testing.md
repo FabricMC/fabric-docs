@@ -51,7 +51,7 @@ Nun ist es an der Zeit, den eigentlichen Testcode zu schreiben. Du kannst Beding
 
 @[code lang=java transcludeWith=:::automatic-testing:4](@/reference/1.21.11/src/test/java/com/example/docs/codec/BeanTypeTest.java)
 
-Für eine Erklärung, was dieser Code tatsächlich tut, siehe [Codecs](./codecs#registry-dispatch).
+Für eine Erklärung, was dieser Code tatsächlich tut, siehe [Codecs](./serialization/codecs#registry-dispatch).
 
 #### Registries einrichten {#setting-up-registries}
 

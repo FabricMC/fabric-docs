@@ -89,17 +89,45 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
       dest: "$1develop/serialization/$2",
     },
     {
+      from: /^([0-9.]+[/])?develop[/]getting-started[/]setting-up-a-development-environment(?=[/]|$)/,
+      dest: "$1develop/getting-started/setting-up/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]getting-started[/]setting-up-(intellij-idea|vscode)(?=[/]|$)/,
+      dest: "$1develop/getting-started/$2/setting-up",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]ide-tips-and-tricks(?=[/]|$)/,
+      dest: "$1develop/getting-started/tips-and-tricks/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]getting-started([/]introduction-to-fabric-and-modding)?[/]?$/,
+      dest: "$1develop/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]effects(?=[/]|$)/,
+      dest: "$1develop/entities/effects",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]potions(?=[/]|$)/,
+      dest: "$1develop/items/potions",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]particles[/]creating-particles(?=[/]|$)/,
+      dest: "$1develop/rendering/particles/creating-particles",
+    },
+    {
       from: /^([0-9.]+[/])?develop[/]porting[/]mappings(?=[/]|$)/,
       dest: "1.21.11/develop/porting/mappings",
     },
   ];
 
-  // these replacements don't need to trigger a redirect
-  const oldPath = decodeURIComponent(context.pathname)
-    .replace(/^[/]/, "")
-    .replace(/((?<=^|[/])index)?[.](html|md)$/, "");
+  const split = decodeURIComponent(context.pathname)
+    .toLowerCase()
+    .replaceAll(/(?<=^|[/])[/]+/g, "")
+    .replace(/((?<=^|[/])index)?([.]html)?$/, "")
+    .split("/");
 
-  const split = oldPath.toLowerCase().replaceAll(/[/]+/g, "/").split("/");
   const localePrefix = /^(?!en)..[_-]..$/.test(split[0]) ? `/${split.shift()}/` : "/";
 
   split[0] = (
@@ -125,12 +153,12 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     return nextPath;
   }, split.join("/"));
 
-  if (localePrefix.includes("-") || `/${oldPath}` !== `${localePrefix}${newPath}`) {
+  if (localePrefix.includes("-") || context.pathname !== `${localePrefix}${newPath}`) {
     if (context.isNotFound) {
       return `${localePrefix.replace("-", "_")}${newPath}${context.search}${context.hash}`;
     }
 
-    console.warn(`${oldPath}: unexpected redirection to '${localePrefix.slice(1)}${newPath}'`);
+    console.warn(`${context.pathname}: unexpected redirection to '${localePrefix}${newPath}'`);
   }
 
   const href = `${context.origin}${localePrefix}${newPath}`;
@@ -222,7 +250,7 @@ export const getBuildTransformHead = (): Config["transformHead"] => (context) =>
 
   const returned = _getNewHead({
     latestVersion: LATEST_VERSION,
-    pathname: context.pageData.relativePath,
+    pathname: `/${context.pageData.relativePath.replace(/((?<=^|[/])index)?([.]md)?$/, "")}`,
     origin: context.siteConfig.sitemap!.hostname.replace(/[/]$/, ""),
     hash: "",
     search: "",

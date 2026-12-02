@@ -84,7 +84,7 @@ Text translatable = Component.translatable("my_mod.text.whack.item", victim.getD
 
 <!-- NOTE: These have been put into the reference mod as they're likely to be updated to codecs in the next few updates. -->
 
-Як згадувалося раніше, ви можете серіалізувати текст у JSON за допомогою текстового кодека. Додаткову інформацію про кодеки див. на сторінці [Кодек](./codecs).
+Як згадувалося раніше, ви можете серіалізувати текст у JSON за допомогою текстового кодека. Додаткову інформацію про кодеки див. на сторінці [Кодек](./serialization/codecs).
 
 @[code transcludeWith=:::1](@/reference/1.21.8/src/client/java/com/example/docs/rendering/TextTests.java)
 

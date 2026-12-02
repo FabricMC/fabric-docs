@@ -51,7 +51,7 @@ Now, it's time to write your actual test code. You can assert conditions using `
 
 @[code lang=java transcludeWith=:::automatic-testing:4](@/reference/1.21.10/src/test/java/com/example/docs/codec/BeanTypeTest.java)
 
-For an explanation of what this code actually does, see [Codecs](./codecs#registry-dispatch).
+For an explanation of what this code actually does, see [Codecs](./serialization/codecs#registry-dispatch).
 
 #### Setting Up Registries {#setting-up-registries}
 

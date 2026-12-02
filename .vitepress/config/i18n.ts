@@ -1,9 +1,8 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
-import { AT, LOCALES } from "../constants.ts";
-import { DEVELOP_SIDEBAR } from "../sidebars/develop.ts";
-import { PLAYERS_SIDEBAR } from "../sidebars/players.ts";
-import type { Config, SidebarItem, ThemeConfig, Translations } from "../types.d.ts";
+import * as tinyglobby from "tinyglobby";
+import { ALL_VERSIONS, AT, LATEST_VERSION, LOCALES, OLD_VERSIONS } from "../constants.ts";
+import type { Config, Sidebar, ThemeConfig, Translations } from "../types.d.ts";
 
 const translationFileCache = new Map<string, Record<string, any>>();
 const readTranslationFile = <T extends Record<string, any>>(file: string, locale: string): T => {
@@ -50,40 +49,80 @@ export const getWebsiteResolver = (locale: string): Resolver<Translations["websi
   };
 };
 
-export const getSidebar = (locale: string) => {
+const sidebars = await Promise.all(
+  tinyglobby
+    .globSync("*.ts", {
+      cwd: path.join(AT, ".vitepress", "sidebars"),
+      onlyFiles: true,
+      absolute: true,
+    })
+    .map(async (f) => (await import(f)).default as Sidebar)
+);
+
+const files = new Set(
+  tinyglobby.globSync("**/*.md", {
+    cwd: AT,
+    onlyFiles: true,
+    ignore: ["**/node_modules/**"],
+  })
+);
+
+export const getSidebarConfig = (locale: string) => {
   const returned: ThemeConfig["sidebar"] = {};
 
   const file = "sidebar_translations.json";
   const resolver = getResolver<Translations["sidebar"]>(file, locale);
 
-  const localePrefix = locale === "en_us" ? "" : `/${locale}`;
+  for (const v of ALL_VERSIONS) {
+    for (const s of sidebars) {
+      const sidebarPrefix = `${locale === "en_us" ? "" : `/${locale}`}${v === LATEST_VERSION ? "" : `/${v}`}`;
 
-  const normalizeSidebar = (sidebar: SidebarItem[], base = "") => {
-    const returned = (JSON.parse(JSON.stringify(sidebar)) as SidebarItem[]) //
-      .map((i) => (typeof i === "string" ? { link: i } : i));
+      const getNormalizedSidebar = (rawSidebar: Sidebar["items"], parentBase = "") =>
+        rawSidebar.flatMap((rawItem) => {
+          const i = typeof rawItem === "string" ? { link: rawItem } : { ...rawItem };
+          const base = i.base || parentBase;
+          const link = `${base}${i.link || ""}`;
 
-    for (const i of returned) {
-      const k = i.text || `${i.base || base}${i.link || ""}`;
+          const getFileAtVersion = (version = v) =>
+            path.posix.join(
+              OLD_VERSIONS.includes(version) ? "versions" : "",
+              version === LATEST_VERSION ? "" : version,
+              `${link.replace(/^[/]/, "").replace(/[/]$/, "/index")}.md`
+            );
 
-      // @ts-expect-error
-      i.text = resolver(k) || (i.link && k.endsWith("/") ? resolver("introduction") : "");
+          const k = (i.text || link) as keyof Translations["sidebar"];
+          i.text = resolver(k) || (link.endsWith("/") ? resolver("introduction") : "");
+          if (locale === "en_us" && !i.text) {
+            console.warn(`${file}: missing translation for key '${k}'`);
+          }
 
-      if (locale === "en_us" && !i.text) {
-        console.warn(`${file}: missing translation for key '${k}'`);
-      }
+          i.items = getNormalizedSidebar(i.items || [], base);
+          if (i.items.length === 0) {
+            if (!i.link) {
+              return [];
+            }
 
-      if (i.items) {
-        i.items = normalizeSidebar(i.items, i.base || base);
-      }
+            delete i.items;
+            delete i.collapsed;
+          }
 
-      i.base = `${localePrefix}${i.base || base}`;
+          i.base = `${sidebarPrefix}${base}`;
+
+          if (i.link && !files.has(getFileAtVersion())) {
+            const existsInAnyVersion = ALL_VERSIONS.some((v) => files.has(getFileAtVersion(v)));
+            if (!existsInAnyVersion && v === LATEST_VERSION && locale === "en_us") {
+              console.warn(`${s.base}: broken sidebar link to '${link}'`);
+            }
+
+            return [];
+          }
+
+          return [i];
+        });
+
+      returned[`${sidebarPrefix}${s.base}/`] = getNormalizedSidebar([s]);
     }
-
-    return returned;
-  };
-
-  returned[`${localePrefix}/develop/`] = normalizeSidebar([DEVELOP_SIDEBAR]);
-  returned[`${localePrefix}/players/`] = normalizeSidebar([PLAYERS_SIDEBAR]);
+  }
 
   return returned;
 };
@@ -306,7 +345,7 @@ export const getLocaleConfig = () => {
           },
         },
 
-        sidebar: getSidebar(l),
+        sidebar: getSidebarConfig(l),
 
         sidebarMenuLabel: resolver("sidebar_menu"),
 
