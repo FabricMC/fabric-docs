@@ -1,5 +1,5 @@
 import matter from "gray-matter";
-import * as path from "node:path";
+import path from "node:path";
 import type { Plugin } from "vitepress";
 import { getWebsiteResolver } from "../config/i18n.ts";
 import { AT, LATEST_VERSION, OLD_VERSIONS, VERSION_RE } from "../constants.ts";

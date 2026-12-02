@@ -1,5 +1,5 @@
-import * as fs from "node:fs";
-import * as path from "node:path";
+import fs from "node:fs";
+import path from "node:path";
 import * as tinyglobby from "tinyglobby";
 import { ALL_VERSIONS, AT, LATEST_VERSION, LOCALES, OLD_VERSIONS } from "../constants.ts";
 import type { Config, Sidebar, ThemeConfig, Translations } from "../types.d.ts";

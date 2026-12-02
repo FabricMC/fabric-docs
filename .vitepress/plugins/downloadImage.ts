@@ -1,5 +1,5 @@
-import * as fs from "node:fs";
-import * as path from "node:path";
+import fs from "node:fs";
+import path from "node:path";
 import type { MarkdownRenderer } from "vitepress";
 import { getWebsiteResolver } from "../config/i18n.ts";
 import { AT, ENV } from "../constants.ts";

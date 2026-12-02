@@ -1,11 +1,11 @@
-import * as crypto from "node:crypto";
-import * as events from "node:events";
-import * as fs from "node:fs";
-import * as path from "node:path";
-import * as perfHooks from "node:perf_hooks";
-import * as process from "node:process";
-import * as util from "node:util";
-import * as workerThreads from "node:worker_threads";
+import crypto from "node:crypto";
+import events from "node:events";
+import fs from "node:fs";
+import path from "node:path";
+import perfHooks from "node:perf_hooks";
+import process from "node:process";
+import util from "node:util";
+import workerThreads from "node:worker_threads";
 import * as tinyglobby from "tinyglobby";
 import {
   ALL_VERSIONS,
@@ -108,7 +108,7 @@ for (const [i, version] of versions.entries()) {
     },
   });
 
-  const [code] = await events.default.once(worker, "exit");
+  const [code] = await events.once(worker, "exit");
 
   if (ENV === "github") console.log("::endgroup::");
 
