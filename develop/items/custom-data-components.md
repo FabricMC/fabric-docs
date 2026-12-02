@@ -1,14 +1,15 @@
 ---
 title: Custom Data Components
-description: Learn how to add custom data to your items using the new 1.20.5 component system.
+description: Learn how to add custom data to your items using the data component system.
 authors:
   - ekulxam
+  - Maganoos
   - Romejanic
 resources:
   https://minecraft.wiki/w/Data_component_format#List_of_components: List of vanilla components - Minecraft Wiki
 ---
 
-As your items grow more complex, you may find yourself needing to store custom data associated with each item. The game allows you to store persistent data within an `ItemStack`, and as of 1.20.5 the way we do that is by using **Data Components**.
+As your items grow more complex, you may find yourself needing to store custom data associated with each item. The game allows you to store persistent data within an `ItemStack` by using **Data Components**.
 
 Data Components replace NBT data from previous versions with structured data types which can be applied to an `ItemStack` to store persistent data about that stack. Data components are namespaced, meaning we can implement our own data components to store custom data about an `ItemStack` and access it later. A full list of the vanilla data components can be found on this [Minecraft wiki page](https://minecraft.wiki/w/Data_component_format#List_of_components).
 
@@ -50,7 +51,7 @@ You can see that we're now passing `<Integer>` as our generic type, indicating t
 
 For our codec, we are using the provided `ExtraCodecs.NON_NEGATIVE_INT` codec. We can get away with using basic codecs for simple components like this, but more complex scenarios might require a custom codec (this will be covered briefly later on).
 
-For our `StreamCodec` (sending the information to the client), we're using `ByteBufCodecs.VAR_INT`. A VarInt is a method of storing integers using a dynamic number of bytes. A smaller integer will be encoded in less bytes, while a larger integer will require more bytes.
+For our `StreamCodec` (sending the information to the client), we're using `ByteBufCodecs.VAR_INT`. A `VarInt` is a method of storing integers using a dynamic number of bytes. A smaller integer will be encoded in less bytes, while a larger integer will require more bytes.
 
 ::: warning
 
