@@ -1,9 +1,9 @@
 import defineVersionedConfig from "@fabricmc/vitepress-versioning-plugin";
 // @ts-expect-error
 import transclusionsPlugin from "markdown-it-vuepress-code-snippet-enhanced";
-import * as fs from "node:fs";
-import * as path from "node:path";
-import * as process from "node:process";
+import fs from "node:fs";
+import path from "node:path";
+import process from "node:process";
 import bytecode from "syntax-java-bytecode/java-bytecode.tmLanguage.json" with { type: "json" };
 import mcfunction from "syntax-mcfunction/mcfunction.tmLanguage.json" with { type: "json" };
 import { tabsMarkdownPlugin } from "vitepress-plugin-tabs";
