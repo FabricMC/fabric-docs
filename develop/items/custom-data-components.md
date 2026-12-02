@@ -51,7 +51,7 @@ You can see that we're now passing `<Integer>` as our generic type, indicating t
 
 For our codec, we are using the provided `ExtraCodecs.NON_NEGATIVE_INT` codec. We can get away with using basic codecs for simple components like this, but more complex scenarios might require a custom codec (this will be covered briefly later on).
 
-For our `StreamCodec` (sending the information to the client), we're using `ByteBufCodecs.VAR_INT`. A VarInt is a method of storing integers using a dynamic number of bytes. A smaller integer will be encoded in less bytes, while a larger integer will require more bytes.
+For our `StreamCodec` (sending the information to the client), we're using `ByteBufCodecs.VAR_INT`. A `VarInt` is a method of storing integers using a dynamic number of bytes. A smaller integer will be encoded in less bytes, while a larger integer will require more bytes.
 
 ::: warning
 
