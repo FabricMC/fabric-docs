@@ -1,5 +1,5 @@
 {
-  "asset_id": "example-mod:miroma",
+  "asset_id": "example-mod:tiny_potato",
   "author": {
     "color": "gray",
     "text": "NotNightSky"
@@ -7,7 +7,7 @@
   "height": 1,
   "title": {
     "color": "yellow",
-    "text": "A Wise Man"
+    "text": "A Tiny Potato"
   },
   "width": 1
 }

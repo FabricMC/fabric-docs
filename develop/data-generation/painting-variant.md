@@ -71,11 +71,11 @@ Now, simply run data generation, and your new painting variant will be available
 
 The texture of the variant is scaled to fill the painting size, so its aspect ratio must match `width:height` (for example, a 1x1 variant needs a 1:1 texture, or it will look stretched).
 
-Now, after creating the painting variant, we will be adding the painting variant texture in `assets/example-mod/textures/painting/` directory with the same name as the asset id, which in this case will be `miroma.png`:
+Now, after creating the painting variant, we will be adding the painting variant texture in `assets/example-mod/textures/painting/` directory with the same name as the asset id, which in this case will be `tiny_potato.png`:
 
 Example texture:
 
-<DownloadEntry visualURL="/assets/develop/data-generation/miroma.png" downloadURL="/assets/develop/data-generation/miroma.png">Variant Texture</DownloadEntry>
+<DownloadEntry visualURL="/assets/develop/data-generation/tiny_potato.png" downloadURL="/assets/develop/data-generation/tiny_potato.png">Variant Texture</DownloadEntry>
 
 In-game, the painting variant can be obtained by either cycling though all the variants or searching the painting title in the creative menu.
 

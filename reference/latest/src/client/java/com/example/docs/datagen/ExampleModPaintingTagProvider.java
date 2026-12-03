@@ -21,7 +21,7 @@ public class ExampleModPaintingTagProvider extends FabricTagsProvider<PaintingVa
 		// endregion setup
 		// region builder_entry
 		builder(PaintingVariantTags.PLACEABLE)
-				.add(ExampleModPaintingVariantProvider.MIROMA);
+				.add(ExampleModPaintingVariantProvider.TINY_POTATO);
 		// endregion builder_entry
 		// region setup
 	}

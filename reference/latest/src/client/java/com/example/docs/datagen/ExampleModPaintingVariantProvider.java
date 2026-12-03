@@ -20,9 +20,9 @@ import com.example.docs.ExampleMod;
 public class ExampleModPaintingVariantProvider extends FabricDynamicRegistryProvider {
 	// endregion setup
 	// region resource_key
-	public static final ResourceKey<PaintingVariant> MIROMA = ResourceKey.create(
+	public static final ResourceKey<PaintingVariant> TINY_POTATO = ResourceKey.create(
 			Registries.PAINTING_VARIANT,
-			ExampleMod.id("miroma")
+			ExampleMod.id("tiny_potato")
 	);
 	// endregion resource_key
 	// region setup
@@ -41,14 +41,14 @@ public class ExampleModPaintingVariantProvider extends FabricDynamicRegistryProv
 		PaintingVariant variant = new PaintingVariant(
 				1,
 				1,
-				MIROMA.identifier(),
-				Optional.of(Component.literal("A Wise Man").withColor(TextColor.YELLOW)),
+				TINY_POTATO.identifier(),
+				Optional.of(Component.literal("A Tiny Potato").withColor(TextColor.YELLOW)),
 				Optional.of(Component.literal("NotNightSky").withColor(TextColor.GRAY))
 		);
 		// endregion variant
 
 		// region register
-		context.register(MIROMA, variant);
+		context.register(TINY_POTATO, variant);
 		// endregion register
 		// region setup
 	}
