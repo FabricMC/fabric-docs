@@ -44,6 +44,7 @@ subprojects {
 	fabricApi {
 		configureDataGeneration() {
 			client = true
+			modId = "example-mod"
 		}
 	}
 	// #endregion datagen_setup_configure
