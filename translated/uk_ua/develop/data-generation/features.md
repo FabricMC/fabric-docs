@@ -21,7 +21,7 @@ authors:
 
 Генерація функцій світів Minecraft розбита на 3 частини:
 
-- **Налаштовані функції**: визначають, що таке функція; наприклад, одне дерево
+- **Функції**: тут визначається, що таке функція; наприклад, одинарне дерево
 - **Функції розміщення**: тут визначається, як мають розміщуватися функції, у якому напрямку, відносне розміщення тощо; наприклад, розміщення дерев у лісі
 - **Модифікації біому**: це визначає, де у світі розміщені функції; наприклад, координати всього лісу
 
@@ -39,9 +39,9 @@ authors:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModDataGenerator.java#add_worldgen_provider
 
-Далі створіть клас для налаштованих функцій і клас для розміщених функцій. Їм не потрібно нічого розширювати.
+Далі створіть клас для ваших функцій і клас для розміщених функцій. Їм не потрібно нічого розширювати.
 
-Налаштований клас функцій і розміщений клас функцій повинні мати загальнодоступний метод для реєстрації та визначення ваших функцій. Його аргумент, який ми назвали `context`, має бути `BootstrapContext<ConfiguredFeature<?, ?>>` для налаштованої функції або `BootstrapContext<PlacedFeature>` для розміщеної функції.
+Клас функцій і розміщених функцій повинні мати публічний метод для реєстрації та визначення ваших функцій. Його аргумент, який ми назвали `context`, має бути `BootstrapContext<Feature>>` для функції або `BootstrapContext<PlacedFeature>` для розміщеної функції.
 
 У вашому класі `DataGeneratorEntrypoint` додайте наведені нижче рядки до методу `buildRegistry`, замінивши назву методу тим, що ви вибрали:
 
@@ -49,15 +49,15 @@ authors:
 
 Якщо у вас ще немає методу `buildRegistry`, створіть його та додайте анотацію `@Override`.
 
-## Налаштовані функції {#configured-features}
+## Функції {#features}
 
-Щоб функція природно з’явилася в нашому світі, ми повинні почати з визначення налаштованої функції в нашому класі налаштованих функцій.
+Щоб функція природним чином з’являвся у нашому світі, для початку слід визначити його в нашому класі функцій.
 
-Перш ніж ми зможемо щось зробити, створімо клас налаштованих функцій усередині пакета `main` і оголосимо метод `configure`:
+Перш ніж ми зможемо щось зробити, створімо клас функцій усередині пакета `main` і оголосимо метод `configure`:
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_configure_features_class
 
-Тепер, додаймо спеціальну налаштовану функцію для жили діамантової руди. Спочатку зареєструйте ключ для `ConfiguredFeature` у вашому налаштованому класі функцій:
+Тепер, додаймо власну функцію для жили діамантової руди. Спершу зареєструйте ключ для `Feature` у вашому класі функцій:
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_configured_key
 
@@ -73,7 +73,7 @@ authors:
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_ruletest
 
-Далі, також у методі `configure`, нам потрібно створити `OreConfiguration`, який повідомляє грі, чим замінити блоки.
+Далі, також усередині методу `configure`, нам потрібно створити `BlockReplacement`, який указує грі, на що саме слід замінювати блоки.
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_ore_feature_config
 
@@ -81,13 +81,13 @@ authors:
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_multi_ore_feature_config
 
-Нарешті, нам потрібно зареєструвати нашу налаштовану функцію в нашій грі в методі `configure`!
+Насамкінець, нам потрібно зареєструвати наш функціонал у грі всередині методу `configure`!
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_conf_feature_register
 
 ### Дерева {#trees}
 
-Щоб створити спеціальне дерево, вам потрібно спочатку створити `TreeConfiguration` усередині методу `configure`:
+Щоб створити власне дерево, спочатку потрібно створити `TreeFeature` усередині методу `configure`:
 
 <<< @/reference/latest/src/main/java/com/example/docs/worldgen/ExampleModWorldFeatures.java#datagen_world_tree_feature_config
 
@@ -180,9 +180,9 @@ authors:
 
 ## Запуск генерації даних {#running-datagen}
 
-Тепер, коли ви запускаєте генерацію, ви маєте побачити файл `.json` у `src/main/generated/data/example-mod/worldgen/feature` для кожної налаштованої функції, яку ви додали, а також файл у `src/main/generated/data/example-mod/worldgen/placed_feature` для кожної розміщеної функції!
+Тепер, коли ви запускаєте генерацію, ви маєте побачити файл `.json` у `src/main/generated/data/example-mod/worldgen/feature` для кожної функції, яку ви додали, а також файл у `src/main/generated/data/example-mod/worldgen/placed_feature` для кожної розміщеної функції!
 
-:::details Згенерований файл для налаштованої функції
+:::details Згенерований файл для функції
 
 <<< @/reference/latest/src/main/generated/data/example-mod/worldgen/feature/diamond_block_vein.json
 
