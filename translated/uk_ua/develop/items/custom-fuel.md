@@ -10,13 +10,13 @@ authors:
 
 ## Створення предмета {#creating-the-item}
 
-Створімо предмет палива під назвою «Quark-Gloun Plasma». Ми почнемо зі [створення предмета](./first-item), як і завжди:
+Створімо предмет палива під назвою «Quark-Gloun Plasma». Для початку, як зазвичай, [створюємо предмет](./first-item), а потім додаємо до нього компонент `CookingFuel` — або безпосередньо через `.component`, або за допомогою допоміжного методу `.cookingFuel`, якщо ви посилаєтеся на `ResourceKey<ContextIntProvider>`:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#quark_gluon_plasma_resource
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#quark_gluon_plasma
 
-Щоб зробити його паливом, ми використаємо подію `FuelValueEvents.BUILD` з Fabric API Реєстрів Умісту:
+Або ж, якщо ми не самі реєструємо предмет, можна скористатися подією `DefaultItemComponentEvents.MODIFY` з Fabric API Предметів:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#fuel_item
 
@@ -26,4 +26,4 @@ authors:
 
 Ось як це виглядає при використанні як паливо в печі:
 
-<VideoPlayer src="/assets/develop/items/fuel_in_furnace.webm">Використання Quark-Gluon Plasma в печі</VideoPlayer>
+![Використання Quark-Gluon Plasma як паливо](/assets/develop/items/fuel_in_furnace.webm)

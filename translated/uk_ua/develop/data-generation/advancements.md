@@ -44,6 +44,12 @@ authors-nogithub:
 
 Ось просте досягнення для отримання ґрунту:
 
+::: tip
+
+Це кореневе досягнення, тому ми використовуємо `rootDisplay` для встановлення тла цього досягнення. Дочірні досягнення використовують `display`.
+
+:::
+
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#datagen_advancements_simple_advancement
 
 :::details Вивід JSON
@@ -85,6 +91,14 @@ authors-nogithub:
 Існує кілька інших типів винагород:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#reward_types
+
+::: warning
+
+Тут застосовано тимчасове обхідне рішення, щоб уникнути збою гри через те, що таблиця здобичі не генерується.
+
+<<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#terrible_workaround
+
+:::
 
 ## Власні критерії {#custom-criteria}
 
