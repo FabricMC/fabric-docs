@@ -4,6 +4,7 @@ description: Learn how to manipulate the appearance of blocks and tint them dyna
 authors:
   - cassiancc
   - dicedpixels
+  - Foxconn-Dev-Droid
 ---
 
 You may sometimes want the appearance of blocks to be handled specially in-game. For example, some blocks may appear transparent, and some others may get a tint applied to them.
