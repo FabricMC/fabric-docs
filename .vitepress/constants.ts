@@ -19,12 +19,10 @@ export const ENV =
 export const VERSION_RE = /^[0-9]+[.][0-9]+([.][0-9]+)?$/;
 
 export const OLD_VERSIONS = tinyglobby
-  .globSync("*", { cwd: path.join(AT, "versions"), onlyDirectories: true })
-  .map((v) => path.basename(v));
+  .globSync("*/index.md", { cwd: path.join(AT, "versions"), onlyFiles: true })
+  .map((f) => path.dirname(f));
 
-export const EXCLUDED_OLD_VERSIONS = (process.env.EXCLUDED_VERSIONS || "")
-  .split(",")
-  .filter(Boolean);
+export const EXCLUDED_OLD_VERSIONS = JSON.parse(process.env.EXCLUDED_VERSIONS || "[]") as string[];
 
 export const LATEST_VERSION =
   fs
