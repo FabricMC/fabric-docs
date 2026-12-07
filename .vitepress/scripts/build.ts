@@ -104,7 +104,7 @@ for (const [i, version] of versions.entries()) {
     env: {
       ...process.env,
       CI: "1",
-      EXCLUDED_VERSIONS: OLD_VERSIONS.filter((v) => v !== version).join(","),
+      EXCLUDED_VERSIONS: JSON.stringify(OLD_VERSIONS.filter((v) => v !== version)),
     },
   });
 
