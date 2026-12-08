@@ -48,10 +48,6 @@ authors-nogithub:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
 
-Внутри `AcidFluid` мы создадим два подкласса для состояний `Source` (источник) и `Flowing` (текучая жидкость).
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
-
 ### Регистрация жидкостей {#registering-fluids}
 
 Затем мы создадим класс для регистрации всех экземпляров жидкостей. Назовём его `ModFluids`.

@@ -49,10 +49,6 @@ Wenn wir all das zusammenfassen, erhalten wir folgende Klasse:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
 
-Innerhalb von `AcidFluid` werden wir zwei Unterklassen für die Flüssigkeiten `Source` und `Flowing` erstellen.
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
-
 ### Flüssigkeiten registrieren {#registering-fluids}
 
 Als Nächstes werden wir eine Klasse erstellen, um alle Flüssigkeits-IDs zu speichern. Wir nennen diese `ModFluidIds`.

@@ -49,10 +49,6 @@ Putting this all together, we end up with the following class:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
 
-Inside `AcidFluid`, we'll create two subclasses for the `Source` and `Flowing` fluids.
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
-
 ### Registering Fluids {#registering-fluids}
 
 Next, we'll create a class to store all the fluid ids. We'll call it `ModFluidIds`.
@@ -65,11 +61,7 @@ We'll use those IDs in a new class to register all the fluid instances. We'll ca
 
 Just like with blocks, you need to ensure that the class is loaded so that all static fields containing your fluid instances are initialized. You can do this by creating a dummy `initialize` method, which can be called in your [mod's initializer](../getting-started/project-structure#entrypoints) to trigger the static initialization.
 
-Now, go back to the `AcidFluid` class, and add these methods to associate the registered fluid instances with this fluid:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#sources
-
-So far, we've registered the fluid's source state and its flowing state. Next, we'll need to register a bucket and a `LiquidBlock` for it.
+So far, we've registered the fluid's state. Next, we'll need to register a bucket and a `LiquidBlock` for it.
 
 ### Registering Fluid Blocks {#fluid-blocks}
 
@@ -95,10 +87,6 @@ Open your `ModItems` class and register this following `BucketItem`:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#acid_bucket
 
-Then, override this method in `AcidFluid` to associate your bucket with the fluid:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#bucket
-
 Don't forget that items require a translation, [texture](../items/first-item#adding-a-texture), [model](../items/first-item#adding-a-model), and [client item](../items/first-item#creating-the-client-item) with the name `acid_bucket` in order to render correctly. An example texture is provided below.
 
 <DownloadEntry visualURL="/assets/develop/fluids/acid_bucket.png" downloadURL="/assets/develop/fluids/acid_bucket_small.png">Texture</DownloadEntry>
@@ -113,19 +101,11 @@ Users of [data generation](../data-generation/tags) may wish to register tags vi
 
 :::
 
-Because a fluid is considered two separate blocks in its flowing and still states, a tag is often used to check for both states together. We'll create a fluid tag in `data/example-mod/tags/fluid/acid.json`:
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
-
-::: tip
-
-Minecraft also provides other tags to control the behavior of fluids:
+Minecraft provides tags (defined in `FluidTags`) to control the behavior of fluids:
 
 - If you need your mod's fluid to behave like water (water fog, absorbed by sponges, swimmable, slows entities...), considering adding it to the `minecraft:water` fluid tag.
 - If you need it to behave like lava (lava fog, swimmable by Striders/Ghasts, slows entities...), consider adding it to the `minecraft:lava` fluid tag.
 - If you only need _some_ of those things, you may wish to use mixins to finely control the behavior.
-
-:::
 
 For this demo, we'll also add the acid fluid tag to the water fluid tag, `data/minecraft/tags/fluid/water.json`.
 

@@ -49,10 +49,6 @@ authors-nogithub:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
 
-在 `AcidFluid` 内部，我们会为 `Source` 和 `Flowing` 流体创建两个子类。
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
-
 ### 注册流体 {#registering-fluids}
 
 接下来，我们会创建一个用于存储所有流体 ID 的类。我们称其为 `ModFluidIds`。
