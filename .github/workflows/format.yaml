@@ -3,10 +3,10 @@ name: Format
 on:
   pull_request:
     paths-ignore:
-      - reference/*.*/**
-      - reference/latest/src/main/generated/**
-      - translated/**
-      - versions/**
+      - reference/*.*/**/*
+      - reference/latest/src/main/generated/**/*
+      - translated/**/*
+      - versions/**/*
   workflow_dispatch:
 
 concurrency:

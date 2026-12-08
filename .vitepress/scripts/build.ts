@@ -200,14 +200,11 @@ for (const version of versions) {
   const files = tinyglobby.globSync("**/*", {
     cwd: outDir,
     ignore: ["hashmap.json", "page-versions.json", "assets/chunks/metadata.*.js"],
+    onlyFiles: true,
     absolute: true,
   });
 
   for (const f of files) {
-    if (fs.statSync(f).isDirectory()) {
-      continue;
-    }
-
     const destPath = f.replace(outDir, targetDir);
     fs.mkdirSync(path.dirname(destPath), { recursive: true });
 

@@ -1,11 +1,11 @@
 {
   "explorer.autoRevealExclude": {
-    "versions/**": true
+    "versions/**/*": true
   },
   "explorer.excludeGitIgnore": true,
   "files.exclude": {
-    "translated/**": true,
-    "versions/**": true
+    "translated/**/*": true,
+    "versions/**/*": true
   },
   "markdown.copyFiles.destination": {
     "*": "public/assets/${documentRelativeDirName}/${documentBaseName}/${fileName}"

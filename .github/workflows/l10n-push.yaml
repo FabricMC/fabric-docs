@@ -17,12 +17,13 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/l10n-push.yaml"
-      - "**.md"
-      - "*_translations.json"
       - "crowdin.yaml"
+      - "**/*.md"
+      - "*_translations.json"
       - "!README.md"
-      - "!translated/**"
-      - "!versions/**"
+      - "!unused.md"
+      - "!translated/**/*"
+      - "!versions/**/*"
   workflow_dispatch:
 
 concurrency:

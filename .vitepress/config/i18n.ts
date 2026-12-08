@@ -63,7 +63,7 @@ const files = new Set(
   tinyglobby.globSync("**/*.md", {
     cwd: AT,
     onlyFiles: true,
-    ignore: ["**/node_modules/**"],
+    ignore: ["node_modules/**/*"],
   })
 );
 
