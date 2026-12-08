@@ -61,7 +61,7 @@ Wenn nun eine lebende Entität auf unseren benutzerdefinierten Block tritt, erle
 
 Du kannst eine Todesnachricht für die Schadensart im Format `death.attack.<message_id>` in der Datei `en_us.json` unseres Mods definieren.
 
-@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/resources/assets/example-mod/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/generated/assets/example-mod/lang/en_us.json)
 
 Beim Tod durch unsere Schadensart wirst du die folgende Todesnachricht sehen:
 

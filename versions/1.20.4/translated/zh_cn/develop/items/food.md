@@ -40,7 +40,7 @@ new FabricItemSettings().food(new FoodProperties.Builder().build())
 
 使用[创建你的第一个物品](./first-item)页面中创建的例子，并为 builder 使用以下选项：
 
-@[code transcludeWith=:::5](@/reference/latest/src/main/java/com/example/docs/item/ModItems.java)
+@[code transcludeWith=:::5](@/reference/1.20.4/src/main/java/com/example/docs/item/ModItems.java)
 
 这会让物品：
 

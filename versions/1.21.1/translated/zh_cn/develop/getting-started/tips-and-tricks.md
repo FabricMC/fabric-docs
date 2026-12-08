@@ -57,7 +57,7 @@ IntelliJ 中的另一个有用的工具是 `最近` 窗口， 可以使用快捷
 ![设置书签](/assets/develop/misc/using-the-ide/traversing_05.png)
 
 如果你需要分离或排序书签列表，可以在`书签`窗口中同时创建多个书签列表。
-[断点](../basic-problem-solving#breakpoint) 也将显示在那里。
+断点 也将显示在那里。
 
 ![书签窗口](/assets/develop/misc/using-the-ide/traversing_06.png)
 

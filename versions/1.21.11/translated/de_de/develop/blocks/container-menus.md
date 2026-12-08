@@ -62,7 +62,7 @@ Der serverseitige Konstruktor wird auf dem Server aufgerufen, und da er den Inha
 
 Zuerst müssen wir das Menü in einer neuen Klasse `ModMenuType` registrieren:
 
-@[code transcludeWith=:::registerMenu](@/reference/1.21.11/src/main/java/com/example/docs/menu/ModMenuType.java)
+@[code transcludeWith=:::registerMenu](@/reference/1.21.11/src/main/java/com/example/docs/menu/ModMenuTypes.java)
 
 Wir können jetzt den Rückgabewert von `createMenu` in der Block-Entität setzen, um unser Menü zu verwenden:
 

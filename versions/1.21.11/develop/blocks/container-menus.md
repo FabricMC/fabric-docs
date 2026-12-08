@@ -59,7 +59,7 @@ The server-side constructor is called on the server, and because it knows the co
 
 Then we need to register the menu in a new `ModMenuType` class:
 
-@[code transcludeWith=:::registerMenu](@/reference/1.21.11/src/main/java/com/example/docs/menu/ModMenuType.java)
+@[code transcludeWith=:::registerMenu](@/reference/1.21.11/src/main/java/com/example/docs/menu/ModMenuTypes.java)
 
 We can now set the return value of `createMenu` in the block entity to use our menu:
 

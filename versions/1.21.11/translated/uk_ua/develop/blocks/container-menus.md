@@ -59,7 +59,7 @@ resources:
 
 Потім нам потрібно зареєструвати меню в новому класі `ModMenuType`:
 
-@[code transcludeWith=:::registerMenu](@/reference/1.21.11/src/main/java/com/example/docs/menu/ModMenuType.java)
+@[code transcludeWith=:::registerMenu](@/reference/1.21.11/src/main/java/com/example/docs/menu/ModMenuTypes.java)
 
 Тепер ми можемо встановити значення, що повертається `createMenu` в блоці-сутності, щоб використовувати наше меню:
 

@@ -42,7 +42,7 @@ Here's a simple advancement for getting a dirt block:
 @[code lang=java transcludeWith=:::datagen-advancements:simple-advancement](@/reference/1.21.1/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java)
 
 ::: details JSON Output
-@[code lang=json](@/reference/1.21.1/src/main/generated/data/example-mod/advancement/example-mod/get_dirt.json)
+@[code lang=json](@/reference/1.21.1/src/main/generated/data/minecraft/advancement/example-mod/get_dirt.json)
 :::
 
 ## One More Example {#one-more-example}

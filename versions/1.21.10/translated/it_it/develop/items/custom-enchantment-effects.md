@@ -37,7 +37,7 @@ Ora abbiamo un effetto d'incantesimo! Il passaggio finale è creare un incantesi
 
 All'interno di questa classe registreremo anzitutto un nuovo incantesimo, e poi useremo il metodo `configure()` per creare il nostro JSON programmaticamente.
 
-@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/EnchantmentGenerator.java)
+@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/ExampleModEnchantmentGenerator.java)
 
 Prima di procedere dovresti assicurarti che il tuo progetto sia configurato per la generazione di dati; se non sei sicuro, [controlla la pagina corrispondente della documentazione](../data-generation/setup).
 

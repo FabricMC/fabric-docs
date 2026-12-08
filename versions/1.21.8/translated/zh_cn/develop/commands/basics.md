@@ -64,7 +64,7 @@ Command<ServerCommandSource> command = context -> {
 关于如何注册回调，请查看[事件](../events/) 指南。
 :::
 
-该事件应要在你的模组的[入口点](./getting-started/project-structure#entrypoints)中注册。
+该事件应要在你的模组的[入口点](../getting-started/project-structure#entrypoints)中注册。
 
 这个回调有三个参数：
 

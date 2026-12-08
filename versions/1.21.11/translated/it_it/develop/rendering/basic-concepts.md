@@ -172,7 +172,7 @@ La classe `PoseStack` ha i seguenti metodi:
 
 Puoi anche moltiplicare la matrice in cima allo stack usando i quaternioni, che tratteremo nella prossima sezione.
 
-Usando l'esempio di prima, possiamo ingrandire e rimpicciolire il nostro diamante usando il `PoseStack` e il `tickDelta` - che è l'"avanzamento" tra il tick di gioco precedente e quello successivo. Chiariremo questo ulteriormente nella pagina [Rendering nel HUD](./hud#render-tick-counter).
+Usando l'esempio di prima, possiamo ingrandire e rimpicciolire il nostro diamante usando il `PoseStack` e il `tickDelta` - che è l'"avanzamento" tra il tick di gioco precedente e quello successivo. Chiariremo questo ulteriormente nella pagina [Rendering nel HUD](./hud#delta-tracker).
 
 ::: warning
 

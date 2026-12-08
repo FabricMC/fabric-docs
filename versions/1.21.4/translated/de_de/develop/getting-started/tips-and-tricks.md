@@ -66,7 +66,7 @@ Das Anlegen von `Mnemonic Bookmarks` ermöglicht es dur, schnell zu diesen Bookm
 ![Lesezeichen setzen](/assets/develop/misc/using-the-ide/traversing_05.png)
 
 Es ist möglich, im Fenster `Bookmarks` mehrere Lesezeichenlisten gleichzeitig zu erstellen, wenn du sie trennen oder ordnen möchtest.
-[Haltepunkte](../basic-problem-solving#breakpoint) werden dort ebenfalls angezeigt.
+Haltepunkte werden dort ebenfalls angezeigt.
 
 ![Lesezeichen Fenster](/assets/develop/misc/using-the-ide/traversing_06.png)
 

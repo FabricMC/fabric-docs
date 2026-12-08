@@ -196,7 +196,7 @@ IntelliJ will notify you if the "hotswap" was successful.
 ![Hotswap status notifications](/assets/develop/debugging/debug_12.png)
 
 Mixins are an exception. You can set up your Run Configuration to allow them to change at runtime too.
-For more information, check out [Hotswapping Mixins](./getting-started/launching-the-game#hotswapping-mixins).
+For more information, check out [Hotswapping Mixins](./getting-started/intellij-idea/launching-the-game#hotswapping-mixins).
 
 Other changes can be reloaded in-game.
 

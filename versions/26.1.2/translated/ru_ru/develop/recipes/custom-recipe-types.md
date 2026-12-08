@@ -34,7 +34,7 @@ authors:
 
 ## Создание сериализатора рецепта {#creating-a-recipe-serializer}
 
-Сериализатор рецепта использует [`MapCodec`](../codecs/#mapcodec) для чтения рецепта из JSON и `StreamCodec` для его передачи по сети.
+Сериализатор рецепта использует [`MapCodec`](../serialization/codecs/#mapcodec) для чтения рецепта из JSON и `StreamCodec` для его передачи по сети.
 
 Для построения кодека карты нашего рецепта мы воспользуемся методом `RecordCodecBuilder#mapCodec`. Он позволяет объединить существующие кодеки Minecraft в наш собственный:
 

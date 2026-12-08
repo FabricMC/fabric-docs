@@ -76,7 +76,7 @@ Dovremo creare un insieme di texture per gli oggetti, e un insieme di texture pe
 
 ### Texture e Modello dell'Oggetto {#item-textures-and-model}
 
-Queste texture non differiscono da quelle di altri oggetti - devi creare le texture, e creare un modello di oggetto generico generato - tutto questo è coperto dalla guida [Creare il Tuo Primo Oggetto](./first-item#adding-a-texture-and-model).
+Queste texture non differiscono da quelle di altri oggetti - devi creare le texture, e creare un modello di oggetto generico generato - tutto questo è coperto dalla guida [Creare il Tuo Primo Oggetto](./first-item#adding-a-client-item-texture-and-model).
 
 Come esempio, puoi usare le seguenti texture e modelli JSON come riferimento.
 
