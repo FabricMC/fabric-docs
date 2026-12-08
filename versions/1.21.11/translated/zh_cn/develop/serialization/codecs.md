@@ -238,7 +238,7 @@ DataResult<JsonElement> result = mapCodec.encodeStart(JsonOps.INSTANCE, Map.of(
 }
 ```
 
-正如你所见，因为 `Identifier.CODEC` 直接序列化到字符串，所以这样做有效。 对于不序列化为字符串的简单对象，可以通过使用 [xmap及其相关函数](#mutually-convertible-types-and-you) 来转换它们以达到类似的效果。
+正如你所见，因为 `Identifier.CODEC` 直接序列化到字符串，所以这样做有效。 对于不序列化为字符串的简单对象，可以通过使用 [xmap及其相关函数](#mutually-convertible-types) 来转换它们以达到类似的效果。
 
 ### 相互可转换的类型{#mutually-convertible-types}
 

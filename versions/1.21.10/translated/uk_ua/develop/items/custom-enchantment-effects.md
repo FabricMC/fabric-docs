@@ -37,7 +37,7 @@ authors:
 
 У цьому класі ми спочатку зареєструємо нове зачарування, а потім використаємо метод configure() для програмного створення JSON.
 
-@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/EnchantmentGenerator.java)
+@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/ExampleModEnchantmentGenerator.java)
 
 Перш ніж продовжити, ви повинні переконатися, що ваш проєкт налаштовано для створення даних; якщо ви не впевнені, [перегляньте відповідну сторінку документів](../data-generation/setup).
 

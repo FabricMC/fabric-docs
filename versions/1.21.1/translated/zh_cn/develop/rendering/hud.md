@@ -5,7 +5,7 @@ authors:
   - IMB11
 ---
 
-在 [基本渲染概念](./basic-concepts) 页面和[使用绘制上下文](./draw-context) 中，我们已经简要介绍了如何将内容渲染到 Hud，因此在本页中，我们将重点介绍 `HudRenderCallback` 事件和 `deltaTick` 参数。
+在 [基本渲染概念](./basic-concepts) 页面和[使用绘制上下文](./gui-graphics) 中，我们已经简要介绍了如何将内容渲染到 Hud，因此在本页中，我们将重点介绍 `HudRenderCallback` 事件和 `deltaTick` 参数。
 
 ## HudRenderCallback {#hudrendercallback}
 
@@ -15,7 +15,7 @@ authors:
 
 绘制上下文可用于访问游戏提供的各种渲染工具，并访问原始矩阵堆栈。
 
-要了解有关绘制上下文的更多信息，应该查看[使用绘制上下文](./draw-context)页面。
+要了解有关绘制上下文的更多信息，应该查看[使用绘制上下文](./gui-graphics)页面。
 
 ### DeltaTick {#deltatick}
 

@@ -86,7 +86,7 @@ You will need to create a set of textures for the items, and a set of textures f
 
 ### Item Textures and Model {#item-textures-and-model}
 
-These textures are no different to other items - you must create the textures, and create a generic generated item model - which was covered in the [Creating Your First Item](./first-item#adding-a-texture-and-model) guide.
+These textures are no different to other items - you must create the textures, and create a generic generated item model - which was covered in the [Creating Your First Item](./first-item#adding-a-client-item-texture-and-model) guide.
 
 For example purposes, you may use the following textures and model JSON as a reference.
 

@@ -37,7 +37,7 @@ authors:
 
 在这个类中，我们先注册我们的魔咒对象，并使用 `configure()` 方法来在程序中创建 JSON。
 
-@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/EnchantmentGenerator.java)
+@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/ExampleModEnchantmentGenerator.java)
 
 在继续之前，应确保你的项目已为数据生成进行了配置。如果您不确定，请 [查看相关文档页面](../data-generation/setup)。
 

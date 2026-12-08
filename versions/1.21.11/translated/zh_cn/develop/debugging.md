@@ -232,7 +232,7 @@ public class TestItem extends Item {
 ![热交换状态通知](/assets/develop/debugging/debug_12.png)
 
 Mixin 是个例外。 你可以设置运行配置，允许它们在运行时更改。
-更多信息，请参阅[热交换 Mixin](./getting-started/launching-the-game#hotswapping-mixins)。
+更多信息，请参阅[热交换 Mixin](./getting-started/intellij-idea/launching-the-game#hotswapping-mixins)。
 
 其他更改可以在游戏中重新加载。
 

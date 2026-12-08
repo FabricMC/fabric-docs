@@ -6,7 +6,7 @@ authors:
   - ChampionAsh5357
 resources:
   https://fabricmc.net/2026/03/14/261.html: Fabric для Minecraft 26.1
-  ./26.1/fabric-api: Руководство по портированию под Fabric API 26.1
+  ../../../26.1.2/develop/porting/fabric-api: Руководство по портированию под Fabric API 26.1
   https://minecraft.wiki/w/Java_Edition_26.1: Java Edition 26.1 - Minecraft Wiki
   https://github.com/neoforged/.github/blob/main/primers/26.1/index.md: Основы миграции 1.21.11 -> 26.1 от ChampionAsh5357
 ---
@@ -46,7 +46,7 @@ resources:
 После того, как вы обновили скрипт сборки до 26.1, вы можете пройтись по вашему моду и обновить изменённый код, чтобы сделать его совместимым со снапшотом.
 
 - Fabric для Minecraft 26.1 на блоге Fabric'а](https://fabricmc.net/2026/03/14/261.html) содержит объяснения изменений высокого уровня, сделанных для Fabric API 26.1.
-- [Руководство по портированию под Fabric API](./fabric-api) перечисляет переименования Fabric API в снапшотах 26.1 для соответствия названиям Mojang.
+- [Руководство по портированию под Fabric API](../../../26.1.2/develop/porting/fabric-api) перечисляет переименования Fabric API в снапшотах 26.1 для соответствия названиям Mojang.
 - [_Java Edition 26.1_ на Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_26.1) — неофициальное краткое описание содержания обновления.
 - [_ Основы миграции модов с Minecraft 1.21.11 до 26.1_ от NeoForge](https://github.com/neoforged/.github/blob/main/primers/26.1/index.md) описывает миграцию с 1.21.11 до 26.1, обращая внимание только на изменениях в ванильном коде.
 

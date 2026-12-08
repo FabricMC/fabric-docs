@@ -78,7 +78,7 @@ Possiamo ottenere il primo dal codec primitivo nella classe `Codec` menzionato i
 
 :::
 
-Bisogna sottolineare che i codec creati così verranno sempre deserializzati a un'`ImmutableList`. Se invece ti servisse una lista mutabile, puoi usare [xmap](#tipi-convertibili-mutualmente-e-tu) per convertirla ad una durante la deserializzazione.
+Bisogna sottolineare che i codec creati così verranno sempre deserializzati a un'`ImmutableList`. Se invece ti servisse una lista mutabile, puoi usare [xmap](#mutually-convertible-types) per convertirla ad una durante la deserializzazione.
 
 ### Unire i Codec per Classi Simili ai Record {#merging-codecs-for-record-like-classes}
 
@@ -98,7 +98,7 @@ Diamo un'occhiata a come creare un codec per la nostra `CoolBeansClass`:
 
 Ogni linea nel gruppo specifica un codec, il nome di un attributo, e un metodo getter. La chiamata a `Codec#fieldOf` è usata per convertire il codec a un [MapCodec](#mapcodec), e la chiamata a `forGetter` specifica il metodo getter usato per ottenere il valore dell'attributo da un'istanza della classe. Inoltre, la chiamata ad `apply` specifica il costruttore usato per creare nuove istanze. Nota che l'ordine degli attributi nel gruppo dovrebbe essere lo stesso di quello dei parametri nel costruttore.
 
-Puoi anche usare `Codec#optionalFieldOf` in questo contesto per rendere un attributo opzionale, come spiegato nella sezione [Attributi Opzionali](#attributi-opzionali).
+Puoi anche usare `Codec#optionalFieldOf` in questo contesto per rendere un attributo opzionale, come spiegato nella sezione [Attributi Opzionali](#optional-fields).
 
 ### MapCodec, Da Non Confondere Con Codec&lt;Map&gt; {#mapcodec}
 
@@ -112,7 +112,7 @@ Ma quando viene convertito in un `MapCodec<BlockPos>` usando `BlockPos.CODEC.fie
 
 <<< @/reference/latest/src/main/generated/reports/example-mod/codec_examples/map_codec.json
 
-Anche se i Map Codec vengono più frequentemente usati per essere uniti ad altri Map Codec per costruire un codec per l'intero insieme di attributi di una classe, come spiegato nella sezione [Unire i Codec per Classi simili ai Record](#unire-i-codec-per-classi-simili-ai-record) sopra, essi possono anche essere ritrasformati in codec normali usando `MapCodec#codec`, che darà lo stesso risultato di incapsulare il loro valore di input.
+Anche se i Map Codec vengono più frequentemente usati per essere uniti ad altri Map Codec per costruire un codec per l'intero insieme di attributi di una classe, come spiegato nella sezione [Unire i Codec per Classi simili ai Record](#merging-codecs-for-record-like-classes) sopra, essi possono anche essere ritrasformati in codec normali usando `MapCodec#codec`, che darà lo stesso risultato di incapsulare il loro valore di input.
 
 #### Attributi Opzionali {#optional-fields}
 

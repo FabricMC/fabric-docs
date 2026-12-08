@@ -23,7 +23,7 @@ Falls die Fabric API vorhanden ist, kann auf `PotionBrewing.addMix` durch einen 
 
 Als Erstes wird die `Potion` Instanz in einer Variable deklariert. Dabei wird die Initialisierungsklasse benutzt, um die Variable zu belegen.
 
-@[code lang=java transclude={18-27}](@/reference/latest/src/main/java/com/example/docs/potion/ExampleModPotions.java)
+@[code lang=java transclude={18-27}](@/reference/1.20.4/src/main/java/com/example/docs/potion/ExampleModPotions.java)
 
 Es wird eine Instanz der `MobEffectInstance` benutzt, die drei Parameter besitzt:
 
@@ -39,7 +39,7 @@ Um deinen eigenen Effekt zu erstellen, schau bitte in den Leitfaden [Effekte](..
 
 In unsere Klasse, die für das Initialisieren zuständig ist, wird dann die `PotionBrewing.addMix` Methode aufgerufen.
 
-@[code lang=java transclude={30-30}](@/reference/latest/src/main/java/com/example/docs/potion/ExampleModPotions.java)
+@[code lang=java transclude={30-30}](@/reference/1.20.4/src/main/java/com/example/docs/potion/ExampleModPotions.java)
 
 Die `addMix` Methode besitzt 3 Parameter:
 
@@ -51,7 +51,7 @@ Wenn die Fabric API benutzt wird, wird der Mixin Invoker nicht benötigt und die
 
 Das vollständige Beispiel:
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/potion/ExampleModPotions.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/potion/ExampleModPotions.java)
 
 Sobald der Trank registriert wurde, kannst du den Tater-Trank mit einer Kartoffel brauen.
 
@@ -67,4 +67,4 @@ net.fabricmc.fabric.api.registry.FabricPotionBrewing` Methode, benutzt werden.
 
 Ohne de Fabric API ist die Methode `PotionBrewing.addMix` privat. Um auf diese Methode zuzugreifen, verwende den folgenden Mixin Invoker oder verwende einen "Access Widener".
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/mixin/potion/PotionBrewingInvoker.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/mixin/potion/BrewingRecipeRegistryInvoker.java)

@@ -37,7 +37,7 @@ authors:
 
 ## Реєстрація спеціального звуку {#registering-the-custom-sound}
 
-Щоб додати спеціальний звук до мода, зареєструйте SoundEvent у [ініціалізаторі мода](./getting-started/project-structure#entrypoints).
+Щоб додати спеціальний звук до мода, зареєструйте SoundEvent у [ініціалізаторі мода](../getting-started/project-structure#entrypoints).
 
 ```java
 Registry.register(BuiltInRegistriesSOUND_EVENT, ResourceLocation.fromNamespaceAndPath(MOD_ID, "metal_whistle"),

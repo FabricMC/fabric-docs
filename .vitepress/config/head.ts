@@ -96,6 +96,10 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
       dest: "$1develop/getting-started/$2/setting-up",
     },
     {
+      from: /^([0-9.]+[/])?develop[/]basic-problem-solving(?=[/]|$)/,
+      dest: "$1develop/debugging",
+    },
+    {
       from: /^([0-9.]+[/])?develop[/]ide-tips-and-tricks(?=[/]|$)/,
       dest: "$1develop/getting-started/tips-and-tricks/",
     },

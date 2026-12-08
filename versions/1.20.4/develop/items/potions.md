@@ -73,4 +73,4 @@ net.fabricmc.fabric.api.registry.FabricPotionBrewing`.
 Without Fabric API, `PotionBrewing.addMix` will be private. In order to access this method, use
 the following mixin invoker or use an Access Widener.
 
-@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/mixin/potion/PotionBrewingInvoker.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/mixin/potion/BrewingRecipeRegistryInvoker.java)

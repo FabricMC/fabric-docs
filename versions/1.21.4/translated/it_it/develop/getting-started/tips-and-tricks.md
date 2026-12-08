@@ -66,7 +66,7 @@ Creare `Preferiti Mnemonici` ti permette di passare velocemente a quei preferiti
 ![Imposta preferito](/assets/develop/misc/using-the-ide/traversing_05.png)
 
 È possibile creare più liste di preferiti nella finestra `Preferiti` contemporaneamente se vuoi separarli o ordinarli.
-I [Punti di Interruzione](../basic-problem-solving#breakpoint) saranno anche presenti lì.
+I Punti di Interruzione saranno anche presenti lì.
 
 ![Finestra preferiti](/assets/develop/misc/using-the-ide/traversing_06.png)
 

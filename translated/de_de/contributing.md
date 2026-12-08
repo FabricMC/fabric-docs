@@ -11,7 +11,7 @@ Du hast drei Möglichkeiten, zu dieser Website beizutragen:
 - [Inhalte beitragen](#contributing-content)
 - [Zum Framework beitragen](#contributing-framework)
 
-Alle Beiträge müssen unseren [Stilrichtlinien](#stilrichtlinien) entsprechen.
+Alle Beiträge müssen unseren [Stilrichtlinien](#style-guidelines) entsprechen.
 
 ## Übersetzen der Dokumentation {#translating-documentation}
 

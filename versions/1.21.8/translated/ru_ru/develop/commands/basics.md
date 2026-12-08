@@ -64,7 +64,7 @@ Command<ServerCommandSource> command = context -> {
 Сведения о регистрации обратных вызовов смотрите в [События](../events/).
 :::
 
-Событие должно быть зарегистрировано в вашем [инициализаторе мода](./getting-started/project-structure#entrypoints).
+Событие должно быть зарегистрировано в вашем [инициализаторе мода](../getting-started/project-structure#entrypoints).
 
 Обратный вызов имеет три аргумента:
 

@@ -101,7 +101,7 @@ resources:
 
 其次是 `overrides` 对象，它将包含我们针对各个模组的所有依赖项重写。 初始状态下，它包含一个针对 `example-mod` 的空条目，我们可以在其中添加重写内容。
 
-模组对象内部的键可以是 5 种依赖类型之一（`depends`、`recommends`、`suggests`、`conflicts`、`breaks`）。 这些键的值必须是一个 JSON 对象。 该 JSON 对象的结构与 [`fabric.mod.json` 依赖对象](./fabric-mod-json#semantic-versioning)完全一致。
+模组对象内部的键可以是 5 种依赖类型之一（`depends`、`recommends`、`suggests`、`conflicts`、`breaks`）。 这些键的值必须是一个 JSON 对象。 该 JSON 对象的结构与 [`fabric.mod.json` 依赖对象](../../develop/loader/fabric-mod-json#semantic-versioning)完全一致。
 
 键名可以根据需要添加 `+` 或 `-` 前缀（例如 `"+depends"`、`"-breaks"`）。
 
