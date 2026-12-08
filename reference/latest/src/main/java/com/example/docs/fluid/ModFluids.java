@@ -12,7 +12,11 @@ import com.example.docs.item.ModItemIds;
 // #region register
 public class ModFluids {
 	public static final FlowingFluid ACID = register(ModFluidIds.ACID,
-			new AcidFluid(Fluid.Properties.of().bucketItem(ModItemIds.ACID_BUCKET)));
+			new AcidFluid(Fluid.Properties.of()
+					// #region bucket
+					.bucketItem(ModItemIds.ACID_BUCKET)
+					// #endregion bucket
+			));
 
 	private static FlowingFluid register(ResourceKey<Fluid> key, FlowingFluid fluid) {
 		return Registry.register(BuiltInRegistries.FLUID, key, fluid);

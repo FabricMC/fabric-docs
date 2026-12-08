@@ -65,7 +65,7 @@ There is no one "correct" way to draw textures onto a screen, as the `blit(...)`
 
 Generally, it's recommended that you use the overload that specifies the `textureWidth` and `textureHeight` parameters. This is because the `GuiGraphicsExtractor` class will assume these values if you don't provide them, which can sometimes be wrong.
 
-You will also need to specify which render pipeline which your texture will use. For basic textures, this will usually always be `RenderPipelines.GUI_TEXTURED`.
+You will also need to specify which GUI pipeline which your texture will use. For basic textures, this will usually always be `GuiPipeline.TEXTURED`.
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/DrawContextExampleScreen.java#draw_entire_texture
 

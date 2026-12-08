@@ -65,7 +65,7 @@ Es gibt nicht den einen "richtigen" Weg, um Texturen auf einen Bildschirm zu zei
 
 Im Allgemeinen wird empfohlen, dass man die Überladung verwendet, die die Parameter `textureWidth` und `textureHeight` angibt. Der Grund dafür ist, dass die Klasse `GuiGraphics` diese Werte entgegennimmt, wenn du sie nicht angibst, was manchmal falsch sein kann.
 
-Du musst auch angeben, welche Render-Pipeline deine Textur verwenden soll. Für einfache Texturen wird dies normalerweise immer `RenderPipelines.GUI_TEXTURED` sein.
+Du musst auch angeben, welche GUI-Pipeline deine Textur verwenden soll. Für einfache Texturen wird dies normalerweise immer `GuiPipeline.TEXTURED` sein.
 
 @[code lang=java transcludeWith=:::5](@/reference/latest/src/client/java/com/example/docs/rendering/DrawContextExampleScreen.java)
 

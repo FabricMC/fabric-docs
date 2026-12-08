@@ -65,7 +65,7 @@ Non c'è un solo modo "corretto" per disegnare texture su uno schermo, siccome i
 
 Generalmente, è raccomandato usare l'overload che specifica i parametri `textureWidth` e `textureHeight`. Questo perché la classe `GuiGraphics` assumerà questi valori se non li specifichi, e a volte potrebbe sbagliare.
 
-Dovrai anche indicare quale procedura di render debba usare la tua texture. Per texture basilari, di solito sarà sempre `RenderPipelines.GUI_TEXTURED`.
+Dovrai anche indicare quale procedura di render debba usare la tua texture. Per texture basilari, di solito sarà sempre `GuiPipeline.TEXTURED`.
 
 @[code lang=java transcludeWith=:::5](@/reference/latest/src/client/java/com/example/docs/rendering/DrawContextExampleScreen.java)
 

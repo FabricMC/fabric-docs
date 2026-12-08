@@ -4,9 +4,7 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.model.object.equipment.ShieldModel;
 import net.minecraft.client.particle.EndRodParticle;
-import net.minecraft.client.renderer.special.SpecialModelRenderers;
 import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 
 import net.fabricmc.api.ClientModInitializer;
