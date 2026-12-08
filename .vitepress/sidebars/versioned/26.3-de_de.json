@@ -1,0 +1,730 @@
+{
+  "/de_de/develop/": [
+    {
+      "base": "/de_de/develop",
+      "link": "/",
+      "items": [
+        {
+          "collapsed": false,
+          "base": "/de_de/develop/getting-started",
+          "items": [
+            {
+              "link": "/creating-a-project",
+              "text": "Ein Projekt erstellen",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/project-structure",
+              "text": "Projektstruktur",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/setting-up",
+              "text": "Deine Entwicklungsumgebung einrichten",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/opening-a-project",
+              "text": "Ein Projekt öffnen",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/launching-the-game",
+              "text": "Das Spiel starten",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/generating-sources",
+              "text": "Quellcode generieren",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/building-a-mod",
+              "text": "Einen Mod bauen",
+              "base": "/de_de/develop/getting-started"
+            },
+            {
+              "link": "/tips-and-tricks",
+              "text": "Tipps und Tricks für die Entwicklungsumgebung",
+              "base": "/de_de/develop/getting-started"
+            }
+          ],
+          "text": "Erste Schritte"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/items",
+          "items": [
+            {
+              "link": "/first-item",
+              "items": [
+                {
+                  "link": "/food",
+                  "text": "Benutzerdefinierte Nahrung",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/custom-fuel",
+                  "text": "Benutzerdefinierter Brennstoff",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/custom-compostable",
+                  "text": "Benutzerdefiniertes kompostierbares Item",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/potions",
+                  "text": "Benutzerdefinierte Tränke",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/spawn-egg",
+                  "text": "Benutzerdefinierte Spawn-Eier",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/custom-tools",
+                  "text": "Benutzerdefinierte Werkzeuge",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/custom-armor",
+                  "text": "Benutzerdefinierte Rüstung",
+                  "base": "/de_de/develop/items"
+                },
+                {
+                  "link": "/custom-shields",
+                  "text": "Benutzerdefinierte Schilde",
+                  "base": "/de_de/develop/items"
+                }
+              ],
+              "text": "Erstellen deines ersten Gegenstands",
+              "base": "/de_de/develop/items"
+            },
+            {
+              "link": "/item-models",
+              "text": "Item Modelle",
+              "base": "/de_de/develop/items"
+            },
+            {
+              "link": "/item-appearance",
+              "text": "Aussehen des Items",
+              "base": "/de_de/develop/items"
+            },
+            {
+              "link": "/custom-creative-tabs",
+              "text": "Benutzerdefinierte Kreativtabs",
+              "base": "/de_de/develop/items"
+            },
+            {
+              "link": "/custom-item-interactions",
+              "text": "Benutzerdefinierte Item-Interaktionen",
+              "base": "/de_de/develop/items"
+            },
+            {
+              "link": "/custom-enchantment-effects",
+              "text": "Benutzerdefinierte Verzauberungseffekte",
+              "base": "/de_de/develop/items"
+            },
+            {
+              "link": "/custom-data-components",
+              "text": "Benutzerdefinierte Datenkomponenten",
+              "base": "/de_de/develop/items"
+            }
+          ],
+          "text": "Items"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/blocks",
+          "items": [
+            {
+              "link": "/first-block",
+              "text": "Deinen ersten Block erstellen",
+              "base": "/de_de/develop/blocks"
+            },
+            {
+              "link": "/block-models",
+              "text": "Blockmodelle",
+              "base": "/de_de/develop/blocks"
+            },
+            {
+              "link": "/blockstates",
+              "text": "Blockzustände",
+              "base": "/de_de/develop/blocks"
+            },
+            {
+              "link": "/block-entities",
+              "items": [
+                {
+                  "link": "/block-entity-renderer",
+                  "text": "Block Entität Renderer",
+                  "base": "/de_de/develop/blocks"
+                },
+                {
+                  "link": "/block-containers",
+                  "text": "Blockcontainer",
+                  "base": "/de_de/develop/blocks"
+                },
+                {
+                  "link": "/container-menus",
+                  "text": "Containermenüs",
+                  "base": "/de_de/develop/blocks"
+                }
+              ],
+              "text": "Block Entitäten",
+              "base": "/de_de/develop/blocks"
+            },
+            {
+              "link": "/block-tinting",
+              "text": "Blockfärbung",
+              "base": "/de_de/develop/blocks"
+            },
+            {
+              "link": "/workstations",
+              "text": "Arbeitsplätze",
+              "base": "/de_de/develop/blocks"
+            }
+          ],
+          "text": "Blöcke"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/fluids",
+          "items": [
+            {
+              "link": "/first-fluid",
+              "text": "Deine erste Flüssigkeit erstellen",
+              "base": "/de_de/develop/fluids"
+            }
+          ],
+          "text": "Flüssigkeiten"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/entities",
+          "items": [
+            {
+              "link": "/first-entity",
+              "items": [
+                {
+                  "link": "/projectiles",
+                  "text": "Benutzerdefinierte Projektile",
+                  "base": "/de_de/develop/entities"
+                }
+              ],
+              "text": "Deine erste Entität erstellen",
+              "base": "/de_de/develop/entities"
+            },
+            {
+              "link": "/attributes",
+              "text": "Attribute",
+              "base": "/de_de/develop/entities"
+            },
+            {
+              "link": "/effects",
+              "text": "Mobeffekte",
+              "base": "/de_de/develop/entities"
+            },
+            {
+              "link": "/damage-types",
+              "text": "Schadensarten",
+              "base": "/de_de/develop/entities"
+            }
+          ],
+          "text": "Entitäten"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/events",
+          "items": [
+            {
+              "link": "/",
+              "text": "Einführung",
+              "base": "/de_de/develop/events"
+            },
+            {
+              "link": "/loot-tables",
+              "text": "Beutetabellen",
+              "base": "/de_de/develop/events"
+            }
+          ],
+          "text": "Events"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/sounds",
+          "items": [
+            {
+              "link": "/using-sounds",
+              "text": "Sounds abspielen",
+              "base": "/de_de/develop/sounds"
+            },
+            {
+              "link": "/custom",
+              "text": "Benutzerdefinierte Sounds erstellen",
+              "base": "/de_de/develop/sounds"
+            },
+            {
+              "link": "/dynamic-sounds",
+              "text": "Dynamische Sounds",
+              "base": "/de_de/develop/sounds"
+            }
+          ],
+          "text": "Sounds"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/commands",
+          "items": [
+            {
+              "link": "/basics",
+              "text": "Befehle erstellen",
+              "base": "/de_de/develop/commands"
+            },
+            {
+              "link": "/arguments",
+              "text": "Argumente",
+              "base": "/de_de/develop/commands"
+            },
+            {
+              "link": "/suggestions",
+              "text": "Vorschläge",
+              "base": "/de_de/develop/commands"
+            }
+          ],
+          "text": "Befehle"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/recipes",
+          "items": [
+            {
+              "link": "/custom-recipe-types",
+              "text": "Benutzerdefinierte Rezepttypen",
+              "base": "/de_de/develop/recipes"
+            },
+            {
+              "link": "/extending-vanilla-recipes",
+              "text": "Vanilla Rezepte erweitern",
+              "base": "/de_de/develop/recipes"
+            }
+          ],
+          "text": "Rezepte"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/rendering",
+          "items": [
+            {
+              "link": "/basic-concepts",
+              "text": "Grundlegende Rendering-Konzepte",
+              "base": "/de_de/develop/rendering"
+            },
+            {
+              "link": "/gui-graphics",
+              "text": "Zeichnen im GUI",
+              "base": "/de_de/develop/rendering"
+            },
+            {
+              "link": "/hud",
+              "text": "Auf dem HUD rendern",
+              "base": "/de_de/develop/rendering"
+            },
+            {
+              "link": "/world",
+              "text": "Rendering in der Welt",
+              "base": "/de_de/develop/rendering"
+            },
+            {
+              "base": "/de_de/develop/rendering/gui",
+              "items": [
+                {
+                  "link": "/custom-screens",
+                  "text": "Benutzerdefinierte Oberflächen",
+                  "base": "/de_de/develop/rendering/gui"
+                },
+                {
+                  "link": "/custom-widgets",
+                  "text": "Eigene Widgets",
+                  "base": "/de_de/develop/rendering/gui"
+                }
+              ],
+              "text": "GUIs und Oberflächen"
+            },
+            {
+              "base": "/de_de/develop/rendering/particles",
+              "items": [
+                {
+                  "link": "/creating-particles",
+                  "text": "Erstellen von benutzerdefinierten Partikeln",
+                  "base": "/de_de/develop/rendering/particles"
+                }
+              ],
+              "text": "Partikel"
+            }
+          ],
+          "text": "Rendering"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/data-generation",
+          "items": [
+            {
+              "link": "/setup",
+              "text": "Einrichtung der Datengenerierung",
+              "base": "/de_de/develop/data-generation"
+            },
+            {
+              "text": "Client-Ressourcen",
+              "items": [
+                {
+                  "link": "/translations",
+                  "text": "Generierung von Übersetzungen",
+                  "base": "/de_de/develop/data-generation"
+                },
+                {
+                  "text": "Modellgenerierung",
+                  "items": [
+                    {
+                      "link": "/block-models",
+                      "text": "Generation von Blockmodellen",
+                      "base": "/de_de/develop/data-generation"
+                    },
+                    {
+                      "link": "/item-models",
+                      "text": "Generierung von Item Modellen",
+                      "base": "/de_de/develop/data-generation"
+                    }
+                  ],
+                  "base": "/de_de/develop/data-generation"
+                }
+              ],
+              "base": "/de_de/develop/data-generation"
+            },
+            {
+              "text": "Server-Ressourcen",
+              "items": [
+                {
+                  "link": "/advancements",
+                  "text": "Generierung von Fortschritten",
+                  "base": "/de_de/develop/data-generation"
+                },
+                {
+                  "link": "/enchantments",
+                  "text": "Generierung von Verzauberungen",
+                  "base": "/de_de/develop/data-generation"
+                },
+                {
+                  "link": "/loot-tables",
+                  "text": "Generierung von Beutetabellen",
+                  "base": "/de_de/develop/data-generation"
+                },
+                {
+                  "link": "/recipes",
+                  "text": "Generierung von Rezepten",
+                  "base": "/de_de/develop/data-generation"
+                },
+                {
+                  "link": "/tags",
+                  "text": "Generierung von Tags",
+                  "base": "/de_de/develop/data-generation"
+                },
+                {
+                  "text": "Weltgenerierung",
+                  "items": [
+                    {
+                      "link": "/features",
+                      "text": "Generierung von Merkmalen",
+                      "base": "/de_de/develop/data-generation"
+                    }
+                  ],
+                  "base": "/de_de/develop/data-generation"
+                }
+              ],
+              "base": "/de_de/develop/data-generation"
+            }
+          ],
+          "text": "Datengenerierung"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/registries",
+          "items": [
+            {
+              "link": "/dynamic-registry",
+              "text": "Dynamische Registries",
+              "base": "/de_de/develop/registries"
+            }
+          ],
+          "text": "Registries"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/serialization",
+          "items": [
+            {
+              "link": "/codecs",
+              "text": "Codecs",
+              "base": "/de_de/develop/serialization"
+            },
+            {
+              "link": "/data-attachments",
+              "text": "Datenanhänge",
+              "base": "/de_de/develop/serialization"
+            },
+            {
+              "link": "/saved-data",
+              "text": "Gespeicherte Daten",
+              "base": "/de_de/develop/serialization"
+            }
+          ],
+          "text": "Serialisierung"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/loom",
+          "items": [
+            {
+              "link": "/",
+              "text": "Einführung",
+              "base": "/de_de/develop/loom"
+            },
+            {
+              "link": "/fabric-api",
+              "text": "Fabric API DSL",
+              "base": "/de_de/develop/loom"
+            },
+            {
+              "link": "/options",
+              "text": "Erweiterungsoptionen",
+              "base": "/de_de/develop/loom"
+            },
+            {
+              "link": "/production-run-tasks",
+              "text": "Laufaufgaben für die Produktivumgebung",
+              "base": "/de_de/develop/loom"
+            },
+            {
+              "link": "/classpath-groups",
+              "text": "Klassenpfadgruppen",
+              "base": "/de_de/develop/loom"
+            },
+            {
+              "link": "/tasks",
+              "text": "Andere Aufgaben",
+              "base": "/de_de/develop/loom"
+            }
+          ],
+          "text": "Loom"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/loader",
+          "items": [
+            {
+              "link": "/",
+              "text": "Einführung",
+              "base": "/de_de/develop/loader"
+            },
+            {
+              "link": "/fabric-mod-json",
+              "text": "fabric.mod.json",
+              "base": "/de_de/develop/loader"
+            }
+          ],
+          "text": "Loader"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/porting",
+          "items": [
+            {
+              "link": "/",
+              "items": [
+                {
+                  "base": "/de_de/26.1/develop/porting",
+                  "link": "/fabric-api",
+                  "text": "Fabric API"
+                }
+              ],
+              "text": "Zu 26.2 portieren",
+              "base": "/de_de/develop/porting"
+            },
+            {
+              "link": "/mappings/",
+              "items": [
+                {
+                  "base": "/de_de/1.21.11/develop/porting/mappings",
+                  "link": "/loom",
+                  "text": "Loom (Gradle)"
+                },
+                {
+                  "base": "/de_de/1.21.11/develop/porting/mappings",
+                  "link": "/ravel",
+                  "text": "Ravel (IntelliJ IDEA)"
+                }
+              ],
+              "text": "Mappings migrieren",
+              "base": "/de_de/develop/porting"
+            }
+          ],
+          "text": "Portierung"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/mixins",
+          "items": [
+            {
+              "link": "/bytecode",
+              "text": "Java Bytecode",
+              "base": "/de_de/develop/mixins"
+            },
+            {
+              "link": "/accessors",
+              "text": "Accessors",
+              "base": "/de_de/develop/mixins"
+            }
+          ],
+          "text": "Mixins"
+        },
+        {
+          "collapsed": true,
+          "base": "/de_de/develop/class-tweakers",
+          "items": [
+            {
+              "link": "/",
+              "text": "Einführung",
+              "base": "/de_de/develop/class-tweakers"
+            },
+            {
+              "link": "/access-widening",
+              "text": "Zugriffserweiterung",
+              "base": "/de_de/develop/class-tweakers"
+            },
+            {
+              "link": "/interface-injection",
+              "text": "Interface-Injektion",
+              "base": "/de_de/develop/class-tweakers"
+            },
+            {
+              "link": "/enum-extension",
+              "text": "Enum Erweiterung",
+              "base": "/de_de/develop/class-tweakers"
+            }
+          ],
+          "text": "Klassenoptimierer"
+        },
+        {
+          "collapsed": true,
+          "text": "Sonstige Seiten",
+          "items": [
+            {
+              "link": "/automatic-testing",
+              "text": "Automatisiertes Testen",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/debugging",
+              "text": "Mods debuggen",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/game-rules",
+              "text": "Spielregeln",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/key-mappings",
+              "text": "Tastenbelegung",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/networking",
+              "text": "Networking",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/resource-conditions",
+              "text": "Ressourcenbedingungen",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/statistics",
+              "text": "Statistiken",
+              "base": "/de_de/develop"
+            },
+            {
+              "link": "/text-and-translations",
+              "text": "Text und Übersetzungen",
+              "base": "/de_de/develop"
+            }
+          ],
+          "base": "/de_de/develop"
+        }
+      ],
+      "text": "Leitfäden für Entwickler"
+    }
+  ],
+  "/de_de/players/": [
+    {
+      "base": "/de_de/players",
+      "link": "/",
+      "items": [
+        {
+          "link": "/installing-java/",
+          "text": "Java installieren",
+          "base": "/de_de/players"
+        },
+        {
+          "link": "/installing-fabric/",
+          "text": "Fabric installieren",
+          "base": "/de_de/players"
+        },
+        {
+          "link": "/updating-fabric/",
+          "text": "Fabric aktualisieren",
+          "base": "/de_de/players"
+        },
+        {
+          "link": "/finding-mods",
+          "text": "Mods finden",
+          "base": "/de_de/players"
+        },
+        {
+          "link": "/installing-mods",
+          "text": "Mods installieren",
+          "base": "/de_de/players"
+        },
+        {
+          "base": "/de_de/players/troubleshooting",
+          "items": [
+            {
+              "link": "/uploading-logs",
+              "text": "Deine Logs hochladen",
+              "base": "/de_de/players/troubleshooting"
+            },
+            {
+              "link": "/crash-reports",
+              "text": "Absturzberichte",
+              "base": "/de_de/players/troubleshooting"
+            },
+            {
+              "link": "/dependency-overrides",
+              "text": "Überschreiben von Abhängigkeiten",
+              "base": "/de_de/players/troubleshooting"
+            }
+          ],
+          "text": "Problembehandlung"
+        },
+        {
+          "link": "/faq",
+          "text": "Häufig gestellte Fragen",
+          "base": "/de_de/players"
+        }
+      ],
+      "text": "Leitfäden für Spieler"
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "/uk_ua/develop/": [
+    {
+      "base": "/uk_ua/develop",
+      "link": "/",
+      "items": [
+        {
+          "collapsed": false,
+          "base": "/uk_ua/develop/getting-started",
+          "items": [
+            {
+              "link": "/creating-a-project",
+              "text": "Створення проєкту",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/project-structure",
+              "text": "Структура проєкту",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/setting-up",
+              "text": "Налаштування вашого IDE",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/opening-a-project",
+              "text": "Відкриття проєкту",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/launching-the-game",
+              "text": "Запуск гри",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/generating-sources",
+              "text": "Генерація джерел",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/building-a-mod",
+              "text": "Збирання мода",
+              "base": "/uk_ua/develop/getting-started"
+            },
+            {
+              "link": "/tips-and-tricks",
+              "text": "Поради та підказки IDE",
+              "base": "/uk_ua/develop/getting-started"
+            }
+          ],
+          "text": "Перші кроки"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/items",
+          "items": [
+            {
+              "link": "/first-item",
+              "items": [
+                {
+                  "link": "/food",
+                  "text": "Власна їжа",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/custom-fuel",
+                  "text": "Власне паливо",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/custom-compostable",
+                  "text": "Власні компостовані предмети",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/potions",
+                  "text": "Власні зілля",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/spawn-egg",
+                  "text": "Власні яйця виклику",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/custom-tools",
+                  "text": "Власні інструменти та зброя",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/custom-armor",
+                  "text": "Власні обладунки",
+                  "base": "/uk_ua/develop/items"
+                },
+                {
+                  "link": "/custom-shields",
+                  "text": "Власні щити",
+                  "base": "/uk_ua/develop/items"
+                }
+              ],
+              "text": "Створення вашого першого предмета",
+              "base": "/uk_ua/develop/items"
+            },
+            {
+              "link": "/item-models",
+              "text": "Моделі предмета",
+              "base": "/uk_ua/develop/items"
+            },
+            {
+              "link": "/item-appearance",
+              "text": "Зовнішній вигляд предметів",
+              "base": "/uk_ua/develop/items"
+            },
+            {
+              "link": "/custom-creative-tabs",
+              "text": "Власні вкладки творчості",
+              "base": "/uk_ua/develop/items"
+            },
+            {
+              "link": "/custom-item-interactions",
+              "text": "Власні інтерактивні предмети",
+              "base": "/uk_ua/develop/items"
+            },
+            {
+              "link": "/custom-enchantment-effects",
+              "text": "Власні ефекти зачарування",
+              "base": "/uk_ua/develop/items"
+            },
+            {
+              "link": "/custom-data-components",
+              "text": "Власні компоненти даних",
+              "base": "/uk_ua/develop/items"
+            }
+          ],
+          "text": "Предмети"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/blocks",
+          "items": [
+            {
+              "link": "/first-block",
+              "text": "Створення вашого першого блока",
+              "base": "/uk_ua/develop/blocks"
+            },
+            {
+              "link": "/block-models",
+              "text": "Моделі блока",
+              "base": "/uk_ua/develop/blocks"
+            },
+            {
+              "link": "/blockstates",
+              "text": "Стани блока",
+              "base": "/uk_ua/develop/blocks"
+            },
+            {
+              "link": "/block-entities",
+              "items": [
+                {
+                  "link": "/block-entity-renderer",
+                  "text": "Рендер блока-сутності",
+                  "base": "/uk_ua/develop/blocks"
+                },
+                {
+                  "link": "/block-containers",
+                  "text": "Блоки-контейнери",
+                  "base": "/uk_ua/develop/blocks"
+                },
+                {
+                  "link": "/container-menus",
+                  "text": "Меню контейнерів",
+                  "base": "/uk_ua/develop/blocks"
+                }
+              ],
+              "text": "Блоки-сутності",
+              "base": "/uk_ua/develop/blocks"
+            },
+            {
+              "link": "/block-tinting",
+              "text": "Відтінки блока",
+              "base": "/uk_ua/develop/blocks"
+            },
+            {
+              "link": "/workstations",
+              "text": "Робочі станки",
+              "base": "/uk_ua/develop/blocks"
+            }
+          ],
+          "text": "Блоки"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/fluids",
+          "items": [
+            {
+              "link": "/first-fluid",
+              "text": "Створення вашої першої рідини",
+              "base": "/uk_ua/develop/fluids"
+            }
+          ],
+          "text": "Рідини"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/entities",
+          "items": [
+            {
+              "link": "/first-entity",
+              "items": [
+                {
+                  "link": "/projectiles",
+                  "text": "Власні снаряди",
+                  "base": "/uk_ua/develop/entities"
+                }
+              ],
+              "text": "Створення вашої першої сутності",
+              "base": "/uk_ua/develop/entities"
+            },
+            {
+              "link": "/attributes",
+              "text": "Атрибути",
+              "base": "/uk_ua/develop/entities"
+            },
+            {
+              "link": "/effects",
+              "text": "Ефекти моба",
+              "base": "/uk_ua/develop/entities"
+            },
+            {
+              "link": "/damage-types",
+              "text": "Типи шкоди",
+              "base": "/uk_ua/develop/entities"
+            }
+          ],
+          "text": "Сутності"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/events",
+          "items": [
+            {
+              "link": "/",
+              "text": "Вступ",
+              "base": "/uk_ua/develop/events"
+            },
+            {
+              "link": "/loot-tables",
+              "text": "Таблиці здобичі",
+              "base": "/uk_ua/develop/events"
+            }
+          ],
+          "text": "Події"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/sounds",
+          "items": [
+            {
+              "link": "/using-sounds",
+              "text": "Відтворення звуків",
+              "base": "/uk_ua/develop/sounds"
+            },
+            {
+              "link": "/custom",
+              "text": "Створення власних звуків",
+              "base": "/uk_ua/develop/sounds"
+            },
+            {
+              "link": "/dynamic-sounds",
+              "text": "Динамічні звуки",
+              "base": "/uk_ua/develop/sounds"
+            }
+          ],
+          "text": "Звуки"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/commands",
+          "items": [
+            {
+              "link": "/basics",
+              "text": "Створення команд",
+              "base": "/uk_ua/develop/commands"
+            },
+            {
+              "link": "/arguments",
+              "text": "Аргументи команд",
+              "base": "/uk_ua/develop/commands"
+            },
+            {
+              "link": "/suggestions",
+              "text": "Пропозиції команд",
+              "base": "/uk_ua/develop/commands"
+            }
+          ],
+          "text": "Команди"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/recipes",
+          "items": [
+            {
+              "link": "/custom-recipe-types",
+              "text": "Власні типи рецептів",
+              "base": "/uk_ua/develop/recipes"
+            },
+            {
+              "link": "/extending-vanilla-recipes",
+              "text": "Розширення стандартних рецептів",
+              "base": "/uk_ua/develop/recipes"
+            }
+          ],
+          "text": "Рецепти"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/rendering",
+          "items": [
+            {
+              "link": "/basic-concepts",
+              "text": "Основні концепції рендера",
+              "base": "/uk_ua/develop/rendering"
+            },
+            {
+              "link": "/gui-graphics",
+              "text": "Малювання в GUI",
+              "base": "/uk_ua/develop/rendering"
+            },
+            {
+              "link": "/hud",
+              "text": "Рендер у HUD",
+              "base": "/uk_ua/develop/rendering"
+            },
+            {
+              "link": "/world",
+              "text": "Рендер у світі",
+              "base": "/uk_ua/develop/rendering"
+            },
+            {
+              "base": "/uk_ua/develop/rendering/gui",
+              "items": [
+                {
+                  "link": "/custom-screens",
+                  "text": "Власні екрани",
+                  "base": "/uk_ua/develop/rendering/gui"
+                },
+                {
+                  "link": "/custom-widgets",
+                  "text": "Власні віджети",
+                  "base": "/uk_ua/develop/rendering/gui"
+                }
+              ],
+              "text": "Графічні інтерфейси та екрани"
+            },
+            {
+              "base": "/uk_ua/develop/rendering/particles",
+              "items": [
+                {
+                  "link": "/creating-particles",
+                  "text": "Створення власних частинок",
+                  "base": "/uk_ua/develop/rendering/particles"
+                }
+              ],
+              "text": "Частинки"
+            }
+          ],
+          "text": "Рендер"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/data-generation",
+          "items": [
+            {
+              "link": "/setup",
+              "text": "Налаштування генерації даних",
+              "base": "/uk_ua/develop/data-generation"
+            },
+            {
+              "text": "Клієнтські ресурси",
+              "items": [
+                {
+                  "link": "/translations",
+                  "text": "Генерація перекладу",
+                  "base": "/uk_ua/develop/data-generation"
+                },
+                {
+                  "text": "Генерація моделі",
+                  "items": [
+                    {
+                      "link": "/block-models",
+                      "text": "Генерація моделі блока",
+                      "base": "/uk_ua/develop/data-generation"
+                    },
+                    {
+                      "link": "/item-models",
+                      "text": "Генерація моделі предмета",
+                      "base": "/uk_ua/develop/data-generation"
+                    }
+                  ],
+                  "base": "/uk_ua/develop/data-generation"
+                }
+              ],
+              "base": "/uk_ua/develop/data-generation"
+            },
+            {
+              "text": "Серверні ресурси",
+              "items": [
+                {
+                  "link": "/advancements",
+                  "text": "Генерація досягнень",
+                  "base": "/uk_ua/develop/data-generation"
+                },
+                {
+                  "link": "/enchantments",
+                  "text": "Генерація зачарувань",
+                  "base": "/uk_ua/develop/data-generation"
+                },
+                {
+                  "link": "/loot-tables",
+                  "text": "Генерація таблиць здобичі",
+                  "base": "/uk_ua/develop/data-generation"
+                },
+                {
+                  "link": "/recipes",
+                  "text": "Генерація рецептів",
+                  "base": "/uk_ua/develop/data-generation"
+                },
+                {
+                  "link": "/tags",
+                  "text": "Генерація теґів",
+                  "base": "/uk_ua/develop/data-generation"
+                },
+                {
+                  "text": "Генерація світу",
+                  "items": [
+                    {
+                      "link": "/features",
+                      "text": "Генерація функцій",
+                      "base": "/uk_ua/develop/data-generation"
+                    }
+                  ],
+                  "base": "/uk_ua/develop/data-generation"
+                }
+              ],
+              "base": "/uk_ua/develop/data-generation"
+            }
+          ],
+          "text": "Генерація даних"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/registries",
+          "items": [
+            {
+              "link": "/dynamic-registry",
+              "text": "Динамічні реєстри",
+              "base": "/uk_ua/develop/registries"
+            }
+          ],
+          "text": "Реєстри"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/serialization",
+          "items": [
+            {
+              "link": "/codecs",
+              "text": "Кодеки",
+              "base": "/uk_ua/develop/serialization"
+            },
+            {
+              "link": "/data-attachments",
+              "text": "Укладення даних",
+              "base": "/uk_ua/develop/serialization"
+            },
+            {
+              "link": "/saved-data",
+              "text": "Збережені даних",
+              "base": "/uk_ua/develop/serialization"
+            }
+          ],
+          "text": "Серіалізація"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/loom",
+          "items": [
+            {
+              "link": "/",
+              "text": "Вступ",
+              "base": "/uk_ua/develop/loom"
+            },
+            {
+              "link": "/fabric-api",
+              "text": "Fabric API DSL",
+              "base": "/uk_ua/develop/loom"
+            },
+            {
+              "link": "/options",
+              "text": "Розширені налаштування",
+              "base": "/uk_ua/develop/loom"
+            },
+            {
+              "link": "/production-run-tasks",
+              "text": "Запуск виробничих завдань",
+              "base": "/uk_ua/develop/loom"
+            },
+            {
+              "link": "/classpath-groups",
+              "text": "Групи шляху класів",
+              "base": "/uk_ua/develop/loom"
+            },
+            {
+              "link": "/tasks",
+              "text": "Інші завдання",
+              "base": "/uk_ua/develop/loom"
+            }
+          ],
+          "text": "Loom"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/loader",
+          "items": [
+            {
+              "link": "/",
+              "text": "Вступ",
+              "base": "/uk_ua/develop/loader"
+            },
+            {
+              "link": "/fabric-mod-json",
+              "text": "fabric.mod.json",
+              "base": "/uk_ua/develop/loader"
+            }
+          ],
+          "text": "Завантажувач"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/porting",
+          "items": [
+            {
+              "link": "/",
+              "items": [
+                {
+                  "base": "/uk_ua/26.1/develop/porting",
+                  "link": "/fabric-api",
+                  "text": "Fabric API"
+                }
+              ],
+              "text": "Портування до 26.2",
+              "base": "/uk_ua/develop/porting"
+            },
+            {
+              "link": "/mappings/",
+              "items": [
+                {
+                  "base": "/uk_ua/1.21.11/develop/porting/mappings",
+                  "link": "/loom",
+                  "text": "Loom (Gradle)"
+                },
+                {
+                  "base": "/uk_ua/1.21.11/develop/porting/mappings",
+                  "link": "/ravel",
+                  "text": "Ravel (IntelliJ IDEA)"
+                }
+              ],
+              "text": "Міграція мапінгів",
+              "base": "/uk_ua/develop/porting"
+            }
+          ],
+          "text": "Портування"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/mixins",
+          "items": [
+            {
+              "link": "/bytecode",
+              "text": "Байт-код Java",
+              "base": "/uk_ua/develop/mixins"
+            },
+            {
+              "link": "/accessors",
+              "text": "Засіб доступу",
+              "base": "/uk_ua/develop/mixins"
+            }
+          ],
+          "text": "Міксини"
+        },
+        {
+          "collapsed": true,
+          "base": "/uk_ua/develop/class-tweakers",
+          "items": [
+            {
+              "link": "/",
+              "text": "Вступ",
+              "base": "/uk_ua/develop/class-tweakers"
+            },
+            {
+              "link": "/access-widening",
+              "text": "Розширення доступу",
+              "base": "/uk_ua/develop/class-tweakers"
+            },
+            {
+              "link": "/interface-injection",
+              "text": "Упровадження інтерфейсу",
+              "base": "/uk_ua/develop/class-tweakers"
+            },
+            {
+              "link": "/enum-extension",
+              "text": "Розширення переліку",
+              "base": "/uk_ua/develop/class-tweakers"
+            }
+          ],
+          "text": "Твікери класу"
+        },
+        {
+          "collapsed": true,
+          "text": "Інші сторінки",
+          "items": [
+            {
+              "link": "/automatic-testing",
+              "text": "Автотестування",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/debugging",
+              "text": "Налагодження модів",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/game-rules",
+              "text": "Ігрові правила",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/key-mappings",
+              "text": "Призначення клавіш",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/networking",
+              "text": "Мережа",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/resource-conditions",
+              "text": "Умови ресурсів",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/statistics",
+              "text": "Статистика",
+              "base": "/uk_ua/develop"
+            },
+            {
+              "link": "/text-and-translations",
+              "text": "Текст і переклади",
+              "base": "/uk_ua/develop"
+            }
+          ],
+          "base": "/uk_ua/develop"
+        }
+      ],
+      "text": "Посібник для розробників"
+    }
+  ],
+  "/uk_ua/players/": [
+    {
+      "base": "/uk_ua/players",
+      "link": "/",
+      "items": [
+        {
+          "link": "/installing-java/",
+          "text": "Установлення Java",
+          "base": "/uk_ua/players"
+        },
+        {
+          "link": "/installing-fabric/",
+          "text": "Установлення Fabric",
+          "base": "/uk_ua/players"
+        },
+        {
+          "link": "/updating-fabric/",
+          "text": "Оновлення Fabric",
+          "base": "/uk_ua/players"
+        },
+        {
+          "link": "/finding-mods",
+          "text": "Пошук модів",
+          "base": "/uk_ua/players"
+        },
+        {
+          "link": "/installing-mods",
+          "text": "Установлення модів",
+          "base": "/uk_ua/players"
+        },
+        {
+          "base": "/uk_ua/players/troubleshooting",
+          "items": [
+            {
+              "link": "/uploading-logs",
+              "text": "Вивантаження журналів",
+              "base": "/uk_ua/players/troubleshooting"
+            },
+            {
+              "link": "/crash-reports",
+              "text": "Звіти про збої",
+              "base": "/uk_ua/players/troubleshooting"
+            },
+            {
+              "link": "/dependency-overrides",
+              "text": "Перевизначення залежностей",
+              "base": "/uk_ua/players/troubleshooting"
+            }
+          ],
+          "text": "Усунення проблем"
+        },
+        {
+          "link": "/faq",
+          "text": "Поширені питання",
+          "base": "/uk_ua/players"
+        }
+      ],
+      "text": "Посібники для гравців"
+    }
+  ]
+}
