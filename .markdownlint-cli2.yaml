@@ -173,8 +173,8 @@ customRules:
   - ./node_modules/markdownlint-rule-titlecase/rule.js
 globs:
   - "**/*.md"
-  - "!.git/**"
-  - "!node_modules/**"
+  - "!.git/**/*"
+  - "!node_modules/**/*"
   - "!README.md"
-  - "!translated/**"
-  - "!versions/**"
+  - "!translated/**/*"
+  - "!versions/**/*"
