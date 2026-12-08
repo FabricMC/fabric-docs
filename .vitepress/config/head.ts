@@ -9,10 +9,9 @@ type NewHeadContext = {
   hash: string;
   origin: string;
   isNotFound: boolean | undefined;
-  isVersioned: boolean;
   title: string;
   description: string;
-  lastUpdated: number | undefined;
+  lastUpdated?: number;
   siteName: string;
 };
 
@@ -108,13 +107,16 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
 
   const localePrefix = /^(?!en)..[_-]..$/.test(split[0]) ? `/${split.shift()}/` : "/";
 
-  split[0] = (
-    versionRedirects[split[0]]
-    || versionRedirects[`${split[0]}.0`]
-    || (/^[0-9]+[.][0-9]+([.][0-9]+)?$/.test(split[0]) ? "" : split[0])
-  ).replace(/[.]0$/, "");
-  if (!split[0] || split[0] === context.latestVersion) {
+  const version =
+    (
+      versionRedirects[split[0]]
+      || versionRedirects[`${split[0]}.0`]
+      || (/^[0-9]+[.][0-9]+([.][0-9]+)?$/.test(split[0]) ? "" : split[0])
+    ).replace(/[.]0$/, "") || context.latestVersion;
+  if (version === context.latestVersion) {
     split.splice(0, 1);
+  } else {
+    split[0] = version;
   }
 
   const seenPaths = new Set([split.join("/")]);
@@ -159,14 +161,15 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     ["meta", { property: "og:locale", content: ogLocale }],
   ];
 
-  if ((context.lastUpdated || 0) > 0) {
+  context.lastUpdated ||= 0;
+  if (context.lastUpdated > 0) {
     returned.push([
       "meta",
-      { property: "article:modified_time", content: new Date(context.lastUpdated!).toISOString() },
+      { property: "article:modified_time", content: new Date(context.lastUpdated).toISOString() },
     ]);
   }
 
-  if (context.isNotFound || context.isVersioned) {
+  if (context.isNotFound || version !== context.latestVersion) {
     returned.push(["meta", { name: "robots", content: "none" }]);
   }
 
@@ -182,12 +185,6 @@ export const getClientTransformHead = () => {
       description: document.querySelector("head meta[name=description]")!.getAttribute("content")!,
       siteName: document.title.split("|").at(-1)!.trim(),
       isNotFound: document.title.startsWith("404 | "),
-
-      // only used for the OpenGraph tag, does not matter on the client side
-      lastUpdated: undefined,
-
-      // only used for the robots tag, does not matter on the client side
-      isVersioned: false,
     });
 
     if (typeof headData === "string") {
@@ -217,7 +214,7 @@ export const pageToVersionsMap = new Map<string, Set<string>>();
 
 export const getBuildTransformHead = (): Config["transformHead"] => (context) => {
   if (!/(^|[/])translated[/]/.test(context.pageData.filePath)) {
-    const version = (context.pageData.frontmatter.version as string) ?? LATEST_VERSION;
+    const version = (context.pageData.frontmatter.version as string) || LATEST_VERSION;
     const purePath = (context.pageData.frontmatter.purePath as string) ?? "404";
 
     if (!pageToVersionsMap.has(purePath)) {
@@ -235,7 +232,6 @@ export const getBuildTransformHead = (): Config["transformHead"] => (context) =>
     description: context.pageData.description,
     title: context.pageData.title,
     isNotFound: context.pageData.isNotFound,
-    isVersioned: context.pageData.filePath.startsWith("versions/"),
     siteName: context.siteData.locales[context.siteData.localeIndex!].title!,
     lastUpdated: context.pageData.lastUpdated,
   });
