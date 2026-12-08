@@ -176,5 +176,4 @@ globs:
   - "!.git/**/*"
   - "!node_modules/**/*"
   - "!README.md"
-  - "!translated/**/*"
-  - "!versions/**/*"
+  - "!**/translated/**/*"
