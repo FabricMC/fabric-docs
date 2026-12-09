@@ -71,7 +71,7 @@ public class CustomRenderPipeline implements ClientModInitializer {
 		LevelExtractionEvents.END_EXTRACTION.register(this::extractWaypoint);
 		LevelRenderEvents.BEFORE_RENDER_PASS.register(this::prepare);
 		LevelRenderEvents.AFTER_TRANSLUCENT_TERRAIN.register(this::draw);
-		LevelRenderEvents.END_MAIN.register(_ -> STAGED_BUFFER.endFrame());
+		LevelRenderEvents.AFTER_RENDER_PASS.register(_ -> STAGED_BUFFER.endFrame());
 	}
 
 	// #region custom_pipelines_extraction_phase
