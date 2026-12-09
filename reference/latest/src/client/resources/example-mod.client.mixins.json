@@ -5,7 +5,6 @@
   "client": [
     "ExampleClientMixin",
     "GameRendererMixin",
-    "LevelRendererMixin",
     "TitleScreenMixin",
     "accessor.HudAccessor"
   ],
