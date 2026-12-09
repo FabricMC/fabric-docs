@@ -4,16 +4,20 @@ import java.util.Optional;
 
 import com.mojang.blaze3d.pipeline.RenderPipeline;
 import com.mojang.blaze3d.systems.RenderSystem;
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import com.mojang.renderpearl.api.buffers.GpuBufferSlice;
 import com.mojang.renderpearl.api.commands.RenderPass;
+import com.mojang.renderpearl.api.pipeline.BlendFunction;
+import com.mojang.renderpearl.api.pipeline.ColorTargetState;
 import com.mojang.renderpearl.api.pipeline.PrimitiveTopology;
 import org.joml.Matrix4f;
 import org.joml.Matrix4fc;
 import org.joml.Vector3f;
 import org.joml.Vector4f;
 
+import net.minecraft.client.renderer.BindGroupLayouts;
 import net.minecraft.client.renderer.StagedVertexBuffer;
 import net.minecraft.client.renderer.pipeline.RenderPipelines;
 import net.minecraft.client.renderer.rendertype.RenderType;
@@ -24,17 +28,25 @@ import net.fabricmc.fabric.api.client.rendering.v1.level.LevelExtractionContext;
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelExtractionEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelTerrainRenderContext;
+import net.fabricmc.fabric.api.client.rendering.v1.level.LevelTranslucentRenderContext;
 
 import com.example.docs.ExampleMod;
 
 public class CustomRenderPipeline implements ClientModInitializer {
 	private static CustomRenderPipeline instance;
 	// #region custom_pipelines_define_pipeline
-	private static final RenderPipeline FILLED_THROUGH_WALLS = RenderPipelines.register(RenderPipeline.builder(RenderPipelines.DEBUG_FILLED_SNIPPET)
+	private static final RenderPipeline FILLED_THROUGH_WALLS = RenderPipeline.builder(RenderPipelines.GLOBALS_SNIPPET)
 			.withLocation(ExampleMod.id("pipeline/debug_filled_box_through_walls"))
+			.withBindGroupLayout(BindGroupLayouts.PROJECTION)
+			.withBindGroupLayout(BindGroupLayouts.DYNAMIC_TRANSFORMS)
+			.withFragmentShader("core/position_color")
+			.withCull(false)
+			.withVertexShader("core/position_color")
+			.withVertexBinding(0, DefaultVertexFormat.POSITION_COLOR)
+			.withPrimitiveTopology(PrimitiveTopology.QUADS)
+			.withColorTargetState(new ColorTargetState(BlendFunction.TRANSLUCENT))
 			.withDepthStencilState(Optional.empty())
-			.build()
-	);
+			.build();
 	// #endregion custom_pipelines_define_pipeline
 	// #region custom_pipelines_extraction_phase
 	private WaypointRenderState waypointState;
@@ -58,6 +70,7 @@ public class CustomRenderPipeline implements ClientModInitializer {
 		instance = this;
 		LevelExtractionEvents.END_EXTRACTION.register(this::extractWaypoint);
 		LevelRenderEvents.BEFORE_RENDER_PASS.register(this::prepare);
+		LevelRenderEvents.AFTER_TRANSLUCENT_TERRAIN.register(this::draw);
 		LevelRenderEvents.END_MAIN.register(_ -> STAGED_BUFFER.endFrame());
 	}
 
@@ -135,7 +148,13 @@ public class CustomRenderPipeline implements ClientModInitializer {
 		buffer.addVertex(positionMatrix, minX, minY, maxZ).setColor(red, green, blue, alpha);
 	}
 
-	public void draw(RenderPass renderPass) {
+	private void draw(LevelTranslucentRenderContext context) {
+		// This event fires once per OIT stage when improved transparency is enabled.
+		// Our custom pipeline does not support OIT, so only draw when it is disabled.
+		if (context.oitStage() != null) {
+			return;
+		}
+
 		if (this.draw == null) {
 			return;
 		}
@@ -146,11 +165,12 @@ public class CustomRenderPipeline implements ClientModInitializer {
 			return;
 		}
 
+		RenderPass renderPass = context.renderPass();
 		GpuBufferSlice dynamicTransforms = RenderSystem.getDynamicUniforms()
 				.writeTransform(RenderSystem.getModelViewMatrixCopy(), COLOR_MODULATOR, MODEL_OFFSET, TEXTURE_MATRIX);
 
 		renderPass.pushDebugGroup(() -> "Fabric Docs Example Pipeline Rendering");
-		renderPass.setPipeline(RenderSystem.getCompiledPipeline(FILLED_THROUGH_WALLS));
+		renderPass.setPipeline(RenderSystem.getCompiledPipeline(FILLED_THROUGH_WALLS, renderPass.activeSubpass()));
 
 		RenderSystem.bindDefaultUniforms(renderPass);
 		renderPass.setUniform("DynamicTransforms", dynamicTransforms);
