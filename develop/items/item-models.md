@@ -147,7 +147,9 @@ The `textures` tag holds the textures of the model, in the form of an identifier
 3. `<texture_variable>`: _String_. It creates a variable and assigns a texture. Can be later referenced with the `#` prefix (e.g., `"top": "namespace:path"` ⇒ `#top`)
 
 ::: warning IMPORTANT
+
 `<layerN>` only works if `parent` is set as `item/generated`!
+
 :::
 
 ### GUI Light {#gui-light}

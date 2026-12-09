@@ -32,8 +32,8 @@ The `FoodProperties.Builder` class has many methods that allow you to modify wha
 | `nutrition`          | Sets the amount of hunger points your item will replenish.                                                                                                            |
 | `saturationModifier` | Sets the amount of saturation points your item will add.                                                                                                              |
 | `alwaysEdible`       | Allows your item to be eaten regardless of hunger level.                                                                                                              |
-| `fast`              | Increases the speed your item is eaten.                                                                                                                                        |
-| `effect`       | Adds a status effect when you eat your item. Usually a status effect instance and chance is passed to this method, where chance is a decimal percentage (`1f = 100%`) |
+| `fast`               | Increases the speed your item is eaten.                                                                                                                               |
+| `effect`             | Adds a status effect when you eat your item. Usually a status effect instance and chance is passed to this method, where chance is a decimal percentage (`1f = 100%`) |
 
 When you've modified the builder to your liking, you can call the `build()` method to get the `FoodProperties`.
 

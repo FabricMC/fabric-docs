@@ -31,9 +31,11 @@ You can now register an item using the method now.
 The item constructor takes in an instance of the `Item.Properties` class as a parameter. This class allows you to configure the item's properties through various builder methods.
 
 ::: tip
+
 If you want to change your item's stack size, you can use the `maxStackSize` method in the `Item.Properties`/`FabricItemSettings` class.
 
 This will not work if you've marked the item as damageable, as the stack size is always 1 for damageable items to prevent duplication exploits.
+
 :::
 
 @[code transcludeWith=:::2](@/reference/1.21.1/src/main/java/com/example/docs/item/ModItems.java)
@@ -51,7 +53,9 @@ Calling a method on a class statically initializes it if it hasn't been previous
 ## Adding the Item to a Creative Tab {#adding-the-item-to-a-creative-tab}
 
 ::: info
+
 If you want to add the item to a custom `CreativeModeTab`, check out the [Custom Creative Tabs](./custom-creative-tabs) page for more information.
+
 :::
 
 For example purposes, we will add this item to the ingredients `CreativeModeTab`, you will need to use Fabric API's item group events - specifically `ItemGroupEvents.modifyEntriesEvent`
@@ -141,7 +145,9 @@ For more information on the recipe format, check out these resources:
 If you want your item to have a custom tooltip, you will need to create a class that extends `Item` and override the `appendHoverText` method.
 
 ::: info
+
 This example uses the `LightningStick` class created in the [Custom Item Interactions](./custom-item-interactions) page.
+
 :::
 
 @[code lang=java transcludeWith=:::3](@/reference/1.21.1/src/main/java/com/example/docs/item/custom/LightningStick.java)

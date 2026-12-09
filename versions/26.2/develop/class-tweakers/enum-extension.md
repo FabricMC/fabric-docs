@@ -108,8 +108,6 @@ If modifications do not appear, you can try [validating the file](./#validating-
 
 :::
 
-<!---->
-
 ::: info
 
 You will not see [passed constructor arguments](#passing-constructor-arguments), [method implementations](#implementing-abstract-methods) or other elements in the decompiled source code.

@@ -24,7 +24,9 @@ For macOS and Linux, you should download the `.jar` version. Sometimes, you need
 ## 2. Run the Fabric Installer {#2-run-the-fabric-installer}
 
 ::: warning
+
 Close Minecraft and the Minecraft Launcher first before running the installer.
+
 :::
 
 ::: details Information for macOS users
@@ -34,6 +36,7 @@ On macOS, you may need to right click the `.jar` file in your downloads director
 ![MacOS context menu on Fabric Installer](/assets/players/installing-fabric/macos-downloads.png)
 
 When asked "Are you sure you want to open it?", click `Open` again.
+
 :::
 
 Once you've opened the installer, you should see a screen like this:
@@ -45,7 +48,9 @@ Once you've opened the installer, you should see a screen like this:
 To install Fabric, simply choose your game version from the dropdown, and click `Install`.
 
 ::: warning IMPORTANT
+
 Make sure that 'Create Profile' is checked.
+
 :::
 
 ## 3. You're Done! {#3-you-re-done}

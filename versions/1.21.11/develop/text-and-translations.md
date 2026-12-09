@@ -8,7 +8,7 @@ resources:
   https://docs.neoforged.net/docs/resources/client/i18n/: I18n and L10n - NeoForge Docs (except datagen)
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [br, ColorSwatch, u] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [br, ColorSwatch, u] } } -->
 
 Whenever Minecraft displays text in-game, it's probably defined using a `Component` object.
 This custom type is used instead of a `String` to allow for more advanced formatting,

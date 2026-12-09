@@ -12,7 +12,9 @@ This page explains how to write code to automatically test parts of your mod. Th
 Unit tests should be used to test components of your code, such as methods and helper classes, while game tests spin up an actual Minecraft client and server to run your tests, which makes it suitable for testing features and gameplay.
 
 ::: warning
+
 Currently, this guide only covers unit testing.
+
 :::
 
 ## Unit Testing {#unit-testing}
@@ -72,7 +74,9 @@ This is because we're trying to access the registry or a class that depends on t
 ### Setting Up GitHub Actions {#setting-up-github-actions}
 
 ::: info
+
 This section assumes that you are using the standard GitHub Action workflow included with the example mod and with the mod template.
+
 :::
 
 Your tests will now run on every build, including those by CI providers such as GitHub Actions. But what if a build fails? We need to upload the logs as an artifact so we can view the test reports.

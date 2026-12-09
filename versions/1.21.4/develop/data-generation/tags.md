@@ -8,8 +8,12 @@ authors:
   - Spinoscythe
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 Make sure you've completed the [datagen setup](./setup) process first.
+
 :::
 
 ## Setup {#setup}
@@ -19,7 +23,9 @@ First, create your own class that `extends FabricTagProvider<T>`, where `T` is t
 @[code lang=java transcludeWith=:::datagen-tags:provider](@/reference/1.21.4/src/client/java/com/example/docs/datagen/FabricDocsReferenceItemTagProvider.java)
 
 ::: tip
+
 You will need a different provider for each type of tag (eg. one `FabricTagProvider<EntityType<?>>` and one `FabricTagProvider<Item>`).
+
 :::
 
 To finish setup, add this provider to your `DataGeneratorEntrypoint` within the `onInitializeDataGenerator` method.

@@ -21,7 +21,9 @@ public static void initialize() {};
 ```
 
 ::: warning
+
 Make sure to call this method **before** you register your items, as the materials will need to be registered before the items can be created.
+
 :::
 
 ```java
@@ -38,7 +40,9 @@ Within this `ModArmorMaterials` class, you will need to create a static method w
 ## Armor Material Properties {#armor-material-properties}
 
 ::: tip
+
 If you're struggling to gauge a good value for any of these properties, consider looking at the vanilla armor materials in the `ArmorMaterials` class.
+
 :::
 
 When creating an armor material, you will need to define the following properties:
@@ -46,7 +50,9 @@ When creating an armor material, you will need to define the following propertie
 ### Defense Points {#defense-points}
 
 ::: warning
+
 Ensure you assign a value to each type of armor piece you plan to create and register as an item. If you make an item for an armor piece without a set defense point value, the game will crash.
+
 :::
 
 The `defensePoints` map is used to define the number of defense points that each armor piece will provide. The higher the number, the more protection the armor piece will provide. The map should contain an entry for each armor piece type.
@@ -127,7 +133,9 @@ For example purposes, you may use the following textures and model JSON as a ref
 <DownloadEntry visualURL="/assets/develop/items/armor_0.png" downloadURL="/assets/develop/items/example_armor_item_textures.zip">Item Textures</DownloadEntry>
 
 ::: info
+
 You will need model JSON files for all the items, not just the helmet, it's the same principle as other item models.
+
 :::
 
 @[code](@/reference/1.21.1/src/main/resources/assets/example-mod/models/item/guidite_helmet.json)

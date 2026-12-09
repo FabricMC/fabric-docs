@@ -11,7 +11,9 @@ We already briefly touched on rendering things to the HUD in the [Basic Renderin
 ## `HudRenderCallback` {#hudrendercallback}
 
 ::: warning
+
 Previously, Fabric provided `HudRenderCallback` to render to the HUD. Due to changes to HUD rendering, this event became extremely limited and is deprecated since Fabric API 0.116. Usage is strongly discouraged.
+
 :::
 
 ## `HudElementRegistry` {#hudelementregistry}
@@ -29,18 +31,18 @@ The `DeltaTracker` class allows you to retrieve the current `gameTimeDeltaPartia
 For example, if we assume a 200 FPS scenario, the game runs a new tick roughly every 10 frames. Each frame, `gameTimeDeltaPartialTick` represents how far we are between the last tick and the next. Over 11 frames, you might see:
 
 | Frame | `gameTimeDeltaPartialTick` |
-|:-----:|----------------|
-|  `1`  | `1`: New tick  |
-|  `2`  | `1/10 = 0.1`   |
-|  `3`  | `2/10 = 0.2`   |
-|  `4`  | `3/10 = 0.3`   |
-|  `5`  | `4/10 = 0.4`   |
-|  `6`  | `5/10 = 0.5`   |
-|  `7`  | `6/10 = 0.6`   |
-|  `8`  | `7/10 = 0.7`   |
-|  `9`  | `8/10 = 0.8`   |
-| `10`  | `9/10 = 0.9`   |
-| `11`  | `1`: New tick  |
+| :---: | -------------------------- |
+|  `1`  | `1`: New tick              |
+|  `2`  | `1/10 = 0.1`               |
+|  `3`  | `2/10 = 0.2`               |
+|  `4`  | `3/10 = 0.3`               |
+|  `5`  | `4/10 = 0.4`               |
+|  `6`  | `5/10 = 0.5`               |
+|  `7`  | `6/10 = 0.6`               |
+|  `8`  | `7/10 = 0.7`               |
+|  `9`  | `8/10 = 0.8`               |
+| `10`  | `9/10 = 0.9`               |
+| `11`  | `1`: New tick              |
 
 In practice, you should only use `gameTimeDeltaPartialTick` when your animations depend on Minecraft's ticks. For time-based animations, use `Util.getMillis()`, which measures real-world time.
 

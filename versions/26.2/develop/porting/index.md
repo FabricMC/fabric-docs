@@ -34,5 +34,3 @@ After the build script has been updated to 26.2, you can now go through your mod
 - [_Minecraft: Java Edition 26.2_ on the Minecraft blog](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-2) is the official overview of the features introduced in 26.2.
 - [_Java Edition 26.2_ on the Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_26.2) is an unofficial summary of the contents of the update.
 - [NeoForge's _Minecraft 26.1 -> 26.2 Mod Migration Primer_](https://docs.neoforged.net/primer/docs/26.2/) covers migrating from 26.1 to 26.2, focusing only on vanilla code changes.
-
-<!---->

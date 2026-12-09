@@ -117,8 +117,6 @@ This should give us a lovely diamond - since we're using the `TRIANGLE_STRIP` dr
 
 ![Four steps that show the placement of the vertices on the screen to form two triangles](/assets/develop/rendering/concepts-practical-example-draw-process.png)
 
-Since we're drawing on the HUD in this example, we'll use the `HudElementRegistry`:
-
 ::: warning IMPORTANT UPDATE
 
 Starting from 1.21.8, the matrix stack passed for HUD rendering has been changed from `PoseStack` to `Matrix3x2fStack`. Most methods are slightly different and no longer take a `z` parameter, but the concepts are the same.
@@ -129,11 +127,11 @@ Read the important update above for more information.
 
 :::
 
-**Element registration:**
+Since we're drawing on the HUD in this example, we'll use the `HudElementRegistry`. Let's register the element:
 
 @[code lang=java transcludeWith=:::registration](@/reference/1.21.11/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
 
-**Implementation of `hudLayer()`:**
+This is the implementation of `hudLayer()`:
 
 @[code lang=java transcludeWith=:::hudLayer](@/reference/1.21.11/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
 
