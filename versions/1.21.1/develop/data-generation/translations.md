@@ -13,8 +13,12 @@ authors-nogithub:
 search: false
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 Make sure you've completed the [datagen setup](./setup) process first.
+
 :::
 
 ## Setup {#setup}
@@ -24,7 +28,9 @@ First, we'll make our **provider**. Remember, providers are what actually genera
 @[code lang=java transcludeWith=:::datagen-translations:provider](@/reference/1.21.1/src/client/java/com/example/docs/datagen/ExampleModEnglishLangProvider.java)
 
 ::: info NOTE
+
 You will need a different provider for each langauge you want to generate (eg. one `ExampleEnglishLangProvider` and one `ExamplePirateLangProvider`).
+
 :::
 
 To finish setup, add this provider to your `DataGeneratorEntrypoint` within the `onInitializeDataGenerator` method.

@@ -36,7 +36,7 @@ To display the attribute name in a human-readable format, you must modify `asset
 
 ```json
 {
-    "attribute.name.example-mod.aggro_range": "Aggro Range"
+  "attribute.name.example-mod.aggro_range": "Aggro Range"
 }
 ```
 
@@ -59,6 +59,7 @@ Vanilla provides attributes as well, including [max health](https://minecraft.wi
 As a demo, we'll include maximum health, movement speed, attack damage and the aggro range attribute as created earlier.
 
 <!-- TODO: move to the reference mod -->
+
 ```java
 public static AttributeSupplier.Builder createEntityAttributes() {
     return Mob.createMobAttributes()

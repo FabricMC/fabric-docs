@@ -11,8 +11,12 @@ authors-nogithub:
 search: false
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 Make sure you've completed the [datagen setup](./setup) process first.
+
 :::
 
 ## Setup {#setup}
@@ -42,7 +46,9 @@ Here's a simple advancement for getting a dirt block:
 @[code lang=java transcludeWith=:::datagen-advancements:simple-advancement](@/reference/1.21.1/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java)
 
 ::: details JSON Output
+
 @[code lang=json](@/reference/1.21.1/src/main/generated/data/minecraft/advancement/example-mod/get_dirt.json)
+
 :::
 
 ## One More Example {#one-more-example}
@@ -68,7 +74,9 @@ gradlew runDatagen
 ## Custom Criteria {#custom-criteria}
 
 ::: warning
+
 While datagen can be on the client side, `Criterion`s and `Predicate`s are in the main source set (both sides), since the server needs to trigger and evaluate them.
+
 :::
 
 ### Definitions {#definitions}
@@ -98,7 +106,9 @@ Whew, that's a lot! Let's break it down.
 - `Conditions` also has a `CODEC`. This `Codec` is simply the codec for its one field, `playerPredicate`, with extra instructions to convert between them (`xmap`).
 
 ::: info
+
 To learn more about codecs, see the [Codecs](../serialization/codecs) page.
+
 :::
 
 We're going to need a way to check if the conditions are met. Let's add a helper method to `Conditions`:

@@ -33,8 +33,8 @@ The `FoodProperties.Builder` class has many methods that allow you to modify wha
 | `saturationModifier` | Sets the amount of saturation points your item will add.                                                                                                              |
 | `meat`               | Declares your item as meat. Carnivorous entities, such as wolves, will be able to eat it.                                                                             |
 | `alwaysEdible`       | Allows your item to be eaten regardless of hunger level.                                                                                                              |
-| `fast`              | Increases the speed your item is eaten.                                                                                                                                        |
-| `effect`       | Adds a status effect when you eat your item. Usually a status effect instance and chance is passed to this method, where chance is a decimal percentage (`1f = 100%`) |
+| `fast`               | Increases the speed your item is eaten.                                                                                                                               |
+| `effect`             | Adds a status effect when you eat your item. Usually a status effect instance and chance is passed to this method, where chance is a decimal percentage (`1f = 100%`) |
 
 When you've modified the builder to your liking, you can call the `build()` method to get the `FoodProperties`
 

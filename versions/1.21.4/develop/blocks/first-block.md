@@ -25,7 +25,9 @@ Just like with items, you need to ensure that the class is loaded so that all st
 You can do this by creating a dummy `initialize` method, which can be called in your [mod's initializer](../getting-started/project-structure#entrypoints) to trigger the static initialization.
 
 ::: info
+
 If you are unaware of what static initialization is, it is the process of initializing static fields in a class. This is done when the class is loaded by the JVM, and is done before any instances of the class are created.
+
 :::
 
 ```java
@@ -50,7 +52,9 @@ For example purposes, we will be creating a simple block that has the properties
 - We tell the `register` method to create a `Block` instance from the block settings by calling the `Block` constructor.
 
 ::: tip
+
 You can also use `BlockBehaviour.Properties.ofFullCopy(AbstractBlock block)` to copy the settings of an existing block, in this case, we could have used `Blocks.DIRT` to copy the settings of dirt, but for example purposes we'll use the builder.
+
 :::
 
 @[code transcludeWith=:::2](@/reference/1.21.4/src/main/java/com/example/docs/block/ModBlocks.java)
@@ -102,7 +106,9 @@ For the block to show in your inventory, you will need to create an [Item Model 
 @[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/items/condensed_dirt.json)
 
 ::: tip
+
 You only need to create an item model description if you've registered a `BlockItem` along with your block!
+
 :::
 
 When you load into the game, you may notice that the texture is still missing. This is because you need to add a blockstate definition.
@@ -118,7 +124,9 @@ This file should be located in the `assets/mod-id/blockstates` folder, and its n
 @[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/blockstates/condensed_dirt.json)
 
 ::: tip
+
 Blockstates are incredibly complex, which is why they will be covered next in [their own separate page](./blockstates).
+
 :::
 
 Restarting the game, or reloading via <kbd>F3</kbd>+<kbd>T</kbd> to apply changes - you should be able to see the block texture in the inventory and physically in the world:
@@ -130,7 +138,9 @@ Restarting the game, or reloading via <kbd>F3</kbd>+<kbd>T</kbd> to apply change
 When breaking the block in survival, you may see that the block does not drop - you might want this functionality, however to make your block drop as an item on break you must implement its loot table - the loot table file should be placed in the `data/mod-id/loot_table/blocks/` folder.
 
 ::: info
+
 For a greater understanding of loot tables, you can refer to the [Minecraft Wiki - Loot Tables](https://minecraft.wiki/w/Loot_table) page.
+
 :::
 
 @[code](@/reference/1.21.4/src/main/resources/data/fabric-docs-reference/loot_tables/blocks/condensed_dirt.json)

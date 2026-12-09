@@ -29,7 +29,9 @@ If you need help installing Java, you can refer to the various Java installation
 ## Installing IntelliJ IDEA {#installing-intellij-idea}
 
 ::: info
+
 You can obviously use other IDEs, such as Eclipse or Visual Studio Code, but the majority of the pages on this documentation site will assume that you are using IntelliJ IDEA - you should refer to the documentation for your IDE if you are using a different one.
+
 :::
 
 If you do not have IntelliJ IDEA installed, you can download it from the [official website](https://www.jetbrains.com/idea/download/) - follow the installation steps for your operating system.

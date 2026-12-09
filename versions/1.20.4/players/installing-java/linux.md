@@ -16,7 +16,9 @@ Open a terminal, type `java -version`, and press <kbd>Enter</kbd>.
 ![Terminal with "java -version" typed in](/assets/players/installing-java/linux-java-version.png)
 
 ::: warning
+
 To use the majority of modern Minecraft versions, you'll need at least Java 17 installed. If this command displays any version lower than 17, you'll need to update your existing Java installation.
+
 :::
 
 ## 2. Downloading and Installing Java 17 {#2-downloading-and-installing-java-17}
@@ -26,7 +28,9 @@ We recommend using OpenJDK 17, which is available for most Linux distributions.
 ### Arch Linux {#arch-linux}
 
 ::: info
+
 For more information on installing Java on Arch Linux, see the [Arch Linux Wiki](https://wiki.archlinux.org/title/Java).
+
 :::
 
 You can install the latest JRE from the official repositories:

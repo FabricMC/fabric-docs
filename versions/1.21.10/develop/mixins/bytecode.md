@@ -6,6 +6,8 @@ authors:
   - its-miroma
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [init] } } -->
+
 Mixins operate on Java bytecode, so to understand them one needs a grasp on their fundamentals.
 
 To find out how to view the bytecode of a class in your IDE, please consult the Viewing Bytecode section of the [Tips and Tricks page](../getting-started/tips-and-tricks).
@@ -38,19 +40,19 @@ Local classes (classes defined within a method) have a number followed by their 
 
 When bytecode needs to refer to primitive types or arrays, _type descriptors_ are used. Here is a table of data types and their respective type descriptors:
 
-| Type      | Descriptor                                                           |
-|-----------|----------------------------------------------------------------------|
-| `boolean` | `Z`                                                                  |
-| `byte`    | `B`                                                                  |
-| `char`    | `C`                                                                  |
-| `double`  | `D`                                                                  |
-| `float`   | `F`                                                                  |
-| `int`     | `I`                                                                  |
-| `long`    | `J`                                                                  |
-| `short`   | `S`                                                                  |
-| `void`    | `V`                                                                  |
-| Arrays    | `[` + the element type: `int[]` -> `[I`                              |
-| Objects   | `L` + the internal name + `;`: `String` -> `Ljava/lang/String;`      |
+| Type      | Descriptor                                                      |
+| --------- | --------------------------------------------------------------- |
+| `boolean` | `Z`                                                             |
+| `byte`    | `B`                                                             |
+| `char`    | `C`                                                             |
+| `double`  | `D`                                                             |
+| `float`   | `F`                                                             |
+| `int`     | `I`                                                             |
+| `long`    | `J`                                                             |
+| `short`   | `S`                                                             |
+| `void`    | `V`                                                             |
+| Arrays    | `[` + the element type: `int[]` -> `[I`                         |
+| Objects   | `L` + the internal name + `;`: `String` -> `Ljava/lang/String;` |
 
 ### Field and Method Descriptors {#field-and-method-descriptors}
 
@@ -134,9 +136,11 @@ static add (DDD)D
 ... the `x` parameter gets index 0, the `y` parameter gets index 2, and the `z` parameter gets index 4.
 
 ::: info
+
 We've seen that bytecode doesn't need the names of local variables because it identifies them by their LVT index. Despite this, many libraries will retain debug information, including the names of local variables, to ease debugging and allow you to target local variables by name when developing mixins.
 
 However, Minecraft 1.21.10 does not provide that by default and is therefore said to be obfuscated. Note that [future versions of Minecraft will be deobfuscated](../../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings).
+
 :::
 
 ## The Operand Stack {#the-operand-stack}
@@ -177,7 +181,7 @@ Let's imagine `getX(5)` is called when `this.x` has the value 42, and let's foll
 == Start
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     | `offset`: 5          |               |
 | 0     | `this`               |               |
@@ -191,7 +195,7 @@ Notice how LVT slot 0 contains `this`: that's because `getX` is not a static met
 == aload 0
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     | `offset`: 5          |               |
 | 0     | `this`               | `this`        |
@@ -201,7 +205,7 @@ Loads the variable from LVT slot 0 (`this`), and pushes its value onto the Opera
 == getfield x
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     | `offset`: 5          |               |
 | 0     | `this`               | 42            |
@@ -211,7 +215,7 @@ Pops the top value off the Operand Stack, gets the value of its `x` field (which
 == iload 1
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     | `offset`: 5          | 5             |
 | 0     | `this`               | 42            |
@@ -221,7 +225,7 @@ Loads the variable from LVT slot 1 (`offset`), and pushes its value onto the Ope
 == iadd
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     | `offset`: 5          |               |
 | 0     | `this`               | 47            |
@@ -231,7 +235,7 @@ Pops the top two values off the Operand Stack, adds them up, and pushes that sum
 == istore 2
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     | `result`: 47         |               |
 | 1     | `offset`: 5          |               |
 | 0     | `this`               |               |
@@ -241,7 +245,7 @@ Pops the top value off the Operand Stack, and assigns it to the local variable i
 == iload 2
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     | `result`: 47         |               |
 | 1     | `offset`: 5          |               |
 | 0     | `this`               | 47            |
@@ -428,10 +432,11 @@ static createCreeper (Lnet/minecraft/world/level/Level;)Lnet/mineraft/world/enti
 Let's examine what happens on the Operand Stack.
 
 ::: tabs
+
 == Start
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     |                      |               |
 | 0     | `level`              |               |
@@ -441,7 +446,7 @@ LVT slot 0 contains `level`. It does not contain `this` because the method is st
 == new Creeper
 
 | Index | Local Variable Table | Operand Stack    |
-|-------|----------------------|------------------|
+| ----- | -------------------- | ---------------- |
 | 2     |                      |                  |
 | 1     |                      |                  |
 | 0     | `level`              | uninit `Creeper` |
@@ -451,7 +456,7 @@ Allocates an uninitialized instance of `Creeper`, and pushes a reference to it o
 == dup
 
 | Index | Local Variable Table | Operand Stack    |
-|-------|----------------------|------------------|
+| ----- | -------------------- | ---------------- |
 | 2     |                      |                  |
 | 1     |                      | uninit `Creeper` |
 | 0     | `level`              | uninit `Creeper` |
@@ -463,18 +468,17 @@ We need the Operand Stack to contain two pointers to the same object because one
 == aload 0
 
 | Index | Local Variable Table | Operand Stack    |
-|-------|----------------------|------------------|
+| ----- | -------------------- | ---------------- |
 | 2     |                      | `level`          |
 | 1     |                      | uninit `Creeper` |
 | 0     | `level`              | uninit `Creeper` |
 
 Loads the variable from LVT slot 0 (`level`), and pushes its value onto the Operand Stack.
 
-<!-- markdownlint-disable-next-line no-inline-html -->
 == invokespecial <init>
 
 | Index | Local Variable Table | Operand Stack |
-|-------|----------------------|---------------|
+| ----- | -------------------- | ------------- |
 | 2     |                      |               |
 | 1     |                      |               |
 | 0     | `level`              | `Creeper`     |

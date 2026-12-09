@@ -43,9 +43,11 @@ An example of the `condensed_oak_log_horizontal.json` file:
 @[code](@/reference/1.21.1/src/main/resources/assets/example-mod/models/block/condensed_oak_log_horizontal.json)
 
 ::: info
+
 Remember, blockstate files can be found in the `assets/example-mod/blockstates` folder, the name of the blockstate file should match the block ID used when registering your block in the `ModBlocks` class. For instance, if the block ID is `condensed_oak_log`, the file should be named `condensed_oak_log.json`.
 
 For a more in-depth look at all the modifiers available in the blockstate files, check out the [Minecraft Wiki - Models (Block States)](https://minecraft.wiki/w/Tutorials/Models#Block_states) page.
+
 :::
 
 Next, we need to create a blockstate file. The blockstate file is where the magic happens—pillar blocks have three axes, so we'll use specific models for the following situations:
@@ -81,7 +83,9 @@ You'll also have to set a default state for the `activated` property in the cons
 @[code transcludeWith=:::3](@/reference/1.21.1/src/main/java/com/example/docs/block/custom/PrismarineLampBlock.java)
 
 ::: warning
+
 Don't forget to register your block using the custom class instead of `Block`!
+
 :::
 
 ### Using The Property {#using-the-property}

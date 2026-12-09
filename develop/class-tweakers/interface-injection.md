@@ -112,8 +112,6 @@ If modifications do not appear, you can try [validating the file](./#validating-
 
 :::
 
-<!---->
-
 The added methods can now be used on instances of the class the interface was injected into:
 
 <<< @/reference/latest/src/main/java/com/example/docs/interface_injection/ExampleModInterfaceInjection.java#interface_injection_using_added_method

@@ -18,7 +18,9 @@ Adding a potion follows a similar path as adding an item. You will create an ins
 calling `PotionBrewing.addMix`.
 
 ::: info
+
 When Fabric API is present, `PotionBrewing.addMix` is made accessible through an Access Widener.
+
 :::
 
 ### Creating the Potion {#creating-the-potion}
@@ -36,7 +38,9 @@ We pass an instance of `MobEffectInstance`, which takes 3 parameters:
 - `int amplifier` - An amplifier for the effect. For example, Haste II would have an amplifier of 1.
 
 ::: info
+
 To create your own effect, please see the [Effects](../entities/effects) guide.
+
 :::
 
 ### Registering the Potion {#registering-the-potion}
@@ -66,6 +70,7 @@ Once registered, you can brew a Tater potion using a potato.
 
 With the help of Fabric API, it's possible to register a potion using an `Ingredient` instead of an `Item` using `
 net.fabricmc.fabric.api.registry.FabricPotionBrewing`.
+
 :::
 
 ### Registering the Potion Without Fabric API {#registering-the-potion-without-fabric-api}

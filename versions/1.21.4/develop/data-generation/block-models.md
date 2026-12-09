@@ -8,8 +8,12 @@ authors:
   - natri0
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 Make sure you've completed the [datagen setup](./setup) process first.
+
 :::
 
 ## Setup {#setup}
@@ -56,8 +60,10 @@ This method will generate models for a normal cube, that uses the texture file `
 
 @[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/models/block/pipe_block.json)
 
-:::tip
+::: tip
+
 If you're stuck choosing which `TextureModel` you should use, open the `TexturedModel` class and look at the [`TextureMaps`](#using-texture-map)!
+
 :::
 
 <DownloadEntry visualURL="/assets/develop/data-generation/block-model/pipe_block_textures_big.png" downloadURL="/assets/develop/data-generation/block-model/pipe_block_textures.zip">Pipe Block</DownloadEntry>
@@ -70,9 +76,11 @@ Another useful method is `registerCubeAllModelTexturePool`: define the textures 
 In this case, we passed in the `RUBY_BLOCK`, so the stairs, slab and fence will use the `RUBY_BLOCK` texture.
 
 ::: warning
+
 It will also generate a [simple cube all JSON model](#simple-cube-all) for the "base block" to ensure that it has a block model.
 
 Be aware of this, if you're changing block model of this particular block, as it will result in en error.
+
 :::
 
 You can also append a `BlockFamily`, which will generate models for all of its "children".
@@ -90,9 +98,9 @@ You can also append a `BlockFamily`, which will generate models for all of its "
 Doors and trapdoors are a little different. Here, you have to make three new textures - two for the door, and one for the trapdoor.
 
 1. The door:
-    - It has two parts - the upper half and the lower half. **Each needs its own texture:** in this case `ruby_door_top` for the upper half and `ruby_door_bottom` for the lower.
-    - The `registerDoor()` method will create models for all orientations of the door, both open and closed.
-    - **You also need an item texture!** Put it in `assets/mod_id/textures/item/` folder.
+   - It has two parts - the upper half and the lower half. **Each needs its own texture:** in this case `ruby_door_top` for the upper half and `ruby_door_bottom` for the lower.
+   - The `registerDoor()` method will create models for all orientations of the door, both open and closed.
+   - **You also need an item texture!** Put it in `assets/mod_id/textures/item/` folder.
 2. The trapdoor:
    - Here, you need only one texture, in this case named `ruby_trapdoor`. It will be used for all sides.
    - Since `TrapdoorBlock` has a `FACING` property, you can use the commented out method to generate model files with rotated textures = the trapdoor will be "orientable". Otherwise, it will look the same no matter the direction it's facing.
@@ -159,17 +167,21 @@ What does `TextureMap` do? It actually provides the ResourceLocations that point
 You can either use the vanilla ones, like `TextureMap.all()`(which associates all TextureKeys with the same ResourceLocation), or create a new one, by creating a new instance and then using `.put()` to associate keys with values.
 
 ::: tip
+
 `TextureMap.all()` associates all TextureKeys with the same ResourceLocation, no matter how many of them there are!
+
 :::
 
-Since we want to use the Oak Log textures, but have the ``BOTTOM``, ``TOP`` and ``SIDE`` ``TextureKey``s, we need to create a new one.
+Since we want to use the Oak Log textures, but have the `BOTTOM`, `TOP` and `SIDE` `TextureKey`s, we need to create a new one.
 
 @[code lang=java transcludeWith=:::datagen-model-custom:texture-map](@/reference/1.21.4/src/client/java/com/example/docs/datagen/FabricDocsReferenceModelProvider.java)
 
-The ``bottom`` and ``top`` faces will use `oak_log_top.png`, the sides will use `oak_log.png`.
+The `bottom` and `top` faces will use `oak_log_top.png`, the sides will use `oak_log.png`.
 
 ::: warning
+
 All `TextureKey`s in the TextureMap **have to** match all `TextureKey`s in your parent block model!
+
 :::
 
 ### Custom `BlockStateSupplier` Method {#custom-supplier-method}

@@ -17,9 +17,11 @@ You can use the [Fabric Template Mod Generator](https://fabricmc.net/develop/tem
 The package name should be lowercase, separated by dots, and unique to avoid conflicts with other programmers' packages. It is typically formatted as a reversed internet domain, such as `com.example.mod-id`.
 
 ::: warning
+
 Make sure you remember your mod's ID! Whenever you find `mod-id` in these docs, especially in file paths, you will have to replace it with your own.
 
 For example, if your mod ID was **`fabric-docs-reference`**, instead of _`resources/assets/mod-id`_ use **`resources/assets/fabric-docs-reference`**.
+
 :::
 
 ![Preview of the generator](/assets/develop/getting-started/template-generator.png)
@@ -35,7 +37,9 @@ You should extract this zip file to a location of your choice, and then open the
 ## Manual Project Creation {#manual-project-creation}
 
 ::: warning
+
 You will need [Git](https://git-scm.com/) installed in order to clone the example mod repository.
+
 :::
 
 If you cannot use the Fabric Template Mod Generator, you can create a new project manually by following these steps.
@@ -60,6 +64,6 @@ Once the project has been imported, you should modify the project's details to m
 
 - Modify the project's `gradle.properties` file to change the `maven_group` and `archive_base_name` properties to match your mod's details.
 - Modify the `fabric.mod.json` file to change the `id`, `name`, and `description` properties to match your mod's details.
-- Make sure to update the versions of Minecraft, the mappings, the Loader and the Loom - all of which can be queried through <https://fabricmc.net/develop/> - to match the versions you wish to target.
+- Make sure to update the versions of Minecraft, the mappings, the Loader and the Loom - all of which can be queried through the [Develop site](https://fabricmc.net/develop/) - to match the versions you wish to target.
 
 You can obviously change the package name and the mod's main class to match your mod's details.
