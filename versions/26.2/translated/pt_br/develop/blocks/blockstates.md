@@ -125,4 +125,4 @@ Você pode usar o método `lightLevel` para definir o nível de luz emitido pelo
 
 Assim que você completou tudo, o resultado final deve se parecer algo como:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">Bloco de Lanterna do Mar em jogo</VideoPlayer>
+![Bloco de Lanterna do Mar em jogo](/assets/develop/blocks/blockstates_3.webm)

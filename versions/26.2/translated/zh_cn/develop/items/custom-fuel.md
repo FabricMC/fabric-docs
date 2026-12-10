@@ -26,4 +26,4 @@ authors:
 
 以下是在熔炉中将其用作燃料时的效果：
 
-<VideoPlayer src="/assets/develop/items/fuel_in_furnace.webm">使用夸克-胶子等离子体作为燃料</VideoPlayer>
+![使用夸克-胶子等离子体作为燃料](/assets/develop/items/fuel_in_furnace.webm)

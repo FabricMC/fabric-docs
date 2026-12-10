@@ -46,4 +46,4 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 - Всегда съедобным, может быть съеден независимо от уровня голода.
 - Всегда дающим Отравление II на 6 секунд когда съеден.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Poisonous Apple" />
+![Eating the Poisonous Apple](/assets/develop/items/food_0.webm)

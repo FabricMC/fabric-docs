@@ -182,7 +182,7 @@ To obtain the `ResourceLocation` that is passed in `ItemModelUtils.plainModel()`
 
 == Preview
 
-<VideoPlayer src="/assets/develop/data-generation/item-model/flashlight_turning_on.webm">Flashlight turning on and off</VideoPlayer>
+![Flashlight turning on and off](/assets/develop/data-generation/item-model/flashlight_turning_on.webm)
 
 ::::
 

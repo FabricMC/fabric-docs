@@ -54,4 +54,4 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 Как вы можете видеть, молния должна появиться в 10 блоках перед вами - игроком.
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">Посох Молний</VideoPlayer>
+![Посох Молний](/assets/develop/items/custom_items_0.webm)

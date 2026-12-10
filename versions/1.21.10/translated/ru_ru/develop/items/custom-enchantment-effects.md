@@ -57,4 +57,4 @@ authors:
 
 Теперь у вас должен быть рабочий эффект зачарования! Проверьте это, зачаровав оружие чарами и ударив моба. Пример приведен в следующем видео:
 
-<VideoPlayer src="/assets/develop/enchantment-effects/thunder.webm" title="Using the Thundering Enchantment" />
+![Using the Thundering Enchantment](/assets/develop/enchantment-effects/thunder.webm)
