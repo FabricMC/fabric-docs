@@ -137,7 +137,7 @@ Fabric API предоставляет `PlayerLookup` — набор вспомо
 
 Теперь, если вы добавите этот мод на сервер, то при использовании игроком предмета Lightning Tater все игроки увидят удар молнии в позиции этого пользователя.
 
-<VideoPlayer src="/assets/develop/networking/summon-lightning.webm">Вызов молнии предметом "Молниеносная картошка"</VideoPlayer>
+![Вызов молнии предметом "Молниеносная картошка"](/assets/develop/networking/summon-lightning.webm)
 
 ### Отправка пакета на сервер {#sending-a-packet-to-the-server}
 
@@ -188,4 +188,4 @@ Fabric API предоставляет `PlayerLookup` — набор вспомо
 
 Теперь, когда любой игрок попытается использовать "Ядовитый картофель" на живой сущности, к ней применится эффект свечения.
 
-<VideoPlayer src="/assets/develop/networking/use-poisonous-potato.webm">Эффект свечения накладывается, когда Ядовитый картофель используется на живое существо</VideoPlayer>
+![Эффект свечения накладывается, когда Ядовитый картофель используется на живое существо](/assets/develop/networking/use-poisonous-potato.webm)

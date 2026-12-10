@@ -70,4 +70,4 @@ As usual, you should register your item, add a model and texture.
 
 As you can see, the lightning bolt should spawn 10 blocks infront of you - the player.
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm" title="Using the Lightning Stick" />
+![Using the Lightning Stick](/assets/develop/items/custom_items_0.webm)

@@ -57,4 +57,4 @@ authors:
 
 이제 사용자 지정 마법 부여 효과가 작동할 것입니다! 위에서 추가한 마법을 무기에 적용한 다음 몹을 공격해서 테스트할 수 있습니다. 아마도 다음과 같이 작동할 것입니다:
 
-<VideoPlayer src="/assets/develop/enchantment-effects/thunder.webm">Thundering 마법 부여를 사용하는 모습</VideoPlayer>
+![Thundering 마법 부여를 사용하는 모습](/assets/develop/enchantment-effects/thunder.webm)

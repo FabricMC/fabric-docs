@@ -122,4 +122,4 @@ U kunt de `luminance`-methode gebruiken om het lichtniveau in te stellen dat doo
 
 Zodra je klaar bent met alles, zal het resultaat er ongeveer zo uitzien:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm" title="Prismarine Lamp Block in-game" />
+![Prismarine Lamp Block in-game](/assets/develop/blocks/blockstates_3.webm)

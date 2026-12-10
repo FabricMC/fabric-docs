@@ -60,4 +60,4 @@ Das folgende Video enthält Bildmaterial und anhaltende Lichtblitze, die bei Per
 
 :::
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">Den Blitzstick benutzen</VideoPlayer>
+![Den Blitzstick benutzen](/assets/develop/items/custom_items_0.webm)

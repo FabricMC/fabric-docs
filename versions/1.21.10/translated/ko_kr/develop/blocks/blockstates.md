@@ -116,4 +116,4 @@ Remember, blockstate files can be found in the `assets/example-mod/blockstates` 
 
 모든 작업을 완료하면, 최종 결과는 다음과 같이 보일 것입니다:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">게임 내에서의 바다 랜턴 블록</VideoPlayer>
+![게임 내에서의 바다 랜턴 블록](/assets/develop/blocks/blockstates_3.webm)

@@ -221,18 +221,18 @@ Jetbrains 有很多关于如何进一步个性化你的工作空间的讨论、�
 
 写了代码后，可以用 PostFix Completion 来快速修改。 常用的一些例子有 `.not`、`.if`、`.var`、`.null`、`.nn`、`.for`、`.fori`、`.return` 和 `.new`。 除了这些已有的之外，你也可以在 IntelliJ 的设置中创建你自己的。
 
-<VideoPlayer src="https://youtu.be/wvo9aXbzvy4?si=oSI1NVuOKtYI1wev" title="IntelliJ IDEA Pro Tips: Postfix Completion on YouTube"/>
+![IntelliJ IDEA Pro Tips: Postfix Completion on YouTube](https://youtu.be/wvo9aXbzvy4?si=oSI1NVuOKtYI1wev)
 
 ### 实时模板 {#live-templates}
 
 使用实时模板可以更快地生成自定义样板代码。
 
-<VideoPlayer src="https://youtu.be/XhCNoN40QTU?si=dGYFr2hY7lPJ6Wge" title="IntelliJ IDEA Pro Tips: Live Templates on YouTube"/>
+![IntelliJ IDEA Pro Tips: Live Templates on YouTube](https://youtu.be/XhCNoN40QTU?si=dGYFr2hY7lPJ6Wge)
 
 ### 更多提示和技巧 {#more-tips}
 
 Jetbrains 的 Anthon Arhipov 也有关于正则表达式匹配、代码补全、调试和其他 IntelliJ 话题的深入讨论。
 
-<VideoPlayer src="https://youtu.be/V8lss58zBPI?si=XKl5tuUN-hCG_bTG" title="IntelliJ talk by Anton Arhipov on YouTube"/>
+![IntelliJ talk by Anton Arhipov on YouTube](https://youtu.be/V8lss58zBPI?si=XKl5tuUN-hCG_bTG)
 
 更多信息请看 [Jetbrains' Tips & Tricks site](https://blog.jetbrains.com/zh-hans/idea/category/tips-tricks/)。 大多数这些帖子都适用于 Fabric 的生态系统中。

@@ -116,4 +116,4 @@ Remember, blockstate files can be found in the `assets/mod-id/blockstates` folde
 
 一切完成后，最终的结果应该看起来像这样：
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">游戏内海晶灯方块</VideoPlayer>
+![游戏内海晶灯方块](/assets/develop/blocks/blockstates_3.webm)

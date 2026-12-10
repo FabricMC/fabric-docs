@@ -26,4 +26,4 @@ Vergiss wie üblich nicht, eine Textur, eine Übersetzung, einen Kreativtab usw.
 
 So sieht es aus, wenn man es im Komposter verwendet:
 
-<VideoPlayer src="/assets/develop/items/using_bone_marrow.webm">Verwendung des Knochenmark als kompostierbares Item</VideoPlayer>
+![Verwendung des Knochenmark als kompostierbares Item](/assets/develop/items/using_bone_marrow.webm)

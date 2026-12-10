@@ -47,4 +47,4 @@ Questo rende l'oggetto:
 - Uno "snack".
 - Fornisce sempre Avvelenamento II per 6 secondi appena consumato.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Suspicious Substance" />
+![Eating the Suspicious Substance](/assets/develop/items/food_0.webm)

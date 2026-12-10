@@ -66,4 +66,4 @@ InteractionResultHolder.success(heldStack);
 
 보시다시피, 플레이어의 10블록 앞에 벼락이 생성되는 것을 확인할 수 있습니다.
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">벼락 막대기를 사용하는 모습</VideoPlayer>
+![벼락 막대기를 사용하는 모습](/assets/develop/items/custom_items_0.webm)

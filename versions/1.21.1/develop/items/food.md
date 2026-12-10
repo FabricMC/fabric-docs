@@ -49,4 +49,4 @@ This makes the item:
 - A "snack".
 - Always give Poison II for 6 seconds when eaten.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Suspicious Substance" />
+![Eating the Suspicious Substance](/assets/develop/items/food_0.webm)

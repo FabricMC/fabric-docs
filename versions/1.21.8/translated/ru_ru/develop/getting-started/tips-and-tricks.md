@@ -224,19 +224,19 @@ IntelliJ будет отслеживать их в окне `TODO` и может
 
 Используйте PostFix Completion для быстрого изменения кода после его написания. Часто используемые примеры содержат `.not`, `.if`, `.var`, `.null`, `.nn`, `.for`, `.fori`, `.return` и `.new`. Помимо существующих, вы также можете создать свои собственные в настройках IntelliJ.
 
-<VideoPlayer src="https://youtu.be/wvo9aXbzvy4?si=oSI1NVuOKtYI1wev" title="IntelliJ IDEA Pro Tips: Postfix Completion on YouTube"/>
+![IntelliJ IDEA Pro Tips: Postfix Completion on YouTube](https://youtu.be/wvo9aXbzvy4?si=oSI1NVuOKtYI1wev)
 
 ### Живые шаблоны {#live-templates}
 
 Используйте живые шаблоны для более быстрой генерации собственного шаблонного кода.
 
-<VideoPlayer src="https://youtu.be/XhCNoN40QTU?si=dGYFr2hY7lPJ6Wge" title="IntelliJ IDEA Pro Tips: Live Templates on YouTube"/>
+![IntelliJ IDEA Pro Tips: Live Templates on YouTube](https://youtu.be/XhCNoN40QTU?si=dGYFr2hY7lPJ6Wge)
 
 ### Дополнительные советы и рекомендации {#more-tips}
 
 Антон Архипов из Jetbrains также подробно рассказал о сопоставлении регулярных выражений, дополнении кода, отладке и многих других темах в IntelliJ.
 
-<VideoPlayer src="https://youtu.be/V8lss58zBPI?si=XKl5tuUN-hCG_bTG" title="IntelliJ talk by Anton Arhipov on YouTube"/>
+![IntelliJ talk by Anton Arhipov on YouTube](https://youtu.be/V8lss58zBPI?si=XKl5tuUN-hCG_bTG)
 
 Для получения более подробной информации посетите [сайт советов и рекомендаций Jetbrains](https://blog.jetbrains.com/idea/category/tips-tricks/). Most of their posts are also applicable to Fabric's ecosystem.
 
