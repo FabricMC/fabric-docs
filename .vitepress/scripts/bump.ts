@@ -1,7 +1,7 @@
-import * as childProcess from "node:child_process";
-import * as fs from "node:fs";
-import * as path from "node:path";
-import * as process from "node:process";
+import childProcess from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import process from "node:process";
 import * as tinyglobby from "tinyglobby";
 
 const git = (...args: string[]) => {
@@ -38,7 +38,7 @@ console.log(`Current version: 'Minecraft ${oldVersion}'`);
 const launcherMetaUrl = "https://piston-meta.mojang.com/mc/game/version_manifest.json";
 const releaseVersions = ((await (await fetch(launcherMetaUrl)).json()).versions as any[])
   .filter((v) => v.type === "release")
-  .map<string>((v) => v.id);
+  .map((v) => v.id as string);
 const newVersion = process.argv[2]?.replace(/[.]0$/, "") || releaseVersions[0];
 if (!releaseVersions.includes(newVersion)) {
   throw new Error(`'${newVersion}' is not a stable Minecraft release!`);
@@ -99,10 +99,6 @@ if (git("switch", "--force-create", newBranch, "main").status !== 0) {
   throw new Error(`Couldn't create branch '${newBranch}'!`);
 }
 
-// Must be imported after the branch was created
-const { LOCALES } = await import("../constants.ts");
-const { getSidebar } = await import("../config/i18n.ts");
-
 console.log(`Migrating ExampleMod to 'reference/${oldVersion}/'...`);
 fs.cpSync("./reference/latest", `./reference/${oldVersion}`, { recursive: true });
 
@@ -121,10 +117,11 @@ fs.writeFileSync("./reference/latest/src/main/resources/fabric.mod.json", newFMJ
 console.log(`Migrating content to 'versions/${oldVersion}/'...`);
 for (const file of tinyglobby.globSync("**/*.md", {
   ignore: [
+    "**/contributing.md",
     "README.md",
-    "contributing.md",
-    "versions/**/*.md",
-    "+([0-9.])/**/*.md",
+    "unused.md",
+    "versions/**/*",
+    "+([0-9.])/**/*",
     "node_modules/**/*",
   ],
   onlyFiles: true,
@@ -132,20 +129,14 @@ for (const file of tinyglobby.globSync("**/*.md", {
   fs.cpSync(`./${file}`, `./versions/${oldVersion}/${file}`);
 }
 
+// TODO: update the porting article automatically
+
 if (fs.existsSync(`./${newVersion}/`)) {
   console.log(`Moving in files from '${newVersion}/'...`);
   for (const file of tinyglobby.globSync("**/*", { cwd: `./${newVersion}`, onlyFiles: true })) {
     fs.cpSync(`./${newVersion}/${file}`, `./${file}`);
   }
   fs.rmSync(`./${newVersion}`, { recursive: true });
-}
-
-console.log(`Creating sidebars at '.vitepress/sidebars/versioned/${oldVersion}.json'...`);
-for (const l of LOCALES) {
-  fs.writeFileSync(
-    `./.vitepress/sidebars/versioned/${oldVersion}${l === "en_us" ? "" : `-${l}`}.json`,
-    JSON.stringify(getSidebar(l), null, 2)
-  );
 }
 
 console.log("Updating links in content...");

@@ -123,4 +123,4 @@ Minecraft уже имеет несколько пользовательских 
 
 После того как вы все завершите, конечный результат должен выглядеть примерно так:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">Внутриигровой призмариновый блок-лампочка</VideoPlayer>
+![Внутриигровой призмариновый блок-лампочка](/assets/develop/blocks/blockstates_3.webm)

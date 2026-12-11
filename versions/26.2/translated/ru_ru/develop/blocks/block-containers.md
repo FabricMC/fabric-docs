@@ -61,7 +61,7 @@ resources:
 
 Теперь в `DuplicatorBlock` должен быть метод `getTicker`, который возвращает ссылку на `DuplicatorBlockEntity::tick`.
 
-<VideoPlayer src="/assets/develop/blocks/container_2.mp4">Блок-дупликатор дублирует дубовое бревно</VideoPlayer>
+![Блок-дупликатор дублирует дубовое бревно](/assets/develop/blocks/container_2.mp4)
 
 ## Мировые контейнеры {#worldly-containers}
 
@@ -85,7 +85,7 @@ resources:
 
 Теперь, если мы попробуем вставить предметы сбоку, а не сверху, это не сработает!
 
-<VideoPlayer src="/assets/develop/blocks/container_3.webm">Дупликатор срабатывает только при взаимодействии с его верхней стороной</VideoPlayer>
+![Дупликатор срабатывает только при взаимодействии с его верхней стороной](/assets/develop/blocks/container_3.webm)
 
 ## Меню {#menus}
 

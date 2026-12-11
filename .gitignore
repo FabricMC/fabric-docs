@@ -1,11 +1,11 @@
 # Folders
-/node_modules
-/.vitepress/cache
-/.vitepress/.temp
-/.vitepress/.versions
-/.vitepress/dist
 .idea/
 .obsidian/
+.vitepress/.temp
+.vitepress/.versions
+.vitepress/cache
+.vitepress/dist
+node_modules
 
 # Files
 .DS_Store

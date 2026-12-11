@@ -55,7 +55,7 @@ If you want to change your item's stack size, you can use the `maxStackSize` met
 ## Добавление предмета к группе предметов {#adding-the-item-to-an-item-group}
 
 :::info
-Если вы хотите добавить предмет в собственную `CreativeModeTab`, ознакомьтесь со страницей [Собственные группы предмета](./custom-item-groups) для получения дополнительной информации.
+Если вы хотите добавить предмет в собственную `CreativeModeTab`, ознакомьтесь со страницей [Собственные группы предмета](./custom-creative-tabs) для получения дополнительной информации.
 :::
 
 Для примера мы добавим этот элемент в `CreativeModeTab` "ингредиенты", вам нужно будет использовать события групп предметов из Fabric API, а именно `ItemGroupEvents.modifyEntriesEvent`

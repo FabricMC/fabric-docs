@@ -116,4 +116,4 @@ Remember, blockstate files can be found in the `assets/example-mod/blockstates` 
 
 Коли ви все завершите, кінцевий результат має виглядати приблизно так:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">Призмариновий ліхтар у грі</VideoPlayer>
+![Призмариновий ліхтар у грі](/assets/develop/blocks/blockstates_3.webm)

@@ -100,7 +100,7 @@ Remember, blockstate files can be found in the `assets/<mod id here>/blockstates
 
 Поскольку этот блок имеет только два возможных варианта, поскольку у него есть только одно свойство (`activated`), JSON-код состояния блока будет выглядеть примерно так:
 
-@[code](@/reference/1.21.8/src/main/resources/assets/fabric-docs-reference/blockstates/prismarine_lamp.json)
+@[code](@/reference/1.21.8/src/main/generated/assets/fabric-docs-reference/blockstates/prismarine_lamp.json)
 
 :::tip
 Не забудьте добавить [описание модели предмета](../items/first-item#creating-the-item-model-description) для блока, чтобы он отображался в инвентаре!
@@ -122,4 +122,4 @@ Remember, blockstate files can be found in the `assets/<mod id here>/blockstates
 
 После того как вы все завершите, конечный результат должен выглядеть примерно так:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm" title="Prismarine Lamp Block in-game" />
+![Prismarine Lamp Block in-game](/assets/develop/blocks/blockstates_3.webm)

@@ -26,7 +26,7 @@ Right now, this just makes the item edible and nothing more.
 The `FoodProperties.Builder` class has some methods that allow you to modify what happens when a player eats your item:
 
 | Method               | Description                                                |
-|----------------------|------------------------------------------------------------|
+| -------------------- | ---------------------------------------------------------- |
 | `nutrition`          | Sets the amount of hunger points your item will replenish. |
 | `saturationModifier` | Sets the amount of saturation points your item will add.   |
 | `alwaysEdible`       | Allows your item to be eaten regardless of hunger level.   |
@@ -46,4 +46,4 @@ This makes the item:
 - Always edible, it can be eaten regardless of hunger level.
 - Always give Poison II for 6 seconds when eaten.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm">Eating the Poisonous Apple</VideoPlayer>
+![Eating the Poisonous Apple](/assets/develop/items/food_0.webm)

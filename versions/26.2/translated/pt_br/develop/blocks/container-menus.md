@@ -41,7 +41,7 @@ Nós vamos usar a implementação padrão desse método do `ContainerHelper`, qu
 
 Após implementar o nosso menu, ele se fechará automaticamente quando o jogador é empurrado para longe.
 
-<VideoPlayer src="/assets/develop/blocks/menu_still_valid.webm">O menu do contêiner se fecha quando o jogador sai do alcance</VideoPlayer>
+![O menu do contêiner se fecha quando o jogador sai do alcance](/assets/develop/blocks/menu_still_valid.webm)
 
 ### Abrindo o Menu {#opening-the-screen}
 

@@ -12,7 +12,9 @@ This page explains how to write code to automatically test parts of your mod. Th
 Unit tests should be used to test components of your code, such as methods and helper classes, while game tests spin up an actual Minecraft client and server to run your tests, which makes it suitable for testing features and gameplay.
 
 ::: warning
+
 Currently, this guide only covers unit testing.
+
 :::
 
 ## Unit Testing {#unit-testing}
@@ -43,7 +45,7 @@ One naming convention is to mirror the package structure of the class you are te
 
 Another naming convention is to have a `test` package, such as `src/test/java/com/example/docs/test/codec/BeanTypeTest.java`. This prevents some problems that may arise with using the same package if you use Java modules.
 
-After creating the test class, use <kbd>⌘/CTRL</kbd><kbd>N</kbd> to bring up the Generate menu. Select Test and start typing your method name, usually starting with `test`. Press <kbd>ENTER</kbd> when you're done. For more tips and tricks on using the IDE, see [IDE Tips and Tricks](./ide-tips-and-tricks#code-generation).
+After creating the test class, use <kbd>⌘/CTRL</kbd><kbd>N</kbd> to bring up the Generate menu. Select Test and start typing your method name, usually starting with `test`. Press <kbd>ENTER</kbd> when you're done. For more tips and tricks on using the IDE, see [IDE Tips and Tricks](./getting-started/tips-and-tricks#code-generation).
 
 ![Generating a test method](/assets/develop/misc/automatic-testing/unit_testing_01.png)
 
@@ -57,7 +59,7 @@ Now, it's time to write your actual test code. You can assert conditions using `
 
 @[code lang=java transcludeWith=:::automatic-testing:4](@/reference/1.21.1/src/test/java/com/example/docs/codec/BeanTypeTest.java)
 
-For an explanation of what this code actually does, see [Codecs](./codecs#registry-dispatch).
+For an explanation of what this code actually does, see [Codecs](./serialization/codecs#registry-dispatch).
 
 #### Setting Up Registries {#setting-up-registries}
 
@@ -72,7 +74,9 @@ This is because we're trying to access the registry or a class that depends on t
 ### Setting Up GitHub Actions {#setting-up-github-actions}
 
 ::: info
+
 This section assumes that you are using the standard GitHub Action workflow included with the example mod and with the mod template.
+
 :::
 
 Your tests will now run on every build, including those by CI providers such as GitHub Actions. But what if a build fails? We need to upload the logs as an artifact so we can view the test reports.

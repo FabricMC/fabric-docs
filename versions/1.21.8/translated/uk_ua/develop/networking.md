@@ -147,7 +147,7 @@ API Fabric надає `PlayerLookup`, набір допоміжних функц
 Тепер, якщо ви додасте цей мод на сервер і коли гравець використовує наш блискавичний татер, кожен гравець побачить блискавку
 вражаючи позицію користувача.
 
-<VideoPlayer src="/assets/develop/networking/summon-lightning.webm">Викликати блискавку за допомогою блискавичного татера</VideoPlayer>
+![Викликати блискавку за допомогою блискавичного татера](/assets/develop/networking/summon-lightning.webm)
 
 ### Надсилання пакета на сервер {#sending-a-packet-to-the-server}
 
@@ -204,4 +204,4 @@ API Fabric надає `PlayerLookup`, набір допоміжних функц
 
 Тепер, коли будь-який гравець намагатиметься використати отруйну картоплю на живій істоті, до нього буде застосовано ефект світіння.
 
-<VideoPlayer src="/assets/develop/networking/use-poisonous-potato.webm">Сяйний ефект застосовується, коли отруйна картопля використовується на живій істоті</VideoPlayer>
+![Сяйний ефект застосовується, коли отруйна картопля використовується на живій істоті](/assets/develop/networking/use-poisonous-potato.webm)

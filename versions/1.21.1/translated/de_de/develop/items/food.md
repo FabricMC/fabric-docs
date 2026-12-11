@@ -47,4 +47,4 @@ Dies macht das Item:
 - Ein "snack".
 - Immer den Effekt Vergiftung II für 6 Sekunden, wenn gegessen.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Suspicious Substance" />
+![Eating the Suspicious Substance](/assets/develop/items/food_0.webm)

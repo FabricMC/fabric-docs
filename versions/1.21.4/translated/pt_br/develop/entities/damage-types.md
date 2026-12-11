@@ -61,7 +61,7 @@ Agora, quando uma entidade viva pisar no nosso bloco, ela sofrerá 5 de dano (2,
 
 Você pode definir uma mensagem de morte para o tipo de dano no formato de `death.attack.<message_id>` no arquivo `en_us.json` do mod.
 
-@[code lang=json transclude={4-4}](@/reference/1.21.4/src/main/resources/assets/fabric-docs-reference/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/lang/en_us.json)
 
 Ao morrer devido ao nosso tipo de dano, você verá a seguinte mensagem:
 

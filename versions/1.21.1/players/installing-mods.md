@@ -14,7 +14,9 @@ For third party launchers, you should consult their documentation.
 ## 1. Download the Mod {#1-download-the-mod}
 
 ::: warning
+
 You should only download mods from sources you trust. For more information on finding mods, see the [Finding Trustworthy Mods](./finding-mods) guide.
+
 :::
 
 The majority of mods require Fabric API as well, which can be downloaded from [Modrinth](https://modrinth.com/mod/fabric-api) or [CurseForge](https://curseforge.com/minecraft/mc-mods/fabric-api).

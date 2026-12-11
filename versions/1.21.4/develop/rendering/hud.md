@@ -11,7 +11,9 @@ We already briefly touched on rendering things to the HUD in the [Basic Renderin
 ## `HudRenderCallback` {#hudrendercallback}
 
 ::: warning
+
 Previously, Fabric provided `HudRenderCallback` to render to the HUD. Due to changes to HUD rendering, this event became extremely limited and is deprecated since Fabric API 0.116. Usage is strongly discouraged.
+
 :::
 
 ## `HudLayerRegistrationCallback` {#hudlayerregistrationcallback}
@@ -29,7 +31,7 @@ The `DeltaTracker` class allows you to retrieve the current `tickDelta` value. `
 For example, if we assume a 200 FPS scenario, the game runs a new tick roughly every 10 frames. Each frame, `tickDelta` represents how far we are between the last tick and the next. Over 11 frames, you might see:
 
 | Frame | `tickDelta`   |
-|:-----:|---------------|
+| :---: | ------------- |
 |  `1`  | `1`: New tick |
 |  `2`  | `1/10 = 0.1`  |
 |  `3`  | `2/10 = 0.2`  |

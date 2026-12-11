@@ -87,7 +87,7 @@ authors-nogithub:
 - `Conditions` 也有一个 `CODEC`。 这个 `Codec` 只是其一个字段 `playerPredicate` 的 codec，带有在它们之间进行转换的额外指令（`xmap`）。
 
 :::info
-要了解有关 codec 的更多信息，请参阅 [Codec](../codecs) 页面。
+要了解有关 codec 的更多信息，请参阅 [Codec](../serialization/codecs) 页面。
 :::
 
 我们需要一种方法来检查条件是否满足。 我们向 `Conditions` 添加一个辅助方法：

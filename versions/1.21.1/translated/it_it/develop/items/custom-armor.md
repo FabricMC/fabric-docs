@@ -11,7 +11,7 @@ Un'armatura fornisce al giocatore una difesa migliore contro attacchi di mob e d
 
 Proprio come gli oggetti e i blocchi, i materiali delle armature devono essere registrati. Per mettere ordine, creeremo una classe `ModArmorMaterials` in cui memorizzare il nostro materiale personalizzato.
 
-Dovrai aggiungere un metodo statico `initialize()` a questa classe, e chiamarlo dall'[initializer della tua mod](./getting-started/project-structure#entrypoints) perché i materiali vengano registrati.
+Dovrai aggiungere un metodo statico `initialize()` a questa classe, e chiamarlo dall'[initializer della tua mod](../getting-started/project-structure#entrypoints) perché i materiali vengano registrati.
 
 ```java
 // Within the ModArmorMaterials class

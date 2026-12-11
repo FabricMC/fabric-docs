@@ -60,7 +60,7 @@ public class ModBlocks {
 
 `BlockItem` 이 자동으로 만들어졌고 등록되었기 때문에, 아이템 그룹에 추가시키기 위해, `Block.asItem()` 메서드를 사용하여 `BlockItem` 인스턴스를 가져올 것입니다.
 
-예시로, [사용자 지정 아이템 그룹](../items/custom-item-groups) 페이지에서 만든 사용자 지정 그룹을 사용할 것입니다.
+예시로, [사용자 지정 아이템 그룹](../items/custom-creative-tabs) 페이지에서 만든 사용자 지정 그룹을 사용할 것입니다.
 
 @[code transcludeWith=:::3](@/reference/1.21.4/src/main/java/com/example/docs/block/ModBlocks.java)
 
@@ -94,11 +94,11 @@ Minecraft는 이 번역을 크리에이티브 인벤토리나 명령어 피드�
 
 텍스처가 게임 안에서 보이게 하려면, "거친 흙" 블록의 다음 위치에서 찾을 수 있는 블록 및 아이템 모델을 만들어야 합니다: 이 블록에서, `block/cube_all`모델 타입을 사용할 것입니다.
 
-@[code](@/reference/1.21.4/src/main/resources/assets/fabric-docs-reference/models/block/condensed_dirt.json)
+@[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/models/block/condensed_dirt.json)
 
 보관함에 블록을 보이게 하려면 블록 모델을 보여주는 [아이템 모드 설명](../items/first-item#creating-the-item-model-description)을 만들어야 합니다. `assets/<mod id here>/models/block/condensed_dirt.json`
 
-@[code](@/reference/1.21.4/src/main/resources/assets/fabric-docs-reference/models/item/condensed_dirt.json)
+@[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/items/condensed_dirt.json)
 
 :::tip
 블록과 함께 `BlockItem`을 등록했다면 오직 아이템 모드 설명만 만들어도 됩니다!
@@ -114,7 +114,7 @@ Minecraft는 이 번역을 크리에이티브 인벤토리나 명령어 피드�
 
 파일은 `assets/mod_id/blockstates` 폴더에 위치해야 하며, 이름은 `ModBlocks` 클래스를 등록했을 때 사용한 블록 ID와 일치하여야 합니다. 예시로, 만약 블록 ID가 `condensed_dirt`라면, 파일 이름은 `condensed_dirt.json`이 되어야 합니다.
 
-@[code](@/reference/1.21.4/src/main/resources/assets/fabric-docs-reference/blockstates/condensed_dirt.json)
+@[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/blockstates/condensed_dirt.json)
 
 :::tip
 블록 상태는 정말 복잡합니다. 그러므로, [블록 상태](./blockstates) 페이지에서 다루겠습니다.

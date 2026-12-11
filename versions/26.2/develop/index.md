@@ -18,7 +18,7 @@ resources:
   https://javabook.mccue.dev/: "Modern Java (Online textbook)"
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [script, ul, li, a ] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [script, ul, li, a ] } } -->
 
 <script setup lang="ts">
 import { useData } from "vitepress";

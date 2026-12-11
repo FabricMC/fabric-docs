@@ -62,7 +62,7 @@ Command<ServerCommandSource> command = context -> {
 :::info
 :::info
 :::info
-콜백을 등록하는 방법은 [이벤트](../events) 가이드를 참고하세요.
+콜백을 등록하는 방법은 [이벤트](../events/) 가이드를 참고하세요.
 :::
 
 이벤트는 모드 초기화 단계에 등록되어야 합니다.

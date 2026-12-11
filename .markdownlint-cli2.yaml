@@ -1,52 +1,50 @@
 # https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
 config:
-  max-one-sentence-per-line:
-    ignored_words:
-  MD003:
+  heading-style:
     style: atx
-  MD004:
+  ul-style:
     style: dash
-  MD009:
+  no-trailing-spaces:
     br_spaces: 0
-  MD013: false
-  MD024:
+    code_blocks: true
+  line-length: false
+  no-duplicate-heading:
     siblings_only: true
-  MD026:
+  no-trailing-punctuation:
     # Allow headings to end with `!`
-    punctuation: ".,;:。，；："
-  MD029:
+    punctuation: ".,;:"
+  ol-prefix:
     style: ordered
-  MD033:
+  no-inline-html:
     allowed_elements:
-      - Badge
       - ChoiceComponent
-      - ColorSwatch
       - DownloadEntry
       - kbd
-      - Range
-      - u
-  MD035:
+  hr-style:
     # This is not made redundant by `no-horizontal-rules`, as the latter relies on this
     style: "***"
-  MD046:
+  no-emphasis-as-heading:
+    punctuation: ""
+  # TODO: fenced-code-language: allowed_languages: [gradle]
+  # TODO: proper-names: names: [Minecraft]
+  code-block-style:
     style: fenced
-  MD048:
+  code-fence-style:
     style: backtick
-  MD049:
+  emphasis-style:
     style: underscore
-  MD050:
+  strong-style:
     style: asterisk
-  MD053: false
-  MD054:
-    # A link to [keyword][].
+  link-image-reference-definitions: false
+  link-image-style:
+    autolink: false
     collapsed: false
-    # A link to [keyword].
-    # [keyword]: <https://docs.fabricmc.net/>
+    full: false
     shortcut: false
-    # A link to [https://docs.fabricmc.net/](https://docs.fabricmc.net/).
     url_inline: false
-  MD055:
+  table-pipe-style:
     style: leading_and_trailing
+
   search-replace:
     rules:
       - name: missing-heading-anchor
@@ -80,6 +78,10 @@ config:
       - name: no-absolute-links
         message: "Don't use absolute links"
         searchPattern: "/\\[[^\\]]*\\]\\(/(?!assets|public|reference)[^\\)]*\\)/g"
+        searchScope: text
+      - name: no-blockquotes
+        message: "Don't use blockquotes"
+        searchPattern: "/^ *>+/gm"
         searchScope: text
       - name: no-curly-quotes
         message: "Don't use curly quotes"
@@ -162,19 +164,15 @@ config:
         searchPattern: "/^( *- .*)[^a-z0-9?!`\"\\)]$/gi"
         replace: "$1"
         searchScope: text
-      - name: no-trailing-whitespace
-        message: "Don't use trailing whitespace"
-        searchPattern: "/ +$/gm"
-        replace: ""
-        searchScope: code
+
 customRules:
   # TODO: add markdownlint-rule-max-one-sentence-per-line/rule.js
   - ./node_modules/markdownlint-rule-search-replace/rule.js
   - ./node_modules/markdownlint-rule-titlecase/rule.js
+
 globs:
   - "**/*.md"
-  - "!.git/**"
-  - "!node_modules/**"
+  - "!.git/**/*"
+  - "!node_modules/**/*"
   - "!README.md"
-  - "!translated/**"
-  - "!versions/**"
+  - "!**/translated/**/*"

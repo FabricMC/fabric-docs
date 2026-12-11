@@ -6,7 +6,7 @@ authors:
   - ChampionAsh5357
 resources:
   https://fabricmc.net/2026/03/14/261.html: Fabric для Minecraft 26.1
-  ./26.1/fabric-api: Руководство по портированию под Fabric API 26.1
+  ./fabric-api: Руководство по портированию под Fabric API 26.1
   https://minecraft.wiki/w/Java_Edition_26.1: Java Edition 26.1 - Minecraft Wiki
   https://github.com/neoforged/.github/blob/main/primers/26.1/index.md: Основы миграции 1.21.11 -> 26.1 от ChampionAsh5357
 ---
@@ -21,7 +21,7 @@ resources:
 
 ## Предварительные условия {#prerequisites}
 
-Если ваш мод всё ещё использует маппинги Yarn от Fabric, сначала необходимо [перевести ваш мод на официальные маппинги Mojang](../../../develop/porting/mappings/) перед портированием до 26.1.
+Если ваш мод всё ещё использует маппинги Yarn от Fabric, сначала необходимо [перевести ваш мод на официальные маппинги Mojang](../../../1.21.11/develop/porting/mappings/) перед портированием до 26.1.
 
 Если вы используете IntelliJ IDEA, вам также нужно будет обновить её до версии `2025.3` или выше для полной поддержки Java 25.
 

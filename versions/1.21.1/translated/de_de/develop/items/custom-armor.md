@@ -11,7 +11,7 @@ Die Rüstung bietet dem Spieler eine bessere Verteidigung gegen Angriffe von Mob
 
 Genau wie Items und Blöcke müssen auch Rüstungsmaterialien registriert werden. Wir werden eine Klasse `ModArmorMaterials` erstellen, um unsere benutzerdefinierten Rüstungsmaterialien zum Zweck der Organisation zu speichern.
 
-Du musst eine statische Methode `initialize()` zu dieser Klasse hinzufügen und sie vom [Mod-Initialisierer](./getting-started/project-structure#entrypoints) deines Mods aus aufrufen, damit die Materialien registriert werden.
+Du musst eine statische Methode `initialize()` zu dieser Klasse hinzufügen und sie vom [Mod-Initialisierer](../getting-started/project-structure#entrypoints) deines Mods aus aufrufen, damit die Materialien registriert werden.
 
 ```java
 // Within the ModArmorMaterials class

@@ -63,7 +63,7 @@ resources/data/example-mod/damage_type/tater.json
 
 Вы можете определить сообщение о смерти для типа урона в формате `death.attack.<message_id>` в файле `en_us.json`.
 
-@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/resources/assets/example-mod/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/generated/assets/example-mod/lang/en_us.json)
 
 После смерти от нашего типа урона вы увидите следующее сообщение о смерти:
 

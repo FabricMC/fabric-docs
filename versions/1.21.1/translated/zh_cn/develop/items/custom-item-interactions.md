@@ -66,4 +66,4 @@ InteractionResultHolder.success(heldStack);
 
 然后，效果就是这样
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm" title="Using the Lightning Stick" />
+![Using the Lightning Stick](/assets/develop/items/custom_items_0.webm)

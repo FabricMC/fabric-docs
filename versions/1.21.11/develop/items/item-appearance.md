@@ -35,7 +35,7 @@ You'll first need to define a custom item tint source. This is done by implement
 
 @[code lang=java transcludeWith=:::tint_source](@/reference/1.21.11/src/client/java/com/example/docs/appearance/RainTintSource.java)
 
-As this is part of the client item definition, tint values can be changed with a resource pack. So you need to define a [Map Codec](../codecs#mapcodec) that's capable of reading your tint definition. In this case, the tint source will have an `int` value describing the color it will have when raining. We can use the built-in `ExtraCodecs.RGB_COLOR_CODEC` to compose our Codec.
+As this is part of the client item definition, tint values can be changed with a resource pack. So you need to define a [Map Codec](../serialization/codecs#mapcodec) that's capable of reading your tint definition. In this case, the tint source will have an `int` value describing the color it will have when raining. We can use the built-in `ExtraCodecs.RGB_COLOR_CODEC` to compose our Codec.
 
 @[code lang=java transclude={17-20}](@/reference/1.21.11/src/client/java/com/example/docs/appearance/RainTintSource.java)
 

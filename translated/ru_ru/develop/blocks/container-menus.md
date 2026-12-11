@@ -41,7 +41,7 @@ resources:
 
 После реализации нашего меню оно будет закрываться автоматически, когда игрока отталкивает от блока.
 
-<VideoPlayer src="/assets/develop/blocks/menu_still_valid.webm">Меню контейнера закрывается, когда игрок выходит из радиуса взаимодействия.</VideoPlayer>
+![Меню контейнера закрывается, когда игрок выходит из радиуса взаимодействия.](/assets/develop/blocks/menu_still_valid.webm)
 
 ### Открытие меню {#opening-the-screen}
 

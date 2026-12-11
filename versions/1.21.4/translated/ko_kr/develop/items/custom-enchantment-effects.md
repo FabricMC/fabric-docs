@@ -17,7 +17,7 @@ authors:
 
 `enchantment` 패키지를 만드는 것부터 시작합니다. 그런 다음, 그 안에 `effect` 패키지도 추가합니다. 그리고, `LightningEnchantmentEffect` 레코드를 생성합니다.
 
-생성자를 만들고, `EnchantmentEntityEffect` 인터페이스를 구현합니다. 효과를 인코딩, 디코딩할 수 있게 `CODEC` 상수 필드도 추가합니다. 코덱에 대한 자세한 내용은 [여기](../codecs)를 참조하십시오.
+생성자를 만들고, `EnchantmentEntityEffect` 인터페이스를 구현합니다. 효과를 인코딩, 디코딩할 수 있게 `CODEC` 상수 필드도 추가합니다. 코덱에 대한 자세한 내용은 [여기](../serialization/codecs)를 참조하십시오.
 
 앞으로 만들 대부분의 코드는 `apply()` 이벤트에 추가됩니다. 이 메소드는 마법 부여가 작동할 조건을 만족하면 실행됩니다. 지금으로선, 대상에게 벼락이 치는 간단한 코드를 작성해봅시다. 이후 개체가 공격되면 이 `Effect`가 호출되게 구성할 것입니다.
 
@@ -57,4 +57,4 @@ authors:
 
 이제 사용자 지정 마법 부여 효과가 작동할 것입니다! 위에서 추가한 마법을 무기에 적용한 다음 몹을 공격해서 테스트할 수 있습니다. 아마도 다음과 같이 작동할 것입니다:
 
-<VideoPlayer src="/assets/develop/enchantment-effects/thunder.webm">Thundering 마법 부여를 사용하는 모습</VideoPlayer>
+![Thundering 마법 부여를 사용하는 모습](/assets/develop/enchantment-effects/thunder.webm)

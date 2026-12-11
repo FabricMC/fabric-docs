@@ -47,4 +47,4 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 - 是"零食"。
 - 吃完会总会给予 6 秒中毒 II。
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Suspicious Substance" />
+![Eating the Suspicious Substance](/assets/develop/items/food_0.webm)

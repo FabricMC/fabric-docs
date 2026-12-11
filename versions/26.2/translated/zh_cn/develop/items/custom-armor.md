@@ -90,7 +90,7 @@ authors:
 
 ### 物品纹理和模型 {#item-textures-and-model}
 
-这些纹理和其他物品没有区别——必须创建纹理、创建一般的 generated 的物品模型，这在[创建你的第一个物品](./first-item#adding-a-texture-and-model)指南中有讲到。
+这些纹理和其他物品没有区别——必须创建纹理、创建一般的 generated 的物品模型，这在[创建你的第一个物品](./first-item#adding-a-client-item-texture-and-model)指南中有讲到。
 
 例如，你可以使用下面的纹理和模型 JSON 作为参考。
 

@@ -9,8 +9,12 @@ authors:
 next: false
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 You may need to [install Java](../installing-java/linux) before running the `.jar`.
+
 :::
 
 <!-- #region common -->

@@ -17,7 +17,7 @@ authors:
 
 Начните с создания папки `enchantment`, а внутри неё создайте папку `effect`. Внутри этого мы создадим запись `LightningEnchantmentEffect`.
 
-Далее мы можем создать конструктор и переопределить методы интерфейса `EnchantmentEntityEffect`. Мы также создадим переменную `CODEC` для кодирования и декодирования нашего эффекта; вы можете прочитать больше о [кодеках здесь](../codecs).
+Далее мы можем создать конструктор и переопределить методы интерфейса `EnchantmentEntityEffect`. Мы также создадим переменную `CODEC` для кодирования и декодирования нашего эффекта; вы можете прочитать больше о [кодеках здесь](../serialization/codecs).
 
 Большая часть нашего кода будет передана в событие `apply()`, которое вызывается, когда выполняются критерии для работы вашего зачарования. Позже мы настроим этот `Эффект`, чтобы он вызывался при ударе по объекту, а сейчас давайте напишем простой код для поражения цели молнией.
 
@@ -37,7 +37,7 @@ authors:
 
 В этом классе мы сначала зарегистрируем новое зачарование, а затем воспользуемся методом `configure()` для программного создания нашего JSON.
 
-@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/EnchantmentGenerator.java)
+@[code transcludeWith=#entrypoint](@/reference/1.21.10/src/client/java/com/example/docs/datagen/ExampleModEnchantmentGenerator.java)
 
 Прежде чем продолжить, вам следует убедиться, что ваш проект настроен для генерации данных; если вы не уверены, [просмотрите соответствующую страницу документации](../data-generation/setup).
 
@@ -57,4 +57,4 @@ authors:
 
 Теперь у вас должен быть рабочий эффект зачарования! Проверьте это, зачаровав оружие чарами и ударив моба. Пример приведен в следующем видео:
 
-<VideoPlayer src="/assets/develop/enchantment-effects/thunder.webm" title="Using the Thundering Enchantment" />
+![Using the Thundering Enchantment](/assets/develop/enchantment-effects/thunder.webm)

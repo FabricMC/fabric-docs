@@ -49,7 +49,7 @@ Het aanroepen van een methode voor een klasse initialiseert deze statisch als de
 ## Het Voorwerp Toevoegen aan een Voorwerpgroep {#adding-the-item-to-an-item-group}
 
 :::info
-Als je het item wilt toevoegen aan een aangepaste `CreativeModeTab`, ga dan naar de pagina [Aangepaste Voorwerpgroepen](./custom-item-groups) voor meer informatie.
+Als je het item wilt toevoegen aan een aangepaste `CreativeModeTab`, ga dan naar de pagina [Aangepaste Voorwerpgroepen](./custom-creative-tabs) voor meer informatie.
 :::
 
 We zullen dit item bijvoorbeeld toevoegen aan de ingrediënten `CreativeModeTab`, u zult de voorwerpgroepgebeurtenissen van Fabric API moeten gebruiken - met name `ItemGroupEvents.modifyEntriesEvent`
@@ -96,7 +96,7 @@ Je gaat een eenvoudig `item/generated`-model maken, dat een invoertextuur bevat 
 
 Maak de model-JSON in de map `assets/<mod id here>/models/item`, met dezelfde naam als het item; `suspicious_substance.json`
 
-@[code](@/reference/1.21.10/src/main/resources/assets/example-mod/models/item/suspicious_substance.json)
+@[code](@/reference/1.21.10/src/main/generated/assets/example-mod/models/item/suspicious_substance.json)
 
 ### Het Model-JSON Afbreken {#breaking-down-the-model-json}
 

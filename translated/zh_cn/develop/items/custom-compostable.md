@@ -10,7 +10,7 @@ authors:
 
 ## 创建物品 {#creating-the-item}
 
-让我们创建一个名为“Bone Marrow”的堆肥物品。我们像往常一样开始[创建物品](../first-item)，然后对其应用 `Compostable` 组件，可以直接通过 `.component`，或者如果你引用的是 `ResourceKey<ContextIntProvider>`，则可以通过 `.compostable` 辅助方法：
+让我们创建一个名为“Bone Marrow”的堆肥物品。我们像往常一样开始[创建物品](./first-item)，然后对其应用 `Compostable` 组件，可以直接通过 `.component`，或者如果你引用的是 `ResourceKey<ContextIntProvider>`，则可以通过 `.compostable` 辅助方法：
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#bone_marrow_resource
 

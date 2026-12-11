@@ -27,7 +27,7 @@ If you used `Component.translatable` for the `displayName` method of the creativ
 
 ```json
 {
-    "itemGroup.example-mod": "Example Mod"
+  "itemGroup.example-mod": "Example Mod"
 }
 ```
 

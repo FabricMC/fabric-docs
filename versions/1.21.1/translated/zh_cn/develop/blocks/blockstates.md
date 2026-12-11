@@ -116,4 +116,4 @@ Remember, blockstate files can be found in the `assets/example-mod/blockstates` 
 
 一切完成后，最终的结果应该看起来像这样：
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm" title="Prismarine Lamp Block in-game" />
+![Prismarine Lamp Block in-game](/assets/develop/blocks/blockstates_3.webm)

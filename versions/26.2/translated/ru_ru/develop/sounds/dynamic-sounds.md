@@ -35,10 +35,7 @@ authors:
 
 Наш [исходный звук](https://freesound.org/people/el-bee/sounds/644881/) будет от двигателя.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_0.wav" type="audio/wav">
-    Ваш браузер не поддерживает элемент audio.
-</audio>
+![Original engine sound](/assets/develop/sounds/dynamic-sounds/step_0.wav)
 
 Давайте загрузим файл в выбранную нами DAW.
 
@@ -83,17 +80,11 @@ Reaper уже оснащён EQ-фильтром под названием «Rea
 
 Вы можете слышать явное гудение и звуковой сигнал, возможно, от электрического элемента двигателя, в оригинальном звуке.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_5_first.ogg" type="audio/ogg">
-    Ваш браузер не поддерживает элемент audio.
-</audio>
+![Engine sound with a humming and beeping](/assets/develop/sounds/dynamic-sounds/step_5_first.ogg)
 
 С помощью EQ-фильтра мы почти полностью смогли удалить его из аудиофайла. На слух стало определённо приятнее.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_5_second.ogg" type="audio/ogg">
-    Ваш браузер не поддерживает элемент audio.
-</audio>
+![Engine sound after the EQ filter](/assets/develop/sounds/dynamic-sounds/step_5_second.ogg)
 
 ### Создание цикла {#making-it-loop}
 
@@ -117,10 +108,7 @@ Reaper уже оснащён EQ-фильтром под названием «Rea
 
 Это теперь законченный аудиодвижок для `SoundEvent`'а, называющийся `ENGINE_LOOP`.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_8.ogg" type="audio/ogg">
-    Ваш браузер не поддерживает элемент audio.
-</audio>
+![Finished looping engine sound](/assets/develop/sounds/dynamic-sounds/step_8.ogg)
 
 ## Используем `SoundInstance` {#using-a-soundinstance}
 
@@ -374,7 +362,7 @@ public enum TransitionState {
 Готовый продукт может регулировать громкость в зависимости от фазы звука, чтобы сгладить переходы, и изменять высоту тона в зависимости от величины напряжения, которое
 исходящего от источника звука.
 
-<VideoPlayer src="/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm">Движок BlockEntity с динамическим изменением звука</VideoPlayer>
+![Движок BlockEntity с динамическим изменением звука](/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm)
 
 Вы можете добавить еще одно значение к источнику звука, которое отслеживает значение "перегрева" и, кроме того, позволить шипящему `SoundInstance` медленно затухать, если значение больше 0
 или добавить новый интерфейс для динамических `SoundInstance`, который присваивает приоритет типам звуков, что помогает выбрать, какой звук воспроизводить, если они

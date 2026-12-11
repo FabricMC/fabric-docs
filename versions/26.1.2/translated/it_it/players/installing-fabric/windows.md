@@ -39,6 +39,6 @@ Appena l'installazione è completata, apri il Launcher di Minecraft. Poi selezio
 
 ![Launcher di Minecraft con il profilo Fabric selezionato](/assets/players/installing-fabric/launcher-screen.png)
 
-Ora puoi aggiungere mod al gioco. Da' un occhiata alla guida [Trovare Mod Affidabili](./finding-mods) per maggiori informazioni.
+Ora puoi aggiungere mod al gioco. Da' un occhiata alla guida [Trovare Mod Affidabili](../finding-mods) per maggiori informazioni.
 
 Se incontri dei problemi, sentiti libero di chiedere aiuto nel server [Fabric Discord](https://discord.fabricmc.net/) nel canale `#player-support`.

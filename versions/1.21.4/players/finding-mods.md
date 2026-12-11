@@ -22,7 +22,9 @@ If in doubt, you are welcome to ask in the [Fabric Discord](https://discord.gg/v
 ## 3. Avoid Common Malware Sites! {#avoid-malware}
 
 ::: info
+
 Malware sites may not be obvious to everyone. If you are unsure, you should ask for opinions from others or avoid the site altogether and rely only on trusted sources, such as Modrinth and CurseForge.
+
 :::
 
 There are a lot of websites that claim to have mods for Minecraft, but are actually just malware sites. You should avoid these sites at all costs.

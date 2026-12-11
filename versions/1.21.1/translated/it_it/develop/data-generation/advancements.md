@@ -41,7 +41,7 @@ Ecco un semplice progresso per aver ottenuto un blocco di terra:
 @[code lang=java transcludeWith=:::datagen-advancements:simple-advancement](@/reference/1.21.1/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java)
 
 :::details Output JSON
-@[code lang=json](@/reference/1.21.1/src/main/generated/data/example-mod/advancement/example-mod/get_dirt.json)
+@[code lang=json](@/reference/1.21.1/src/main/generated/data/minecraft/advancement/example-mod/get_dirt.json)
 :::
 
 ## Un Altro Esempio Ancora {#one-more-example}
@@ -97,7 +97,7 @@ Wow, questo è un sacco! Analizziamolo poco per volta.
 - `Conditions` ha anche un `CODEC`. Questo `Codec` è semplicemente il codec per il suo unico attributo, `playerPredicate`, con istruzioni aggiuntive per convertirlo tra di essi (`xmap`).
 
 :::info
-Per saperne di più sui codec, controlla la pagina [Codec](../codecs).
+Per saperne di più sui codec, controlla la pagina [Codec](../serialization/codecs).
 :::
 
 Ci serve un modo per controllare se le condizioni sono soddisfatte. Aggiungiamo un metodo ausiliare a `Conditions`:

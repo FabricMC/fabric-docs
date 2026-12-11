@@ -54,4 +54,4 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 Як бачите, блискавка повинна створитися в 10 блоках від вас — гравцем.
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">Використання палиці блискавки</VideoPlayer>
+![Використання палиці блискавки](/assets/develop/items/custom_items_0.webm)

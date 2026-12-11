@@ -60,7 +60,7 @@ Once you've done that, you can click `Next` and continue with the installation.
 
 Windows won't always tell other programs that Java is installed until you restart your computer.
 
-**Make sure to restart your computer before continuing!**
+Make sure to **restart your computer** before continuing!
 
 :::
 

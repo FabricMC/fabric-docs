@@ -116,4 +116,4 @@ Puoi usare il metodo `luminance` per impostare il livello di luce emessa dal blo
 
 Quando avrai completato tutto, il risultato finale dovrebbe avere il seguente aspetto:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">Blocco di Lampada di Prismarino nel gioco</VideoPlayer>
+![Blocco di Lampada di Prismarino nel gioco](/assets/develop/blocks/blockstates_3.webm)

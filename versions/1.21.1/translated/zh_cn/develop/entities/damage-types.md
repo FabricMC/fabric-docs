@@ -61,7 +61,7 @@ resources/data/example-mod/damage_type/tater.json
 
 你可以在你的模组的 `en_us.json` 文件中以 `death.attack.<message_id>` 的格式定义伤害类型的死亡信息。
 
-@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/resources/assets/example-mod/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/generated/assets/example-mod/lang/en_us.json)
 
 当死因是我们的伤害类型时，你将会看到如下的死亡信息：
 

@@ -60,4 +60,4 @@ Il seguente video contiene elementi visivi e luci lampeggianti persistenti che p
 
 :::
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">Usare il Bastone del Lampo</VideoPlayer>
+![Usare il Bastone del Lampo](/assets/develop/items/custom_items_0.webm)

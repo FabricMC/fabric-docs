@@ -44,7 +44,9 @@ The `GuiGraphics` class has a built-in scissor manager. This allows you to easil
 ### Using the Scissor Manager {#using-the-scissor-manager}
 
 ::: tip
+
 Scissor regions can be nested! But make sure that you disable the scissor manager the same amount of times as you enabled it.
+
 :::
 
 To enable the scissor manager, simply use the `GuiGraphics.enableScissor(...)` method. Likewise, to disable the scissor manager, use the `GuiGraphics.disableScissor()` method.

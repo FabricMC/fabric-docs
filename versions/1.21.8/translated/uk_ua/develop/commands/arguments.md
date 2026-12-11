@@ -44,7 +44,7 @@ description: Дізнайтеся, як створювати команди зі
 Вам потрібно зареєструвати тип спеціального аргументу як на сервері, так і на клієнті, інакше команда не працюватиме!
 :::
 
-Ви можете зареєструвати власний тип аргументу в методі `onInitialize` вашого [ініціалізатора мода](./getting-started/project-structure#entrypoints) за допомогою класу `ArgumentTypeRegistry`:
+Ви можете зареєструвати власний тип аргументу в методі `onInitialize` вашого [ініціалізатора мода](../getting-started/project-structure#entrypoints) за допомогою класу `ArgumentTypeRegistry`:
 
 @[code lang=java transcludeWith=:::register_custom_arg](@/reference/1.21.8/src/main/java/com/example/docs/command/FabricDocsReferenceCommands.java)
 

@@ -6,7 +6,7 @@ authors:
   - kevinthegreat1
 ---
 
-在[基本渲染概念](./basic-concepts)页面和[使用绘制上下文](./draw-context)中，我们已经简要介绍了如何将内容渲染到 HUD，因此本页我们将重点介绍 Hud API 以及 `DeltaTracker` 参数。
+在[基本渲染概念](./basic-concepts)页面和[使用绘制上下文](./gui-graphics)中，我们已经简要介绍了如何将内容渲染到 HUD，因此本页我们将重点介绍 Hud API 以及 `DeltaTracker` 参数。
 
 ## `HudRenderCallback` {#hudrendercallback}
 
@@ -22,7 +22,7 @@ Fabric 提供 Hud API 以在 HUD 上渲染和布局元素。
 
 首先，我们需要向 `HudElementRegistry` 注册一个监听器，用于注册你的元素。 每个元素都是一个 `HudElement`。 `HudElement` 实例通常是一个 lambda 表达式，它接受一个 `GuiGraphics` 和一个 `DeltaTracker` 实例作为参数。 有关如何使用该 API 的更多详细信息，请参阅 `HudElementRegistry` 及其相关的 Javadoc。
 
-绘制上下文可用于访问游戏提供的各种渲染工具，以及原始矩阵堆栈。 你应该查看[绘制上下文](./draw-context)页面，了解更多关于绘制上下文的信息。
+绘制上下文可用于访问游戏提供的各种渲染工具，以及原始矩阵堆栈。 你应该查看[绘制上下文](./gui-graphics)页面，了解更多关于绘制上下文的信息。
 
 ### Delta Tracker {#delta-tracker}
 

@@ -117,4 +117,4 @@ Puoi usare il metodo `luminance` per impostare il livello di luce emessa dal blo
 
 Quando avrai completato tutto, il risultato finale dovrebbe avere il seguente aspetto:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm" title="Prismarine Lamp Block in-game" />
+![Prismarine Lamp Block in-game](/assets/develop/blocks/blockstates_3.webm)

@@ -5,7 +5,7 @@ authors:
   - IMB11
 ---
 
-Wir haben bereits auf der Seite [Grundlegende Rendering-Konzepte](./basic-concepts) und [Den Zeichenkontext verwenden](./draw-context) kurz über das Rendern von Dingen auf dem Hud gesprochen, daher beschränken wir uns auf dieser Seite auf das Event `HudRenderCallback` und den Parameter `deltaTick`.
+Wir haben bereits auf der Seite [Grundlegende Rendering-Konzepte](./basic-concepts) und [Den Zeichenkontext verwenden](./gui-graphics) kurz über das Rendern von Dingen auf dem Hud gesprochen, daher beschränken wir uns auf dieser Seite auf das Event `HudRenderCallback` und den Parameter `deltaTick`.
 
 ## HudRenderCallback {#hudrendercallback}
 
@@ -15,7 +15,7 @@ Um dieses Event zu registrieren, kannst du einfach `HudRenderCallback.EVENT.regi
 
 Der Zeichenkontext kann verwendet werden, um auf die verschiedenen Rendering-Utilities zuzugreifen, die vom Spiel zur Verfügung gestellt werden, und um auf den Rohmatrix-Stapel zuzugreifen.
 
-Du solltest dir die Seite [Den Zeichenkontext verwenden](./draw-context) ansehen, um mehr über den Zeichenkontext zu erfahren.
+Du solltest dir die Seite [Den Zeichenkontext verwenden](./gui-graphics) ansehen, um mehr über den Zeichenkontext zu erfahren.
 
 ### DeltaTick {#deltatick}
 

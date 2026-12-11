@@ -69,10 +69,10 @@ Command<ServerCommandSource> command = context -> {
 Команди реєструються в `CommandRegistrationCallback`, наданому Fabric API.
 
 :::info
-Щоб отримати інформацію про реєстрацію зворотних викликів, перегляньте посібник [Події](../events).
+Щоб отримати інформацію про реєстрацію зворотних викликів, перегляньте посібник [Події](../events/).
 :::
 
-Подія має бути зареєстрована у вашому [ініціалізаторі мода](./getting-started/project-structure#entrypoints).
+Подія має бути зареєстрована у вашому [ініціалізаторі мода](../getting-started/project-structure#entrypoints).
 
 Зворотний виклик має три параметри:
 

@@ -6,7 +6,7 @@ authors:
   - kevinthegreat1
 ---
 
-Wir haben bereits auf der Seite [Grundlegende Rendering-Konzepte](./basic-concepts.md) und [Den Zeichenkontext verwenden](./draw-context.md) kurz über das Rendern von Dingen auf dem Hud gesprochen, daher beschränken wir uns auf dieser Seite auf die Hud API und den Parameter `DeltaTracker`.
+Wir haben bereits auf der Seite [Grundlegende Rendering-Konzepte](./basic-concepts) und [Den Zeichenkontext verwenden](./gui-graphics) kurz über das Rendern von Dingen auf dem Hud gesprochen, daher beschränken wir uns auf dieser Seite auf die Hud API und den Parameter `DeltaTracker`.
 
 ## `HudRenderCallback` {#hudrendercallback}
 
@@ -20,7 +20,7 @@ Fabric bietet die Hud-API zum Rendern und Überlagern von Elementen auf dem HUD.
 
 Zu Beginn müssen wir einen Listener für den `HudLayerRegistrationCallback` registrieren, der deine Ebenen registriert. Jede Ebene ist ein `IdentifiedLayer`, der ein Vanilla `LayeredDrawer.Layer` mit einem angehängten `ResourceLocation` ist. Eine `LayeredDrawer.Layer`-Instanz ist normalerweise ein Lambda, das einen `GuiGraphics` und eine `DeltaTracker`-Instanz als Parameter nimmt. Siehe `HudLayerRegistrationCallback` und die zugehörigen Javadocs für weitere Einzelheiten zur Verwendung der API.
 
-Der Zeichenkontext kann verwendet werden, um auf die verschiedenen Rendering-Utilities zuzugreifen, die vom Spiel zur Verfügung gestellt werden, und um auf den Rohmatrix-Stapel zuzugreifen. Du solltest dir die Seite [Den Zeichenkontext verwenden](./draw-context) ansehen, um mehr über den Zeichenkontext zu erfahren.
+Der Zeichenkontext kann verwendet werden, um auf die verschiedenen Rendering-Utilities zuzugreifen, die vom Spiel zur Verfügung gestellt werden, und um auf den Rohmatrix-Stapel zuzugreifen. Du solltest dir die Seite [Den Zeichenkontext verwenden](./gui-graphics) ansehen, um mehr über den Zeichenkontext zu erfahren.
 
 ### Renderer Tickzähler {#render-tick-counter}
 

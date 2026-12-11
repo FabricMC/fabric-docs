@@ -116,4 +116,4 @@ Du kannst die `luminance`-Methode verwenden, um die vom Block ausgestrahlte Lich
 
 Wenn du alles vervollständigt hast, sollte das Endergebnis etwa so aussehen wie das folgende:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm" title="Prismarine Lamp Block in-game" />
+![Prismarine Lamp Block in-game](/assets/develop/blocks/blockstates_3.webm)

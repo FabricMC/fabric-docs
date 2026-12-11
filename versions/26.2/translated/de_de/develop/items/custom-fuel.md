@@ -26,4 +26,4 @@ Vergiss wie üblich nicht, eine Textur, eine Übersetzung, einen Kreativtab usw.
 
 So sieht es aus, wenn man es als Brennstoff im Ofen verwendet:
 
-<VideoPlayer src="/assets/develop/items/fuel_in_furnace.webm">Verwenung des Quark-Gluon-Plasma als Brennstoff</VideoPlayer>
+![Verwenung des Quark-Gluon-Plasma als Brennstoff](/assets/develop/items/fuel_in_furnace.webm)

@@ -12,7 +12,9 @@ next: false
 Make sure the new game version and Loader version are correct, then click `Install` to update Fabric.
 
 ::: warning IMPORTANT
+
 Make sure to uncheck 'Create Profile' when running the installer!
+
 :::
 
 ## 3. Update Profile in the Minecraft Launcher {#3-update-launcher-profile}

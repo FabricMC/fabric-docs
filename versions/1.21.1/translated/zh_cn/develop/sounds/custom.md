@@ -37,7 +37,7 @@ authors:
 
 ## 注册自定义声音 {#registering-the-custom-sound}
 
-要将自定义声音添加到模组，在你的[模组的初始化器](./getting-started/project-structure#entrypoints)中注册 SoundEvent。
+要将自定义声音添加到模组，在你的[模组的初始化器](../getting-started/project-structure#entrypoints)中注册 SoundEvent。
 
 ```java
 Registry.register(BuiltInRegistriesSOUND_EVENT, ResourceLocation.fromNamespaceAndPath(MOD_ID, "metal_whistle"),

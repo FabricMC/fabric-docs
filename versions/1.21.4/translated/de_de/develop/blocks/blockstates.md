@@ -98,7 +98,7 @@ Wenn du mehrere Eigenschaften bei einem Block hast, musst du alle möglichen Kom
 
 Da es für diesen Block nur zwei mögliche Varianten gibt, da er nur eine Eigenschaft hat (`activated`), sieht der Blockzustand JSON etwa so aus:
 
-@[code](@/reference/1.21.4/src/main/resources/assets/fabric-docs-reference/blockstates/prismarine_lamp.json)
+@[code](@/reference/1.21.4/src/main/generated/assets/fabric-docs-reference/blockstates/prismarine_lamp.json)
 
 :::tip
 Vergiss nicht eine [Item-Model Beschreibung](../items/first-item#creating-the-item-model-description) für den Block zu erstellen, damit er im Inventar angezeigt wird!
@@ -116,4 +116,4 @@ Du kannst die `luminance`-Methode verwenden, um die vom Block ausgestrahlte Lich
 
 Wenn du alles vervollständigt hast, sollte das Endergebnis etwa so aussehen wie das folgende:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">Prismarin Lampe im Spiel</VideoPlayer>
+![Prismarin Lampe im Spiel](/assets/develop/blocks/blockstates_3.webm)

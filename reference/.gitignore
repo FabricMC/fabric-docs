@@ -2,8 +2,8 @@
 
 .gradle/
 build/
-out/
 classes/
+out/
 
 # eclipse
 
@@ -11,32 +11,27 @@ classes/
 
 # idea
 
-.idea/
 *.iml
 *.ipr
 *.iws
 
 # vscode
 
+.classpath
+.project
 .settings/
 .vscode/
 bin/
-.classpath
-.project
-
-# macos
-
-*.DS_Store
 
 # fabric
 
-run/
 .cache/
 logs/
+run/
 
 # java
 
-hs_err_*.log
-replay_*.log
 *.hprof
 *.jfr
+hs_err_*.log
+replay_*.log

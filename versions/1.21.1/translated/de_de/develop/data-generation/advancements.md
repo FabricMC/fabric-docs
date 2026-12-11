@@ -41,7 +41,7 @@ Hier ist ein einfacher Fortschritt, um einen Erdblock zu erhalten:
 @[code lang=java transcludeWith=:::datagen-advancements:simple-advancement](@/reference/1.21.1/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java)
 
 :::details JSON Ausgabe
-@[code lang=json](@/reference/1.21.1/src/main/generated/data/example-mod/advancement/example-mod/get_dirt.json)
+@[code lang=json](@/reference/1.21.1/src/main/generated/data/minecraft/advancement/example-mod/get_dirt.json)
 :::
 
 ## Ein weiteres Beispiel {#one-more-example}
@@ -97,7 +97,7 @@ Puh, das ist eine Menge! Schauen wir uns das mal genauer an.
 - `Conditions` haben auch einen `CODEC`. Dieser `Codec` ist einfach der Codec für sein einziges Feld, `playerPredicate`, mit zusätzlichen Anweisungen zur Konvertierung zwischen ihnen (`xmap`).
 
 :::info
-Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../codecs) Seite an.
+Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../serialization/codecs) Seite an.
 :::
 
 Wir brauchen einen Weg, um zu überprüfen, ob Bedingungen erfüllt sind. Lasst uns eine Hilfsmethode zu `Conditions` hinzufügen:

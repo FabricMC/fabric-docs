@@ -42,7 +42,7 @@ description: Узнайте, как создавать команды со сл�
 Необходимо зарегистрировать свой тип аргументов как на сервере, так и на клиенте, иначе команда не будет работать!
 :::
 
-Вы можете зарегистрировать свой собственный тип аргумента в методе onInitialize вашего [инициализатора мода](./getting-started/project-structure#entrypoints), используя класс ArgumentTypeRegistry:
+Вы можете зарегистрировать свой собственный тип аргумента в методе onInitialize вашего [инициализатора мода](../getting-started/project-structure#entrypoints), используя класс ArgumentTypeRegistry:
 
 @[code lang=java transcludeWith=:::register_custom_arg](@/reference/1.21.8/src/main/java/com/example/docs/command/FabricDocsReferenceCommands.java)
 

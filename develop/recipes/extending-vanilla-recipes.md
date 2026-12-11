@@ -90,7 +90,8 @@ We only need the type so Minecraft knows we want to load the recipe.
 
 :::
 
-_Shhh, don't tell anyone! >:)_
+<!-- Shhh, don't tell anyone! >:) -->
+
 ![I put so many harmful potions into this stew](/assets/develop/recipes/stew_spiking.png)
 
 ## Stonecutter {#stonecutter}

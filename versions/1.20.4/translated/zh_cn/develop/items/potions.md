@@ -23,7 +23,7 @@ search: false
 
 让我们从声明一个用于储存你的 `Potion` 实例的字段开始。 我们将直接使用入口点类来持有这个字段。
 
-@[code lang=java transclude={18-27}](@/reference/latest/src/main/java/com/example/docs/potion/ExampleModPotions.java)
+@[code lang=java transclude={18-27}](@/reference/1.20.4/src/main/java/com/example/docs/potion/ExampleModPotions.java)
 
 我们传入一个 `MobEffectInstance` 实例，它的构造方法接收以下 3 个参数：
 
@@ -39,7 +39,7 @@ search: false
 
 在我们的入口点中，我们调用 `PotionBrewing.addMix`。
 
-@[code lang=java transclude={30-30}](@/reference/latest/src/main/java/com/example/docs/potion/ExampleModPotions.java)
+@[code lang=java transclude={30-30}](@/reference/1.20.4/src/main/java/com/example/docs/potion/ExampleModPotions.java)
 
 `addMix` 接收以下 3 个参数：
 
@@ -51,7 +51,7 @@ search: false
 
 完整的示例：
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/potion/ExampleModPotions.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/potion/ExampleModPotions.java)
 
 注册完成后，你就可以用马铃薯酿造土豆药水。
 
@@ -67,4 +67,4 @@ net.fabricmc.fabric.api.registry.FabricPotionBrewing` 可以使用 `Ingredient` 
 
 没有 Fabric API 时，`PotionBrewing.addMix` 将会是 `private` 的。 为了访问这个方法，请使用如下的 `@Invoker` Mixin，或使用访问加宽器（Access Widener）。
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/mixin/potion/PotionBrewingInvoker.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/mixin/potion/BrewingRecipeRegistryInvoker.java)

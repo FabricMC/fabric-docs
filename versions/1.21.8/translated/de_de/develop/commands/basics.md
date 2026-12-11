@@ -61,10 +61,10 @@ Command<ServerCommandSource> command = context -> {
 Befehle werden innerhalb des `CommandRegistrationCallback` registriert, der von der Fabric API bereitgestellt wird.
 
 :::info
-Informationen zur Registrierung von Callbacks findest du in der Anleitung [Events](../events).
+Informationen zur Registrierung von Callbacks findest du in der Anleitung [Events](../events/).
 :::
 
-Das Event sollte in deinem [Mod Initialisierer](./getting-started/project-structure#entrypoints) registriert werden.
+Das Event sollte in deinem [Mod Initialisierer](../getting-started/project-structure#entrypoints) registriert werden.
 
 Der Callback hat drei Parameter:
 

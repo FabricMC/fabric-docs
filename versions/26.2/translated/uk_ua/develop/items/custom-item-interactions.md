@@ -60,4 +60,4 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 :::
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">Використання палиці блискавки</VideoPlayer>
+![Використання палиці блискавки](/assets/develop/items/custom_items_0.webm)
