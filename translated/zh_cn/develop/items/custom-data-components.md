@@ -1,14 +1,15 @@
 ---
 title: 自定义数据组件
-description: 学习如何使用 1.20.5 新的组件系统为你的物品添加自定义数据
+description: 了解如何使用数据组件系统为你的物品添加自定义数据。
 authors:
   - ekulxam
+  - Maganoos
   - Romejanic
 resources:
   https://minecraft.wiki/w/Data_component_format#List_of_components: 原版组件列表 - Minecraft Wiki
 ---
 
-物品越来越复杂，你会发现自己需要存储与每个物品关联的自定义数据。游戏需要你将持久的数据存储在 `ItemStack`（物品堆）中，在 1.20.5 中，方法就是使用**数据组件**。
+物品越来越复杂，你会发现自己需要存储与每个物品关联的自定义数据。游戏允许你使用**数据组件**在`ItemStack`中存储持久数据。
 
 数据组件替代了之前版本中的 NBT 数据，替换成能应用在 `ItemStack` 的结构化的数据，从而存储物品堆的持久数据。数据组件是有命名空间的，也就是说，我们可以实现自己的数据组件，存储 `ItemStack` 的自定义数据，并稍后再访问。所有原版可用的数据组件可以见于此 [Minecraft wiki 页面](https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E5%A0%86%E5%8F%A0%E7%BB%84%E4%BB%B6#%E7%BB%84%E4%BB%B6%E6%A0%BC%E5%BC%8F)。
 
@@ -50,7 +51,7 @@ public static final DataComponentType<?> MY_COMPONENT_TYPE = Registry.register(
 
 对于我们的 codec，直接使用提供的 `ExtraCodecs.NON_NEGATIVE_INT` codec 就可以了。对于这样简单的组件，可以使用基本的 codec，但是更加复杂的情形可能需要自定义的 codec（后面就会讲到）。
 
-对于我们的 `StreamCodec`（将信息发送给客户端），我们使用的是 `ByteBufCodecs.VAR_INT`。 VarInt 是一种使用动态字节数存储整数的方法。较小的整数需要的字节数较少，而较大的整数则需要的字节数较多。
+对于我们的 `StreamCodec`（将信息发送给客户端），我们使用的是 `ByteBufCodecs.VAR_INT`。 `VarInt` 是一种使用动态字节数存储整数的方法。较小的整数需要的字节数较少，而较大的整数则需要的字节数较多。
 
 ::: warning
 
