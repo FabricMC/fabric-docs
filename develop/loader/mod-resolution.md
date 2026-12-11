@@ -12,13 +12,19 @@ When multiple versions of a certain mod exist, only one can be loaded at a time,
 ## Mod Discovery {#mod-discovery}
 
 To choose which mods to load, it must first find all the mods, such as all the mods in the `mods`
-folder. See [Mod Sources](#mod-sources) for other sources. As mods can contain other mods
-(see [Loom's `include` configuration](../loom/options)), Loader will search within each mod for more
-mods. Note that bundled mods can also bundle mods of their own. There are three types of mods:
+folder. As mods can contain other mods (see [Loom's `include` configuration](../loom/options)),
+Loader will search within each mod for more mods. Note that bundled mods can also bundle mods of
+their own. There are three types of mods:
 
 ### Plain Mods {#plain-mods-disc}
 
-These are mods that you would find directly in the `mods` folder or another mod source.
+These are mods that you would find directly in the mod source lookup locations. By default,
+Loader will look for mods in the `mods` folder located in the `.minecraft` folder.
+This search is not recursive, so it will not look in subfolders.
+
+This folder can be changed by setting the `fabric.modsFolder` system property.
+
+see [Additional Mod Sources](#additional-sources) for adding other locations.
 
 ### Nested Mods {#nested-mods-disc}
 
@@ -26,8 +32,32 @@ These are mods that are found within other mods.
 
 ### Built-in Mods {#built-in-mods-disc}
 
-These are mods that Loader's game provider provides, for instance, `minecraft` is provided by
-Loader as a built-in mod. See [Built-in Mods](#built-in-sources) for more information.
+These are mods that Loader's game provider provides.
+
+For minecraft, Loader provides several built-in mods:
+
+- `minecraft`
+- `java`
+  - The java version being used to run the game, such as `8` or `25`.
+
+Fabric Loader will also list itself in the mod list as `fabricloader`, but it is technically not a
+built-in mod.
+
+### Additional Mod Sources {#additional-sources}
+
+Mods can be loaded from other locations by adding them to the `fabric.addMods` system property,
+which takes a list of file paths. Paths are separated by the standard system path separator -
+`:` on Unix and `;` on Windows.
+
+If the file path is prefixed with `@`, and is a text file, Loader will read this file treating each
+line as if it were added to the `fabric.addMods` system property.
+
+If the file path is not a directory, such as a `.jar` file, then Loader will attempt to load the file
+as a mod.
+
+If the file path is a directory, Loader will search that directory for mods just like the `mods`
+folder, however, Loader will recursively search into subdirectories. It is possible to set this to
+the same folder as the `mods` folder, allowing that to be searched recursively.
 
 ## Mod Resolution {#mod-resolution}
 
@@ -158,39 +188,3 @@ that dependency on `1.x`, `dd` version 2.0.0 would be loaded.
 | d   | 1.0.0   |        | dd 1.0.0 and 2.0.0 |            |             |
 | dd  | 1.0.0   | d      |                    |            |             |
 | dd  | 2.0.0   | d      |                    |            |             |
-
-## Mod Sources {#mod-sources}
-
-### Built-in Mods {#built-in-sources}
-
-For minecraft, Loader provides several built-in mods:
-
-- `minecraft`
-- `java`
-  - The java version being used to run the game, such as `8` or `25`.
-
-Fabric Loader will also list itself in the mod list as `fabricloader`, but it is technically not a
-built-in mod.
-
-### Mods Folder {#mods-folder}
-
-By default, Loader will look for mods in the `mods` folder located in the `.minecraft` folder.
-This search is not recursive, so it will not look in subfolders.
-
-This folder can be changed by setting the `fabric.modsFolder` system property.
-
-### Additional Mod Sources {#additional-sources}
-
-Mods can be loaded from other locations by adding them to the `fabric.addMods` system property,
-which takes a list of file paths. Paths are separated by the standard system path separator -
-`:` on Unix and `;` on Windows.
-
-If the file path is prefixed with `@`, and is a text file, Loader will read this file treating each
-line as if it were added to the `fabric.addMods` system property.
-
-If the file path is not a directory, such as a `.jar` file, then Loader will attempt to load the file
-as a mod.
-
-If the file path is a directory, Loader will search that directory for mods just like the `mods`
-folder, however, Loader will recursively search into subdirectories. It is possible to set this to
-the same folder as the `mods` folder, allowing that to be searched recursively.
