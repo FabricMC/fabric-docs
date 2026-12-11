@@ -36,7 +36,7 @@ If datagen is enabled, you should have a "Data Generation" run configuration and
 
 ### Manually {#manually-enabling-data-generation}
 
-First, we need to enable datagen in the `build.gradle` file.
+First, we need to enable datagen in the `build.gradle` file. Make sure to replace `example-mod` with your mod ID.
 
 <<< @/reference/build.gradle#datagen_setup_configure
 
