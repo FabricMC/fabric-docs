@@ -10,28 +10,28 @@
     "lint": "markdownlint-cli2"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "5.3.0",
-    "@vueuse/core": "15.0.0",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@vueuse/core": "15.1.0",
     "medium-zoom": "1.1.2",
     "vidstack": "1.15.7",
     "vitepress": "2.0.0-alpha.21",
     "vitepress-plugin-tabs": "0.9.1",
-    "vue": "3.5.45"
+    "vue": "3.5.47"
   },
   "devDependencies": {
     "@emnapi/core": "1.11.3",
     "@emnapi/runtime": "1.11.3",
     "@fabricmc/vitepress-versioning-plugin": "github:FabricMC/vitepress-versioning-plugin#3b25eb63dca496d093be47fd9371c9d0f1c81f0e",
-    "@iconify-json/lucide": "1.2.151",
-    "@iconify-json/material-icon-theme": "1.2.77",
-    "@iconify-json/simple-icons": "1.2.101",
+    "@iconify-json/lucide": "1.2.165",
+    "@iconify-json/material-icon-theme": "1.2.78",
+    "@iconify-json/simple-icons": "1.2.106",
     "@types/node": "24.19.4",
     "gray-matter": "4.0.3",
     "markdown-it-vuepress-code-snippet-enhanced": "github:IMB11/md-it-enhanced-snippets#dfb9fa25527b2f772d50ca37ae526484c890b8ae",
-    "markdownlint-cli2": "0.24.0",
+    "markdownlint-cli2": "0.24.2",
     "markdownlint-rule-search-replace": "1.2.0",
     "markdownlint-rule-titlecase": "0.1.0",
-    "prettier": "3.9.10",
+    "prettier": "3.10.2",
     "syntax-java-bytecode": "github:mcgambing/Java-Bytecode#578f3e2c6861ac6396492540a987fe05d23b061a",
     "syntax-mcfunction": "github:MinecraftCommands/syntax-mcfunction#cb179b5cad5d5add8557f32bc77f2a714f409879",
     "tinyglobby": "0.2.17"
