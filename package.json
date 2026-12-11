@@ -25,7 +25,7 @@
     "@iconify-json/lucide": "1.2.151",
     "@iconify-json/material-icon-theme": "1.2.77",
     "@iconify-json/simple-icons": "1.2.101",
-    "@types/node": "22.20.5",
+    "@types/node": "24.19.4",
     "gray-matter": "4.0.3",
     "markdown-it-vuepress-code-snippet-enhanced": "github:IMB11/md-it-enhanced-snippets#dfb9fa25527b2f772d50ca37ae526484c890b8ae",
     "markdownlint-cli2": "0.24.0",
@@ -44,7 +44,7 @@
     },
     "runtime": {
       "name": "node",
-      "version": "22.23.4",
+      "version": "24.24.0",
       "onFail": "warn"
     }
   }
