@@ -36,7 +36,8 @@ Chunk Section Layers are categories used to group different types of block surfa
 We need to register our block with the correct Chunk Section Layer. Vanilla provides the following options.
 
 - `SOLID`: The default, a solid block without any transparency.
-- `CUTOUT` and `CUTOUT_MIPPED`: A block that makes use of transparency, for example Glass or Flowers. `CUTOUT_MIPPED` makes use of [mipmaps](https://en.wikipedia.org/wiki/Mipmap), which improves quality from afar by using lower-resolution versions based on your distance. Minecraft always generates these regardless, but may cause issues on certain non-standard textures.
+- `CUTOUT`: A block that makes use of transparency, for example Glass or Flowers.
+- `CUTOUT_MIPPED`: similar to `CUTOUT`, but makes use of [mipmaps](https://en.wikipedia.org/wiki/Mipmap), which improve quality from afar by using lower-resolution versions based on the distance. Note that mipmaps are always generated, but they may cause issues on certain non-standard textures.
 - `TRANSLUCENT`: A block that makes use of translucent (partially transparent) pixels, for example Stained Glass or Water.
 
 Our example has transparency, so it will use `CUTOUT`.
