@@ -16,10 +16,10 @@ jobs:
   format:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/setup@703c52620218391530e48b9e8870d5c0082e1b9b
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/setup@v3.2.0
       - if: ${{ !cancelled() }}
-        uses: DavidAnson/markdownlint-cli2-action@b4c9feab76d8025d1e83c653fa3990936df0e6c8
+        uses: DavidAnson/markdownlint-cli2-action@v25.1.0
       - if: ${{ !cancelled() }}
         run: pnpm run format
       - if: ${{ !cancelled() }}

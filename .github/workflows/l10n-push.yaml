@@ -34,8 +34,8 @@ jobs:
   l10n-push:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: crowdin/github-action@7b5f0a455f59dea1ceb1987b806a170386f307f5
+      - uses: actions/checkout@v7.0.1
+      - uses: crowdin/github-action@v3.6.1
         with:
           crowdin_branch_name: ${{ github.event.repository.name }}/${{ github.ref_name }}
           upload_sources: true
