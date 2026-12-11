@@ -1,12 +1,13 @@
 ---
-title: Mod Discovery and Resolution
+title: Mod Resolution
 description: An explanation of how Fabric Loader chooses which mods to load.
 authors:
   - dexman545
 ---
 
-Fabric Loader will attempt to load the largest set of mods that can be loaded without conflicts,
-choosing the most compatible version of each mod. Only one version of a mod can be loaded at a time.
+When given a handful of mods, Fabric Loader attempts to load as many as possible while avoiding conflicts. This process is called mod resolution.
+
+When multiple versions of a certain mod exist, only one can be loaded at a time, so Loader will choose the most compatible.
 
 ## Mod Discovery {#mod-discovery}
 
