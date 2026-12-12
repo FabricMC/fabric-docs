@@ -65,7 +65,7 @@ authors:
 
 一般来说，我们推荐您使用需要指定 `textureWidth` 和 `textureHeight` 参数的 `drawTexture` 方法重载。 因为如果使用不指定的重载， `GuiGraphics` 会假设你的纹理文件尺寸是 256x256，而你的纹理文件不一定是这个尺寸，于是渲染结果就不一定正确。
 
-你还需要指定纹理将使用的渲染管线。 对于基本纹理，这通常始终是 `RenderPipelines.GUI_TEXTURED`。
+你还需要指定纹理将使用的渲染管线。 对于基本纹理，这通常始终是 `GuiPipeline.TEXTURED`。
 
 @[code lang=java transcludeWith=:::5](@/reference/latest/src/client/java/com/example/docs/rendering/DrawContextExampleScreen.java)
 

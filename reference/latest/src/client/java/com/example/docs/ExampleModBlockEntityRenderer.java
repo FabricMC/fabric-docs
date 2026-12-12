@@ -1,6 +1,9 @@
 package com.example.docs;
 
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
+import net.minecraft.core.WritableRegistry;
 
 import net.fabricmc.api.ClientModInitializer;
 
@@ -11,7 +14,7 @@ import com.example.docs.rendering.blockentity.CounterBlockEntityRenderer;
 public class ExampleModBlockEntityRenderer implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
-		BlockEntityRenderers.register(ModBlockEntities.COUNTER_BLOCK_ENTITY, CounterBlockEntityRenderer::new);
+		BlockEntityRenderers.register((WritableRegistry<BlockEntityRendererProvider<?,?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER, ModBlockEntities.COUNTER_BLOCK_ENTITY, CounterBlockEntityRenderer::new);
 	}
 }
 // #endregion register_block_entity_renderer

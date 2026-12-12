@@ -1,0 +1,730 @@
+{
+  "/zh_cn/develop/": [
+    {
+      "base": "/zh_cn/develop",
+      "link": "/",
+      "items": [
+        {
+          "collapsed": false,
+          "base": "/zh_cn/develop/getting-started",
+          "items": [
+            {
+              "link": "/creating-a-project",
+              "text": "创建项目",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/project-structure",
+              "text": "项目结构",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/setting-up",
+              "text": "设置你的 IDE",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/opening-a-project",
+              "text": "打开项目",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/launching-the-game",
+              "text": "启动游戏",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/generating-sources",
+              "text": "生成源代码",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/building-a-mod",
+              "text": "构建模组",
+              "base": "/zh_cn/develop/getting-started"
+            },
+            {
+              "link": "/tips-and-tricks",
+              "text": "IDE 提示和技巧",
+              "base": "/zh_cn/develop/getting-started"
+            }
+          ],
+          "text": "入门"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/items",
+          "items": [
+            {
+              "link": "/first-item",
+              "items": [
+                {
+                  "link": "/food",
+                  "text": "自定义食物",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/custom-fuel",
+                  "text": "自定义燃料",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/custom-compostable",
+                  "text": "自定义可堆肥物",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/potions",
+                  "text": "自定义药水",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/spawn-egg",
+                  "text": "自定义刷怪蛋",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/custom-tools",
+                  "text": "自定义工具",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/custom-armor",
+                  "text": "自定义盔甲",
+                  "base": "/zh_cn/develop/items"
+                },
+                {
+                  "link": "/custom-shields",
+                  "text": "自定义盾牌",
+                  "base": "/zh_cn/develop/items"
+                }
+              ],
+              "text": "创建你的第一个物品",
+              "base": "/zh_cn/develop/items"
+            },
+            {
+              "link": "/item-models",
+              "text": "物品模型",
+              "base": "/zh_cn/develop/items"
+            },
+            {
+              "link": "/item-appearance",
+              "text": "物品外观",
+              "base": "/zh_cn/develop/items"
+            },
+            {
+              "link": "/custom-creative-tabs",
+              "text": "自定义创造模式标签页",
+              "base": "/zh_cn/develop/items"
+            },
+            {
+              "link": "/custom-item-interactions",
+              "text": "自定义物品交互",
+              "base": "/zh_cn/develop/items"
+            },
+            {
+              "link": "/custom-enchantment-effects",
+              "text": "自定义魔咒效果",
+              "base": "/zh_cn/develop/items"
+            },
+            {
+              "link": "/custom-data-components",
+              "text": "自定义数据组件",
+              "base": "/zh_cn/develop/items"
+            }
+          ],
+          "text": "物品"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/blocks",
+          "items": [
+            {
+              "link": "/first-block",
+              "text": "创建你的第一个方块",
+              "base": "/zh_cn/develop/blocks"
+            },
+            {
+              "link": "/block-models",
+              "text": "方块模型",
+              "base": "/zh_cn/develop/blocks"
+            },
+            {
+              "link": "/blockstates",
+              "text": "方块状态",
+              "base": "/zh_cn/develop/blocks"
+            },
+            {
+              "link": "/block-entities",
+              "items": [
+                {
+                  "link": "/block-entity-renderer",
+                  "text": "方块实体渲染器",
+                  "base": "/zh_cn/develop/blocks"
+                },
+                {
+                  "link": "/block-containers",
+                  "text": "方块容器",
+                  "base": "/zh_cn/develop/blocks"
+                },
+                {
+                  "link": "/container-menus",
+                  "text": "容器菜单",
+                  "base": "/zh_cn/develop/blocks"
+                }
+              ],
+              "text": "方块实体",
+              "base": "/zh_cn/develop/blocks"
+            },
+            {
+              "link": "/block-tinting",
+              "text": "方块着色",
+              "base": "/zh_cn/develop/blocks"
+            },
+            {
+              "link": "/workstations",
+              "text": "工作站点",
+              "base": "/zh_cn/develop/blocks"
+            }
+          ],
+          "text": "方块"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/fluids",
+          "items": [
+            {
+              "link": "/first-fluid",
+              "text": "创建你的第一个流体",
+              "base": "/zh_cn/develop/fluids"
+            }
+          ],
+          "text": "流体"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/entities",
+          "items": [
+            {
+              "link": "/first-entity",
+              "items": [
+                {
+                  "link": "/projectiles",
+                  "text": "自定义弹射物",
+                  "base": "/zh_cn/develop/entities"
+                }
+              ],
+              "text": "创建你的第一个实体",
+              "base": "/zh_cn/develop/entities"
+            },
+            {
+              "link": "/attributes",
+              "text": "属性",
+              "base": "/zh_cn/develop/entities"
+            },
+            {
+              "link": "/effects",
+              "text": "生物效果",
+              "base": "/zh_cn/develop/entities"
+            },
+            {
+              "link": "/damage-types",
+              "text": "伤害类型",
+              "base": "/zh_cn/develop/entities"
+            }
+          ],
+          "text": "实体"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/events",
+          "items": [
+            {
+              "link": "/",
+              "text": "介绍",
+              "base": "/zh_cn/develop/events"
+            },
+            {
+              "link": "/loot-tables",
+              "text": "战利品表",
+              "base": "/zh_cn/develop/events"
+            }
+          ],
+          "text": "事件"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/sounds",
+          "items": [
+            {
+              "link": "/using-sounds",
+              "text": "播放声音",
+              "base": "/zh_cn/develop/sounds"
+            },
+            {
+              "link": "/custom",
+              "text": "创建自定义声音",
+              "base": "/zh_cn/develop/sounds"
+            },
+            {
+              "link": "/dynamic-sounds",
+              "text": "动态声音",
+              "base": "/zh_cn/develop/sounds"
+            }
+          ],
+          "text": "声音"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/commands",
+          "items": [
+            {
+              "link": "/basics",
+              "text": "创建命令",
+              "base": "/zh_cn/develop/commands"
+            },
+            {
+              "link": "/arguments",
+              "text": "命令参数",
+              "base": "/zh_cn/develop/commands"
+            },
+            {
+              "link": "/suggestions",
+              "text": "命令补全",
+              "base": "/zh_cn/develop/commands"
+            }
+          ],
+          "text": "命令"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/recipes",
+          "items": [
+            {
+              "link": "/custom-recipe-types",
+              "text": "自定义配方类型",
+              "base": "/zh_cn/develop/recipes"
+            },
+            {
+              "link": "/extending-vanilla-recipes",
+              "text": "扩展原版配方",
+              "base": "/zh_cn/develop/recipes"
+            }
+          ],
+          "text": "配方"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/rendering",
+          "items": [
+            {
+              "link": "/basic-concepts",
+              "text": "基本渲染概念",
+              "base": "/zh_cn/develop/rendering"
+            },
+            {
+              "link": "/gui-graphics",
+              "text": "绘制到 GUI",
+              "base": "/zh_cn/develop/rendering"
+            },
+            {
+              "link": "/hud",
+              "text": "在 HUD 中渲染",
+              "base": "/zh_cn/develop/rendering"
+            },
+            {
+              "link": "/world",
+              "text": "在世界中渲染",
+              "base": "/zh_cn/develop/rendering"
+            },
+            {
+              "base": "/zh_cn/develop/rendering/gui",
+              "items": [
+                {
+                  "link": "/custom-screens",
+                  "text": "自定义屏幕",
+                  "base": "/zh_cn/develop/rendering/gui"
+                },
+                {
+                  "link": "/custom-widgets",
+                  "text": "自定义组件",
+                  "base": "/zh_cn/develop/rendering/gui"
+                }
+              ],
+              "text": "GUI 与屏幕界面"
+            },
+            {
+              "base": "/zh_cn/develop/rendering/particles",
+              "items": [
+                {
+                  "link": "/creating-particles",
+                  "text": "创建自定义粒子",
+                  "base": "/zh_cn/develop/rendering/particles"
+                }
+              ],
+              "text": "粒子"
+            }
+          ],
+          "text": "渲染"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/data-generation",
+          "items": [
+            {
+              "link": "/setup",
+              "text": "数据生成设置",
+              "base": "/zh_cn/develop/data-generation"
+            },
+            {
+              "text": "客户端资源",
+              "items": [
+                {
+                  "link": "/translations",
+                  "text": "翻译生成",
+                  "base": "/zh_cn/develop/data-generation"
+                },
+                {
+                  "text": "模型生成",
+                  "items": [
+                    {
+                      "link": "/block-models",
+                      "text": "方块模型生成",
+                      "base": "/zh_cn/develop/data-generation"
+                    },
+                    {
+                      "link": "/item-models",
+                      "text": "物品模型生成",
+                      "base": "/zh_cn/develop/data-generation"
+                    }
+                  ],
+                  "base": "/zh_cn/develop/data-generation"
+                }
+              ],
+              "base": "/zh_cn/develop/data-generation"
+            },
+            {
+              "text": "服务器资源",
+              "items": [
+                {
+                  "link": "/advancements",
+                  "text": "进度生成",
+                  "base": "/zh_cn/develop/data-generation"
+                },
+                {
+                  "link": "/enchantments",
+                  "text": "魔咒生成",
+                  "base": "/zh_cn/develop/data-generation"
+                },
+                {
+                  "link": "/loot-tables",
+                  "text": "战利品表生成",
+                  "base": "/zh_cn/develop/data-generation"
+                },
+                {
+                  "link": "/recipes",
+                  "text": "配方生成",
+                  "base": "/zh_cn/develop/data-generation"
+                },
+                {
+                  "link": "/tags",
+                  "text": "标签生成",
+                  "base": "/zh_cn/develop/data-generation"
+                },
+                {
+                  "text": "世界生成",
+                  "items": [
+                    {
+                      "link": "/features",
+                      "text": "地物生成",
+                      "base": "/zh_cn/develop/data-generation"
+                    }
+                  ],
+                  "base": "/zh_cn/develop/data-generation"
+                }
+              ],
+              "base": "/zh_cn/develop/data-generation"
+            }
+          ],
+          "text": "数据生成"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/registries",
+          "items": [
+            {
+              "link": "/dynamic-registry",
+              "text": "动态注册表",
+              "base": "/zh_cn/develop/registries"
+            }
+          ],
+          "text": "注册表"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/serialization",
+          "items": [
+            {
+              "link": "/codecs",
+              "text": "Codec",
+              "base": "/zh_cn/develop/serialization"
+            },
+            {
+              "link": "/data-attachments",
+              "text": "数据附加",
+              "base": "/zh_cn/develop/serialization"
+            },
+            {
+              "link": "/saved-data",
+              "text": "保存数据",
+              "base": "/zh_cn/develop/serialization"
+            }
+          ],
+          "text": "序列化"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/loom",
+          "items": [
+            {
+              "link": "/",
+              "text": "介绍",
+              "base": "/zh_cn/develop/loom"
+            },
+            {
+              "link": "/fabric-api",
+              "text": "Fabric API DSL",
+              "base": "/zh_cn/develop/loom"
+            },
+            {
+              "link": "/options",
+              "text": "扩展选项",
+              "base": "/zh_cn/develop/loom"
+            },
+            {
+              "link": "/production-run-tasks",
+              "text": "生产运行任务",
+              "base": "/zh_cn/develop/loom"
+            },
+            {
+              "link": "/classpath-groups",
+              "text": "类路径组",
+              "base": "/zh_cn/develop/loom"
+            },
+            {
+              "link": "/tasks",
+              "text": "其他任务",
+              "base": "/zh_cn/develop/loom"
+            }
+          ],
+          "text": "Loom"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/loader",
+          "items": [
+            {
+              "link": "/",
+              "text": "介绍",
+              "base": "/zh_cn/develop/loader"
+            },
+            {
+              "link": "/fabric-mod-json",
+              "text": "fabric.mod.json",
+              "base": "/zh_cn/develop/loader"
+            }
+          ],
+          "text": "加载器"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/porting",
+          "items": [
+            {
+              "link": "/",
+              "items": [
+                {
+                  "base": "/zh_cn/26.1/develop/porting",
+                  "link": "/fabric-api",
+                  "text": "Fabric API"
+                }
+              ],
+              "text": "移植到 26.2",
+              "base": "/zh_cn/develop/porting"
+            },
+            {
+              "link": "/mappings/",
+              "items": [
+                {
+                  "base": "/zh_cn/1.21.11/develop/porting/mappings",
+                  "link": "/loom",
+                  "text": "Loom（Gradle）"
+                },
+                {
+                  "base": "/zh_cn/1.21.11/develop/porting/mappings",
+                  "link": "/ravel",
+                  "text": "Ravel（IntelliJ IDEA）"
+                }
+              ],
+              "text": "迁移映射",
+              "base": "/zh_cn/develop/porting"
+            }
+          ],
+          "text": "移植"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/mixins",
+          "items": [
+            {
+              "link": "/bytecode",
+              "text": "Java 字节码",
+              "base": "/zh_cn/develop/mixins"
+            },
+            {
+              "link": "/accessors",
+              "text": "访问器",
+              "base": "/zh_cn/develop/mixins"
+            }
+          ],
+          "text": "mixin"
+        },
+        {
+          "collapsed": true,
+          "base": "/zh_cn/develop/class-tweakers",
+          "items": [
+            {
+              "link": "/",
+              "text": "介绍",
+              "base": "/zh_cn/develop/class-tweakers"
+            },
+            {
+              "link": "/access-widening",
+              "text": "访问加宽",
+              "base": "/zh_cn/develop/class-tweakers"
+            },
+            {
+              "link": "/interface-injection",
+              "text": "接口注入",
+              "base": "/zh_cn/develop/class-tweakers"
+            },
+            {
+              "link": "/enum-extension",
+              "text": "枚举扩展",
+              "base": "/zh_cn/develop/class-tweakers"
+            }
+          ],
+          "text": "类调整器"
+        },
+        {
+          "collapsed": true,
+          "text": "杂项",
+          "items": [
+            {
+              "link": "/automatic-testing",
+              "text": "自动化测试",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/debugging",
+              "text": "调试模组",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/game-rules",
+              "text": "游戏规则",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/key-mappings",
+              "text": "按键映射",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/networking",
+              "text": "网络通信",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/resource-conditions",
+              "text": "资源条件",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/statistics",
+              "text": "统计信息",
+              "base": "/zh_cn/develop"
+            },
+            {
+              "link": "/text-and-translations",
+              "text": "文本和翻译",
+              "base": "/zh_cn/develop"
+            }
+          ],
+          "base": "/zh_cn/develop"
+        }
+      ],
+      "text": "开发者指南"
+    }
+  ],
+  "/zh_cn/players/": [
+    {
+      "base": "/zh_cn/players",
+      "link": "/",
+      "items": [
+        {
+          "link": "/installing-java/",
+          "text": "安装 Java",
+          "base": "/zh_cn/players"
+        },
+        {
+          "link": "/installing-fabric/",
+          "text": "安装 Fabric",
+          "base": "/zh_cn/players"
+        },
+        {
+          "link": "/updating-fabric/",
+          "text": "更新 Fabric",
+          "base": "/zh_cn/players"
+        },
+        {
+          "link": "/finding-mods",
+          "text": "查找模组",
+          "base": "/zh_cn/players"
+        },
+        {
+          "link": "/installing-mods",
+          "text": "安装模组",
+          "base": "/zh_cn/players"
+        },
+        {
+          "base": "/zh_cn/players/troubleshooting",
+          "items": [
+            {
+              "link": "/uploading-logs",
+              "text": "上传日志",
+              "base": "/zh_cn/players/troubleshooting"
+            },
+            {
+              "link": "/crash-reports",
+              "text": "崩溃报告",
+              "base": "/zh_cn/players/troubleshooting"
+            },
+            {
+              "link": "/dependency-overrides",
+              "text": "依赖项重写",
+              "base": "/zh_cn/players/troubleshooting"
+            }
+          ],
+          "text": "疑难解答"
+        },
+        {
+          "link": "/faq",
+          "text": "玩家常见问题",
+          "base": "/zh_cn/players"
+        }
+      ],
+      "text": "玩家指南"
+    }
+  ]
+}

@@ -60,9 +60,9 @@
   ],
   "depends": {
     "fabricloader": ">=0.19.0",
-    "minecraft": "26.3",
+    "minecraft": "26.4",
     "java": ">=25",
-    "fabric-api": "0.166.2+26.3"
+    "fabric-api": "0.169.2+26.4"
   },
   "accessWidener": "example-mod.classtweaker"
 }

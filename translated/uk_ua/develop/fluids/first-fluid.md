@@ -49,10 +49,6 @@ authors-nogithub:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
 
-Усередині `AcidFluid` ми створимо два підкласи для рідин `Source` і `Flowing`.
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
-
 ### Реєстрація рідин {#registering-fluids}
 
 Далі ми створимо клас для зберігання всіх ID рідини. Ми назвемо це `ModFluidIds`.
