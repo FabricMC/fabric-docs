@@ -15,7 +15,7 @@ public class ModFluids {
 			new AcidFluid(Fluid.Properties.of()
 					// #region bucket
 					.bucketItem(ModItemIds.ACID_BUCKET)
-					// #endregion bucket
+			// #endregion bucket
 			));
 
 	private static FlowingFluid register(ResourceKey<Fluid> key, FlowingFluid fluid) {

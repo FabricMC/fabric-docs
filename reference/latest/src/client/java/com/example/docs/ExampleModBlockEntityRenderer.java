@@ -14,7 +14,7 @@ import com.example.docs.rendering.blockentity.CounterBlockEntityRenderer;
 public class ExampleModBlockEntityRenderer implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
-		BlockEntityRenderers.register((WritableRegistry<BlockEntityRendererProvider<?,?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER, ModBlockEntities.COUNTER_BLOCK_ENTITY, CounterBlockEntityRenderer::new);
+		BlockEntityRenderers.register((WritableRegistry<BlockEntityRendererProvider<?, ?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER, ModBlockEntities.COUNTER_BLOCK_ENTITY, CounterBlockEntityRenderer::new);
 	}
 }
 // #endregion register_block_entity_renderer

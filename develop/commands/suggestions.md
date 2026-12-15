@@ -23,10 +23,10 @@ To use a suggestion provider, you need to call the `suggests` method on the argu
 
 There are a few built-in suggestion providers that you can use:
 
-| Suggestion Provider                       | Description                                  |
-| ----------------------------------------- | -------------------------------------------- |
-| `SuggestSummonableEntities.TYPE`          | Suggests all entities that can be summoned.  |
-| `SuggestAvailableSounds.TYPE`             | Suggests all sounds that can be played.      |
+| Suggestion Provider              | Description                                 |
+| -------------------------------- | ------------------------------------------- |
+| `SuggestSummonableEntities.TYPE` | Suggests all entities that can be summoned. |
+| `SuggestAvailableSounds.TYPE`    | Suggests all sounds that can be played.     |
 
 ## Creating a Custom Suggestion Provider {#creating-a-custom-suggestion-provider}
 

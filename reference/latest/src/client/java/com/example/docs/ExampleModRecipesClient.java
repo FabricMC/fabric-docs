@@ -16,7 +16,7 @@ public class ExampleModRecipesClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		// #region register_with_menu
-		MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?,?>>) BuiltInClientRegistries.MENU_SCREEN, ModMenuTypes.UPGRADING_MENU_TYPE, UpgradingScreen::new);
+		MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?, ?>>) BuiltInClientRegistries.MENU_SCREEN, ModMenuTypes.UPGRADING_MENU_TYPE, UpgradingScreen::new);
 		// #endregion register_with_menu
 	}
 

@@ -105,10 +105,6 @@ authors-nogithub:
 
 :::
 
-Оскільки рідина вважається двома окремими блоками в її поточному та нерухомому станах, теґ часто використовується для перевірки обох станів разом. Ми створимо теґ рідини в `data/example-mod/tags/fluid/acid.json`:
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
-
 ::: tip
 
 Minecraft також надає інші теґи для контролю поведінки рідин:

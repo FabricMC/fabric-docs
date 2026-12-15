@@ -8,10 +8,8 @@ import net.minecraft.commands.ParseContext;
 import net.minecraft.commands.arguments.SerializableArgument;
 import net.minecraft.core.BlockPos;
 
-
 // #region custom_argument_types
 public class BlockPosArgument implements SerializableArgument<BlockPos> {
-
 	private static final BlockPosArgument INSTANCE = new BlockPosArgument();
 	public static final SerializableArgument.Type<BlockPosArgument> TYPE =
 			SerializableArgument.singletonType(INSTANCE);

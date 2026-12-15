@@ -13,7 +13,7 @@ import com.example.docs.rendering.screens.inventory.DirtChestScreen;
 public class ExampleModScreens implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
-		MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?,?>>) BuiltInClientRegistries.MENU_SCREEN, ModMenuTypes.DIRT_CHEST, DirtChestScreen::new);
+		MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?, ?>>) BuiltInClientRegistries.MENU_SCREEN, ModMenuTypes.DIRT_CHEST, DirtChestScreen::new);
 	}
 }
 // #endregion register_screens
