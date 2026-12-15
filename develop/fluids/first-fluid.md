@@ -37,7 +37,7 @@ This example will cover the creation of an acid fluid that hurts, weakens, and b
 
 ## Creating the Fluid Class {#creating-the-fluid-class}
 
-We'll start by creating an abstract class, in this case called `AcidFluid`, that extends the baseline `FlowingFluid` class. Then, we'll override any methods that should be the same for both the source and the flowing fluid.
+We'll start by creating an abstract class, in this case called `AcidFluid`, that extends the baseline `FlowingFluid` class. Then, we'll start overriding methods.
 
 Pay special attention to the following methods:
 
@@ -55,9 +55,15 @@ Next, we'll create a class to store all the fluid ids. We'll call it `ModFluidId
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/ModFluidIds.java#register
 
-We'll use those IDs in a new class to register all the fluid instances. We'll call it `ModFluids`.
+We'll use those IDs in a new class to register our fluid. We'll call it `ModFluids`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/ModFluids.java#register
+
+Like blocks, fluids have properties. One such property is what bucket is used to pick up this fluid. We haven't registered a bucket yet, but we can go ahead and add its item ID to our fluid properties and use the ID to register the item later on.
+
+Open your `ModItemIds` class and add the following `ResourceKey`:
+
+<<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#acid_bucket
 
 Just like with blocks, you need to ensure that the class is loaded so that all static fields containing your fluid instances are initialized. You can do this by creating a dummy `initialize` method, which can be called in your [mod's initializer](../getting-started/project-structure#entrypoints) to trigger the static initialization.
 

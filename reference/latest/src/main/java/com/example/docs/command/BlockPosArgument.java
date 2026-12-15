@@ -23,9 +23,7 @@ public class BlockPosArgument implements SerializableArgument<BlockPos> {
 		return INSTANCE.toBrigadier();
 	}
 
-	/**
-	 * Parse the BlockPos from the reader in the {x, y, z} format.
-	 */
+	/// Parse the BlockPos from the reader in the {x, y, z} format.
 	@Override
 	public BlockPos parse(StringReader reader, ParseContext contex) throws CommandSyntaxException {
 		try {

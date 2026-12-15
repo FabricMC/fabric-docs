@@ -128,8 +128,8 @@ the dedicated environment:
 ### Command Requirements {#command-requirements}
 
 Let's say you have a command that you only want moderators to be able to execute. This is where the `requires()` method
-comes into play. The `requires()` method has one argument of a `Predicate<S>` which will supply a `CommandSourceStack`
-to test with and determine if the `CommandSource` can execute the command.
+comes into play. The `requires()` method has one argument of a `PermissionProviderCheck` which uses a `CommandSourceStack`
+to test with and determine if the `CommandSource` can execute the command. As a vanilla example, see `Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#required_command{3}
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#execute_required_command
@@ -189,6 +189,8 @@ Brigadier [will only redirect command nodes with arguments](https://github.com/M
 
 - A Command should return an integer - When registering commands, the `executes()` method accepts a `Command` object,
   which is usually a lambda. The lambda should return an integer, instead of other types.
+
+- Make sure your argument types extend `StringRepresentableArgument` and are registered to `BuiltInRegistries#COMMAND_ARGUMENT_TYPE`, your permission checks implement `PermissionProviderCheck` and not just `Predicate`, and your suggestions implement `SerializableCustomSuggestion` and are registered to `BuiltInRegistries.COMMAND_SUGGESTION_TYPE`. Alternatively, server-only suggestions can use `SuggestionProviders.serverOnly`.
 
 ### Can I Register Commands at Runtime? {#can-i-register-commands-at-runtime}
 

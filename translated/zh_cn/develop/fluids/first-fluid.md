@@ -91,10 +91,6 @@ Minecraft 中的流体通常可以装入桶中，因此我们来看看如何为�
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#acid_bucket
 
-然后，在 `AcidFluid` 中重写以下方法，将你的桶与该流体关联起来：
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#bucket
-
 不要忘记，为了正确渲染，物品需要名称为 `acid_bucket` 的翻译、[纹理](../items/first-item#adding-a-texture)、[模型](../items/first-item#adding-a-model)以及[客户端物品](../items/first-item#creating-the-client-item)。下面提供了一个示例纹理。
 
 <DownloadEntry visualURL="/assets/develop/fluids/acid_bucket.png" downloadURL="/assets/develop/fluids/acid_bucket_small.png">纹理</DownloadEntry>
@@ -108,10 +104,6 @@ Minecraft 中的流体通常可以装入桶中，因此我们来看看如何为�
 使用[数据生成](../data-generation/tags)的用户可能会希望通过 `FabricTagProvider.FluidTagProvider` 注册标签，而不是手写标签文件。
 
 :::
-
-由于一个流体在流动状态和静止状态下会被视为两个独立的流体，通常会使用标签来同时检查这两种状态。我们会在 `data/example-mod/tags/fluid/acid.json` 中创建一个流体标签：
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
 
 ::: tip
 

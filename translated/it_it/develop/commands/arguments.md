@@ -39,7 +39,7 @@ Avrai bisogno d'implementare il metodo `parse`, che farà il parsing della strin
 
 Per esempio, puoi creare un tipo di parametro che fa il parsing di un `BlockPos` da una stringa con il formato seguente: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Registrare i Tipi di Parametri Personalizzati {#registering-custom-argument-types}
 
