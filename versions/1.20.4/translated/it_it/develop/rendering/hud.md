@@ -7,7 +7,7 @@ authors:
 search: false
 ---
 
-Abbiamo già parlato brevemente di come renderizzare cose sulla Hud nelle pagine [Concetti di Rendering di Base](./basic-concepts) e [Usare il Drawing Context](./draw-context), per cui in questa pagina ci concentreremo sull'evento `HudRenderCallback` e sul parametro `deltaTick`.
+Abbiamo già parlato brevemente di come renderizzare cose sulla Hud nelle pagine [Concetti di Rendering di Base](./basic-concepts) e [Usare il Drawing Context](./gui-graphics), per cui in questa pagina ci concentreremo sull'evento `HudRenderCallback` e sul parametro `deltaTick`.
 
 ## HudRenderCallback
 
@@ -17,7 +17,7 @@ Per registrarsi a questo evento, puoi semplicemente chiamare `HudRenderCallback.
 
 Il contesto di disegno può essere usato per accedere a varie utilità di rendering fornite dal gioco, e per accedere allo stack di matrici puro.
 
-Dovresti dare un'occhiata alla pagina [Usare il Contesto di Disegno](./draw-context) per saperne di più riguardo al contesto di disegno.
+Dovresti dare un'occhiata alla pagina [Usare il Contesto di Disegno](./gui-graphics) per saperne di più riguardo al contesto di disegno.
 
 ### DeltaTick
 
@@ -27,6 +27,6 @@ Il parametro `deltaTick` è il tempo trascorso dall'ultimo frame, in secondi. Qu
 
 Immagina di voler interpolare linearmente un colore nel tempo. Puoi usare il parametro `deltaTick` per farlo.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/client/java/com/example/docs/rendering/HudRenderingEntrypoint.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/client/java/com/example/docs/rendering/HudRenderingEntrypoint.java)
 
 ![Interpolare un colore nel tempo](/assets/develop/rendering/hud-rendering-deltatick.webp)

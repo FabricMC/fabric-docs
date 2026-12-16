@@ -160,7 +160,7 @@ Minecraft 26.2 不支持使用原始 OpenGL，因为[它已发布可选的 Vulka
 
 还可以使用四元数对栈顶的矩阵做乘法，这些内容会在下一节讲到。
 
-从我们上面的案例出发，我们可以用 `PoseStack` 和 `tickDelta`（从上一帧到现在经过的时间）让我们的菱形放大和缩小。稍后会在[渲染 HUD](./hud#render-tick-counter) 页面中讲清楚这一点。
+从我们上面的案例出发，我们可以用 `PoseStack` 和 `tickDelta`（从上一帧到现在经过的时间）让我们的菱形放大和缩小。稍后会在[渲染 HUD](./hud#delta-tracker) 页面中讲清楚这一点。
 
 ::: warning
 

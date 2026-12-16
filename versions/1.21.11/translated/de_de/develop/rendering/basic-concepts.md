@@ -172,7 +172,7 @@ Die Klasse `PoseStack` hat folgende Methoden:
 
 Du kannst auch die oberste Matrix auf dem Stapel mit Quaternionen multiplizieren, was wir im nächsten Abschnitt behandeln werden.
 
-Ausgehend von unserem obigen Beispiel können wir unseren Diamanten nach oben und unten skalieren, indem wir den `PoseStack` und `tickDelta` verwenden - was der "Fortschritt" zwischen dem letztem Spieltick und dem nächsten Spieltick ist. Wir werden dies später auf der Seite [Rendering im HUD](./hud#render-tick-counter) erläutern.
+Ausgehend von unserem obigen Beispiel können wir unseren Diamanten nach oben und unten skalieren, indem wir den `PoseStack` und `tickDelta` verwenden - was der "Fortschritt" zwischen dem letztem Spieltick und dem nächsten Spieltick ist. Wir werden dies später auf der Seite [Rendering im HUD](./hud#delta-tracker) erläutern.
 
 ::: warning
 

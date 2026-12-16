@@ -243,7 +243,7 @@ IntelliJ уведомит вас, если «горячая замена» пр�
 ![Уведомления о состоянии горячей замены](/assets/develop/debugging/debug_12.png)
 
 Миксины являются исключением. Вы можете настроить конфигурацию запуска, чтобы они могли изменяться и во время выполнения.
-Для получения дополнительной информации см. [Hotswapping Mixins](./getting-started/launching-the-game#hotswapping-mixins).
+Для получения дополнительной информации см. [Hotswapping Mixins](./getting-started/intellij-idea/launching-the-game#hotswapping-mixins).
 
 Другие изменения можно перезагрузить в игре.
 

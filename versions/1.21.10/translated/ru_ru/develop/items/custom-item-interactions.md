@@ -66,4 +66,4 @@ InteractionResultHolder.success(heldStack);
 
 Как вы можете видеть, молния должна появиться в 10 блоках перед вами - игроком.
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm" title="Using the Lightning Stick" />
+![Using the Lightning Stick](/assets/develop/items/custom_items_0.webm)

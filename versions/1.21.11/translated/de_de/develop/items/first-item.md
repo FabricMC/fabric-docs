@@ -46,7 +46,7 @@ Dies funktioniert nicht, wenn du das Item als beschädigungsfähig markiert hast
 
 Wenn du nun jedoch versuchst, den modifizierten Client auszuführen, kannst du sehen, dass unser Item im Spiel noch nicht existiert! Der Grund dafür ist, dass du die Klasse nicht statisch initialisiert hast.
 
-Um dies zu tun, kannst du eine öffentliche, statische Methode zur initialisierung deiner Klasse hinzufügen und diese in deiner [Mod-Initialisierer](./getting-started/project-structure#entrypoints) Klasse aufrufen. Derzeit benötigt diese Methode keine Inhalte.
+Um dies zu tun, kannst du eine öffentliche, statische Methode zur initialisierung deiner Klasse hinzufügen und diese in deiner [Mod-Initialisierer](../getting-started/project-structure#entrypoints) Klasse aufrufen. Derzeit benötigt diese Methode keine Inhalte.
 
 @[code transcludeWith=:::3](@/reference/1.21.11/src/main/java/com/example/docs/item/ModItems.java)
 
@@ -58,7 +58,7 @@ Der Aufruf einer Methode einer Klasse initialisiert diese statisch, wenn sie nic
 
 ::: info
 
-Wenn du ein Item zu einem benutzerdefinierten `CreativeModeTab` hinzufügen möchtest, findest du weitere Informationen auf der Seite [Benutzerdefinierte Kreativtabs](./custom-item-groups).
+Wenn du ein Item zu einem benutzerdefinierten `CreativeModeTab` hinzufügen möchtest, findest du weitere Informationen auf der Seite [Benutzerdefinierte Kreativtabs](./custom-creative-tabs).
 
 :::
 

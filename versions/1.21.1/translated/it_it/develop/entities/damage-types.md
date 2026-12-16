@@ -61,7 +61,7 @@ Ora quando un'entità vivente calpesta il nostro blocco personalizzato, subirà 
 
 Puoi definire un messaggio di morte per il tipo di danno nel formato `death.attack.<message_id>` nel file `en_us.json` della nostra mod.
 
-@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/resources/assets/example-mod/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.1/src/main/generated/assets/example-mod/lang/en_us.json)
 
 Al momento della morte dal nostro tipo di danno personalizzato, vedrete il messaggio di morte seguente:
 

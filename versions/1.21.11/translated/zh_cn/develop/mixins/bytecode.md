@@ -137,7 +137,7 @@ static add (DDD)D
 
 可以看到，字节码不需要局部变量的名称，因为是根据 LVT 索引识别的。 尽管如此，许多库仍保留调试信息，包括局部变量的名称，这样调试更方便，并且你可以在开发 mixin 时根据名称找到局部变量。
 
-然而，Minecraft 1.21.1 默认不提供这个，因此可以说是混淆的。 注意[未来版本的 Minecraft 会是未混淆的](../migrating-mappings/#whats-going-on-with-mappings)。
+然而，Minecraft 1.21.1 默认不提供这个，因此可以说是混淆的。 注意[未来版本的 Minecraft 会是未混淆的](../porting/mappings/#whats-going-on-with-mappings)。
 
 :::
 

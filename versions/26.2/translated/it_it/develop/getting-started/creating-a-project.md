@@ -11,7 +11,7 @@ resources:
   https://fabricmc.net/develop/: Pagina web Sviluppa con Fabric
 ---
 
-Fabric offre un modo facile per creare un nuovo progetto per una mod attraverso il Generatore di Mod Modello di Fabric - se vuoi, puoi creare un nuovo progetto manualmente usando la repository della mod esempio, dovresti riferirti alla sezione [Creazione Manuale del Progetto](#creazione-manuale-del-progetto).
+Fabric offre un modo facile per creare un nuovo progetto per una mod attraverso il Generatore di Mod Modello di Fabric - se vuoi, puoi creare un nuovo progetto manualmente usando la repository della mod esempio, dovresti riferirti alla sezione [Creazione Manuale del Progetto](#manual-project-creation).
 
 ## Generare un Progetto {#generating-a-project}
 
@@ -33,7 +33,7 @@ Se vuoi usare Kotlin, buildscript in Kotlin, o vuoi aggiungere generatori di dat
 
 ::: info
 
-Gli esempi in codice presenti su questo sito usano i [nomi del gioco non offuscato](../porting/mappings/#whats-going-on-with-mappings). Se hai una mod esistente che usa mapping diversi da quelli forniti da Mojang, leggi la pagina [Aggiornamento a 26.1](../porting/) per maggiori informazioni.
+Gli esempi in codice presenti su questo sito usano i [nomi del gioco non offuscato](../../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings). Se hai una mod esistente che usa mapping diversi da quelli forniti da Mojang, leggi la pagina [Aggiornamento a 26.1](../porting/) per maggiori informazioni.
 
 :::
 

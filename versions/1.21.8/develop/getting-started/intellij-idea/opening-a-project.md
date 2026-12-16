@@ -24,6 +24,7 @@ If you're already in the IDE, from **File** > **Open**.
 ![File Open](/assets/develop/getting-started/intellij/file-open.png)
 
 ::: warning
+
 You should follow these rules when choosing the path to your project:
 
 - Avoid cloud storage directories (for example Microsoft OneDrive)
@@ -31,6 +32,7 @@ You should follow these rules when choosing the path to your project:
 - Avoid spaces
 
 An example of a "good" path may be: `C:\Projects\YourProjectName`
+
 :::
 
 ## Importing the Project {#importing-the-project}

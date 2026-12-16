@@ -6,7 +6,7 @@ authors:
   - ChampionAsh5357
 resources:
   https://fabricmc.net/2026/03/14/261.html: Fabric for Minecraft 26.1
-  ./26.1/fabric-api: Fabric API 26.1 Porting Guide
+  ./fabric-api: Fabric API 26.1 Porting Guide
   https://minecraft.wiki/w/Java_Edition_26.1: Java Edition 26.1 - Minecraft Wiki
   https://github.com/neoforged/.github/blob/main/primers/26.1/index.md: ChampionAsh5357's 1.21.11 -> 26.1 Migration Primers
 ---
@@ -21,7 +21,7 @@ These docs discuss migrating from **1.21.11** to **26.1**. If you're looking for
 
 ## Prerequisites {#prerequisites}
 
-If your mod is still using Fabric's Yarn Mappings, you'll first need to [migrate your mod to Mojang's official mappings](../../../develop/porting/mappings/) before porting to 26.1.
+If your mod is still using Fabric's Yarn Mappings, you'll first need to [migrate your mod to Mojang's official mappings](../../../1.21.11/develop/porting/mappings/) before porting to 26.1.
 
 If you are using IntelliJ IDEA, you will also need to update it to `2025.3` or higher for full Java 25 support.
 
@@ -49,5 +49,3 @@ After the build script has been updated to 26.1, you can now go through your mod
 - [Fabric API 26.1 Porting Guide](./fabric-api) lists the renames made to Fabric API in 26.1 snapshots to match Mojang's names.
 - [_Java Edition 26.1_ on the Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_26.1) is an unofficial summary of the contents of the update.
 - [NeoForge's _Minecraft 1.21.11 -> 26.1 Mod Migration Primer_](https://github.com/neoforged/.github/blob/main/primers/26.1/index.md) covers migrating from 1.21.11 to 26.1, focusing only on vanilla code changes.
-
-<!---->

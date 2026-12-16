@@ -18,23 +18,7 @@ authors:
   - TelepathicGrunt
 authors-nogithub:
   - siglong
-outline: false
 ---
-
-<script setup lang="ts">
-const choices = [
-  {
-    name: 'IntelliJ IDEA',
-    href: './intellij-idea/setting-up',
-    image: '/assets/develop/getting-started/intellij/logo.svg',
-  },
-  {
-    name: 'Visual Studio Code',
-    href: './vscode/setting-up',
-    image: '/assets/develop/getting-started/vscode/logo.svg',
-  },
-];
-</script>
 
 ## Install JDK 21 {#install-jdk-21}
 
@@ -46,4 +30,17 @@ If you need help installing Java, you can refer to the various Java installation
 
 To start developing mods with Fabric, you will need to set up a development environment using IntelliJ IDEA (recommended), or alternatively Visual Studio Code.
 
-<ChoiceComponent :choices />
+<ChoiceComponent :choices="[
+  {
+    name: 'IntelliJ IDEA',
+    href: './intellij-idea/setting-up',
+    icon: 'simple-icons:intellijidea',
+    color: '#FE2857',
+  },
+  {
+    name: 'Visual Studio Code',
+    href: './vscode/setting-up',
+    icon: 'simple-icons:visualstudiocode',
+    color: '#007ACC',
+  },
+]" />

@@ -73,7 +73,7 @@ mod's `en_us.json` file.
 ```json
 {
   // ...
-  "death.attack.tater": "%1$s died from Tater damage!",
+  "death.attack.tater": "%1$s died from Tater damage!"
   // ...
 }
 ```

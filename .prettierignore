@@ -1,6 +1,4 @@
-.vitepress/sidebars/versioned
 pnpm-lock.yaml
-reference/*.*
-reference/latest/src/main/generated
-translated
-versions
+reference/*.*/**/*
+reference/latest/src/main/generated/**/*
+**/translated/**/*

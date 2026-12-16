@@ -9,10 +9,9 @@ type NewHeadContext = {
   hash: string;
   origin: string;
   isNotFound: boolean | undefined;
-  isVersioned: boolean;
   title: string;
   description: string;
-  lastUpdated: number | undefined;
+  lastUpdated?: number;
   siteName: string;
 };
 
@@ -89,26 +88,67 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
       dest: "$1develop/serialization/$2",
     },
     {
+      from: /^([0-9.]+[/])?develop[/]getting-started[/]setting-up-a-development-environment(?=[/]|$)/,
+      dest: "$1develop/getting-started/setting-up/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]getting-started[/]setting-up-(intellij-idea|vscode)(?=[/]|$)/,
+      dest: "$1develop/getting-started/$2/setting-up",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]basic-problem-solving(?=[/]|$)/,
+      dest: "$1develop/debugging",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]ide-tips-and-tricks(?=[/]|$)/,
+      dest: "$1develop/getting-started/tips-and-tricks/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]getting-started([/]introduction-to-fabric-and-modding)?[/]?$/,
+      dest: "$1develop/",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]effects(?=[/]|$)/,
+      dest: "$1develop/entities/effects",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]potions(?=[/]|$)/,
+      dest: "$1develop/items/potions",
+    },
+    {
+      from: /^([0-9.]+[/])?develop[/]particles[/]creating-particles(?=[/]|$)/,
+      dest: "$1develop/rendering/particles/creating-particles",
+    },
+    {
       from: /^([0-9.]+[/])?develop[/]porting[/]mappings(?=[/]|$)/,
       dest: "1.21.11/develop/porting/mappings",
     },
   ];
 
-  // these replacements don't need to trigger a redirect
   const oldPath = decodeURIComponent(context.pathname)
-    .replace(/^[/]/, "")
-    .replace(/((?<=^|[/])index)?[.](html|md)$/, "");
+    .toLowerCase()
+    .replaceAll(/[/]+/g, "/")
+    .replace(/((?<=^|[/])index)?([.]html)?$/, "");
 
-  const split = oldPath.toLowerCase().replaceAll(/[/]+/g, "/").split("/");
+  // redirect immediately if the pathname is malformed
+  if (context.pathname !== oldPath) {
+    return `${oldPath}${context.search}${context.hash}`;
+  }
+
+  const split = oldPath.replace(/^[/]/, "").split("/");
+
   const localePrefix = /^(?!en)..[_-]..$/.test(split[0]) ? `/${split.shift()}/` : "/";
 
-  split[0] = (
-    versionRedirects[split[0]]
-    || versionRedirects[`${split[0]}.0`]
-    || (/^[0-9]+[.][0-9]+([.][0-9]+)?$/.test(split[0]) ? "" : split[0])
-  ).replace(/[.]0$/, "");
-  if (!split[0] || split[0] === context.latestVersion) {
+  const version =
+    (
+      versionRedirects[split[0]]
+      || versionRedirects[`${split[0]}.0`]
+      || (/^[0-9]+[.][0-9]+([.][0-9]+)?$/.test(split[0]) ? "" : split[0])
+    ).replace(/[.]0$/, "") || context.latestVersion;
+  if (version === context.latestVersion) {
     split.splice(0, 1);
+  } else {
+    split[0] = version;
   }
 
   const seenPaths = new Set([split.join("/")]);
@@ -125,12 +165,12 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     return nextPath;
   }, split.join("/"));
 
-  if (localePrefix.includes("-") || `/${oldPath}` !== `${localePrefix}${newPath}`) {
+  if (localePrefix.includes("-") || oldPath !== `${localePrefix}${newPath}`) {
     if (context.isNotFound) {
       return `${localePrefix.replace("-", "_")}${newPath}${context.search}${context.hash}`;
     }
 
-    console.warn(`${oldPath}: unexpected redirection to '${localePrefix.slice(1)}${newPath}'`);
+    console.warn(`${oldPath}: unexpected redirection to '${localePrefix}${newPath}'`);
   }
 
   const href = `${context.origin}${localePrefix}${newPath}`;
@@ -153,14 +193,15 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
     ["meta", { property: "og:locale", content: ogLocale }],
   ];
 
-  if ((context.lastUpdated || 0) > 0) {
+  context.lastUpdated ||= 0;
+  if (context.lastUpdated > 0) {
     returned.push([
       "meta",
-      { property: "article:modified_time", content: new Date(context.lastUpdated!).toISOString() },
+      { property: "article:modified_time", content: new Date(context.lastUpdated).toISOString() },
     ]);
   }
 
-  if (context.isNotFound || context.isVersioned) {
+  if (context.isNotFound || version !== context.latestVersion) {
     returned.push(["meta", { name: "robots", content: "none" }]);
   }
 
@@ -176,12 +217,6 @@ export const getClientTransformHead = () => {
       description: document.querySelector("head meta[name=description]")!.getAttribute("content")!,
       siteName: document.title.split("|").at(-1)!.trim(),
       isNotFound: document.title.startsWith("404 | "),
-
-      // only used for the OpenGraph tag, does not matter on the client side
-      lastUpdated: undefined,
-
-      // only used for the robots tag, does not matter on the client side
-      isVersioned: false,
     });
 
     if (typeof headData === "string") {
@@ -211,7 +246,7 @@ export const pageToVersionsMap = new Map<string, Set<string>>();
 
 export const getBuildTransformHead = (): Config["transformHead"] => (context) => {
   if (!/(^|[/])translated[/]/.test(context.pageData.filePath)) {
-    const version = (context.pageData.frontmatter.version as string) ?? LATEST_VERSION;
+    const version = (context.pageData.frontmatter.version as string) || LATEST_VERSION;
     const purePath = (context.pageData.frontmatter.purePath as string) ?? "404";
 
     if (!pageToVersionsMap.has(purePath)) {
@@ -222,14 +257,13 @@ export const getBuildTransformHead = (): Config["transformHead"] => (context) =>
 
   const returned = _getNewHead({
     latestVersion: LATEST_VERSION,
-    pathname: context.pageData.relativePath,
+    pathname: `/${context.pageData.relativePath}`.replace(/((?<=[/])index)?([.]md)?$/, ""),
     origin: context.siteConfig.sitemap!.hostname.replace(/[/]$/, ""),
     hash: "",
     search: "",
     description: context.pageData.description,
     title: context.pageData.title,
     isNotFound: context.pageData.isNotFound,
-    isVersioned: context.pageData.filePath.startsWith("versions/"),
     siteName: context.siteData.locales[context.siteData.localeIndex!].title!,
     lastUpdated: context.pageData.lastUpdated,
   });

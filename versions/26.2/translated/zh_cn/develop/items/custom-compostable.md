@@ -26,4 +26,4 @@ authors:
 
 以下是在堆肥桶中使用它时的效果：
 
-<VideoPlayer src="/assets/develop/items/using_bone_marrow.webm">使用 Bone Marrow 作为堆肥物品</VideoPlayer>
+![使用 Bone Marrow 作为堆肥物品](/assets/develop/items/using_bone_marrow.webm)

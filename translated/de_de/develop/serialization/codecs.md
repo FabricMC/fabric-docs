@@ -79,7 +79,7 @@ Den ersten können wir aus den oben erwähnten primitiven Codecs in der Klasse `
 
 :::
 
-Es sollte beachtet werden, dass Codecs, die auf diese Weise erstellt werden, immer in eine `ImmutableList` deserialisiert werden. Wenn du stattdessen eine veränderbare Liste benötigst, kannst du [xmap](#wechselseitig-konvertierbare-typen) verwenden, um sie während der Deserialisierung in eine solche zu konvertieren.
+Es sollte beachtet werden, dass Codecs, die auf diese Weise erstellt werden, immer in eine `ImmutableList` deserialisiert werden. Wenn du stattdessen eine veränderbare Liste benötigst, kannst du [xmap](#mutually-convertible-types) verwenden, um sie während der Deserialisierung in eine solche zu konvertieren.
 
 ### Zusammenführung von Codecs für Record-ähnliche Klassen {#merging-codecs-for-record-like-classes}
 
@@ -113,7 +113,7 @@ Bei der Umwandlung in einen `MapCodec<BlockPos>` unter Verwendung von `BlockPos.
 
 <<< @/reference/latest/src/main/generated/reports/example-mod/codec_examples/map_codec.json
 
-Während die gebräuchlichste Verwendung für Map-Codecs darin besteht, mit anderen Map-Codecs zusammengeführt zu werden, um einen Codec für eine ganze Klasse von Felder zu konstruieren, wie im Abschnitt [Zusammenführung von Codecs für Record-ähnliche Klassen](#Zusammenführung-von-Codecs-für-Record-ähnliche-Klassen) oben erklärt wurde, können sie auch mit `MapCodec#codec` in reguläre Codecs zurückverwandelt werden, die das gleiche Verhalten beibehalten, nämlich ihren Eingabewert verpacken.
+Während die gebräuchlichste Verwendung für Map-Codecs darin besteht, mit anderen Map-Codecs zusammengeführt zu werden, um einen Codec für eine ganze Klasse von Felder zu konstruieren, wie im Abschnitt [Zusammenführung von Codecs für Record-ähnliche Klassen](#merging-codecs-for-record-like-classes) oben erklärt wurde, können sie auch mit `MapCodec#codec` in reguläre Codecs zurückverwandelt werden, die das gleiche Verhalten beibehalten, nämlich ihren Eingabewert verpacken.
 
 #### Optionale Felder {#optional-fields}
 
@@ -208,7 +208,7 @@ Aufgrund der Einschränkungen von JSON und NBT _muss_ der verwendete Schlüsselc
 
 :::
 
-Wie du sehen kannst, funktioniert dies, weil `Identifier.CODEC` direkt zu einem String-Wert serialisiert wird. Einen ähnlichen Effekt kann man für einfache Objekte, die nicht in Strings serialisiert werden, erreichen, indem [Wechselseitig konvertierbare Typen](#wechselseitig-konvertierbare-typen) verwendet werden, um um sie zu konvertieren.
+Wie du sehen kannst, funktioniert dies, weil `Identifier.CODEC` direkt zu einem String-Wert serialisiert wird. Einen ähnlichen Effekt kann man für einfache Objekte, die nicht in Strings serialisiert werden, erreichen, indem [Wechselseitig konvertierbare Typen](#mutually-convertible-types) verwendet werden, um um sie zu konvertieren.
 
 ### Wechselseitig konvertierbare Typen {#mutually-convertible-types}
 

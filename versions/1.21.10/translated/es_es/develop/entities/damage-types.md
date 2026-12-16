@@ -61,7 +61,7 @@ Ahora cuando una entidad viviente pise sobre nuestro bloque personalizado, tomar
 
 Puedes definir un mensje de muerte para el tipo de daño en el formato de `death.attack.<message_id>` en nuestro archivo `en_us.json` de nuestro mod.
 
-@[code lang=json transclude={4-4}](@/reference/1.21.10/src/main/resources/assets/example-mod/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.10/src/main/generated/assets/example-mod/lang/en_us.json)
 
 Cuando suceda una muerta por nuestro tipo de daño, verás el siguiente mensaje:
 

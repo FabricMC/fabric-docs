@@ -24,7 +24,9 @@ If the command runs successfully, you will see something like this. If the comma
 ![Command prompt with "java -version" typed in](/assets/players/installing-java/windows-java-version.png)
 
 ::: warning
+
 To use Minecraft 1.21, you'll need at least Java 21 installed. If this command displays any version lower than 21, you'll need to update your existing Java installation.
+
 :::
 
 ## 2. Download the Java 21 Installer {#2-download-the-java-installer}

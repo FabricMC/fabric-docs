@@ -9,6 +9,8 @@ resources:
   https://en.wikipedia.org/wiki/List_of_JVM_bytecode_instructions: List of JVM bytecode instructions - Wikipedia
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [init] } } -->
+
 Mixins operate on Java bytecode, so to understand them one needs a grasp on their fundamentals.
 
 To find out how to view the bytecode of a class in your IDE, please consult the Viewing Bytecode section of the [Tips and Tricks page](../getting-started/tips-and-tricks).
@@ -140,7 +142,7 @@ static add (DDD)D
 
 We've seen that bytecode doesn't need the names of local variables because it identifies them by their LVT index. Despite this, many libraries will retain debug information, including the names of local variables, to ease debugging and allow you to target local variables by name when developing mixins.
 
-This is the case for Minecraft 26.1 and above, as these versions are not obfuscated. Note that [prior versions of Minecraft are obfuscated](../porting/mappings/#whats-going-on-with-mappings).
+This is the case for Minecraft 26.1 and above, as these versions are not obfuscated. Note that [prior versions of Minecraft are obfuscated](../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings).
 
 :::
 
@@ -476,11 +478,7 @@ We need the Operand Stack to contain two pointers to the same object because one
 
 Loads the variable from LVT slot 0 (`level`), and pushes its value onto the Operand Stack.
 
-<!-- markdownlint-disable no-inline-html -->
-
 == invokespecial <init>
-
-<!-- markdownlint-enable no-inline-html -->
 
 | Index | Local Variable Table | Operand Stack |
 | ----- | -------------------- | ------------- |

@@ -121,7 +121,7 @@ authors-nogithub:
 
 ::: info
 
-Чтобы узнать больше о кодеках, см. страницу [Codecs](../codecs).
+Чтобы узнать больше о кодеках, см. страницу [Codecs](../serialization/codecs).
 
 :::
 

@@ -20,7 +20,9 @@ The package name should be lowercase, separated by dots, and unique to avoid con
 If you either want to use Kotlin, or Yarn mappings rather than Mojang's official mappings, or want to add data generators, you can select the appropriate options in the `Advanced Options` section.
 
 ::: info
+
 Code examples given on this site use Mojang's official mappings. If your mod is not using the same mappings that these docs are written in, you will need to convert the examples using sites like [mappings.dev](https://mappings.dev/) or [Linkie](https://linkie.shedaniel.dev/mappings?namespace=yarn&translateMode=ns&translateAs=mojang_raw&search=).
+
 :::
 
 ![Advanced options section](/assets/develop/getting-started/template-generator-advanced.png)
@@ -44,7 +46,9 @@ Once the project has been imported, you should see the project's files in the pr
 ## Manual Project Creation {#manual-project-creation}
 
 ::: warning
+
 You will need [Git](https://git-scm.com/) installed in order to clone the example mod repository.
+
 :::
 
 If you cannot use the Fabric Template Mod Generator, you can create a new project manually by following these steps.
@@ -69,6 +73,6 @@ Once the project has been imported, you should modify the project's details to m
 
 - Modify the project's `gradle.properties` file to change the `maven_group` and `archive_base_name` properties to match your mod's details.
 - Modify the `fabric.mod.json` file to change the `id`, `name`, and `description` properties to match your mod's details.
-- Make sure to update the versions of Minecraft, the mappings, the Loader and the Loom - all of which can be queried through <https://fabricmc.net/develop/> - to match the versions you wish to target.
+- Make sure to update the versions of Minecraft, the mappings, the Loader and the Loom - all of which can be queried through the [Develop site](https://fabricmc.net/develop/) - to match the versions you wish to target.
 
 You can obviously change the package name and the mod's main class to match your mod's details.

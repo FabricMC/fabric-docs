@@ -26,4 +26,4 @@ authors:
 
 Ось як це виглядає при використанні як паливо в печі:
 
-<VideoPlayer src="/assets/develop/items/fuel_in_furnace.webm">Використання Quark-Gluon Plasma в печі</VideoPlayer>
+![Використання Quark-Gluon Plasma в печі](/assets/develop/items/fuel_in_furnace.webm)
