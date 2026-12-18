@@ -124,7 +124,7 @@ const _getNewHead = (context: NewHeadContext): string | HeadConfig[] => {
       dest: "1.21.11/develop/porting/mappings",
     },
     {
-      from: /contributing(?=[/]|$)/,
+      from: /^([0-9.]+[/])?contributing(?=[/]|$)/,
       dest: "translations",
     },
   ];
