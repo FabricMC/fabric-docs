@@ -61,19 +61,20 @@ editLink: false
 # #endregion frontmatter_optional
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [ChoiceComponent, DownloadEntry, Icon, script, style, VideoPlayer, VPLink] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [ChoiceComponent, DownloadEntry, script, style, VideoPlayer, VPIcon, VPLink] } } -->
 
 <script setup lang="ts">
-import { Icon } from "@iconify/vue";
 import { useData } from "vitepress";
-import { VPLink } from "vitepress/theme";
+import { VPIcon, VPLink } from "vitepress/theme";
 import { computed } from "vue";
+import type * as Fabric from "./.vitepress/types";
 
-const data = useData();
+const data = useData<Fabric.ThemeConfig>();
 
 const href = computed(() =>
-  data.theme.value.editLink!.pattern!.replace(":path", data.page.value.filePath)
+  (data.theme.value.editLink!.pattern as string).replace(":path", data.page.value.filePath)
 );
+
 const text = computed(() => data.theme.value.editLink!.text!);
 </script>
 
@@ -125,7 +126,7 @@ The best way to start helping and familiarizing yourself with the project is to 
 Spotted a misspelling or a broken link? At the bottom of every page on the website, there is a link to edit it on GitHub:
 
 <VPLink :href no-icon>
-  <Icon icon="lucide:edit" />
+  <VPIcon icon="lucide:edit" />
   {{ text }}
 </VPLink>
 
