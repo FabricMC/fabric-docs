@@ -10,21 +10,22 @@ resources:
 editLink: false
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [Icon, script, style, VPLink] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [script, style, VPIcon, VPLink] } } -->
 
 <script setup lang="ts">
-import { Icon } from "@iconify/vue";
 import { useData } from "vitepress";
-import { VPLink } from "vitepress/theme";
+import { VPIcon, VPLink } from "vitepress/theme";
 import { computed } from "vue";
+import type * as Fabric from "./.vitepress/types";
 
-const data = useData();
+const data = useData<Fabric.ThemeConfig>();
 
 const href = computed(() =>
   data.localeIndex.value === "root"
     ? Object.keys(data.frontmatter.value.resources).at(0)
-    : data.theme.value.editLink!.pattern!.replace(":path", data.page.value.filePath)
+    : (data.theme.value.editLink!.pattern as string)
 );
+
 const text = computed(() => data.theme.value.editLink!.text!.replace("GitHub", "Crowdin"));
 </script>
 
@@ -49,7 +50,7 @@ Let's say you speak Italian, and while reading a page, you came across a spellin
 To fix it, you should visit the Crowdin project. Click the Edit button at the bottom of the page:
 
 <VPLink :href no-icon>
-  <Icon icon="lucide:edit" />
+  <VPIcon icon="lucide:edit" />
   {{ text }}
 </VPLink>
 
