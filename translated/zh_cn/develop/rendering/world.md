@@ -74,8 +74,6 @@ authors:
 
 <<< @/reference/latest/src/client/java/com/example/docs/mixin/client/GameRendererMixin.java
 
-<<< @/reference/latest/src/client/java/com/example/docs/mixin/client/LevelRendererMixin.java
-
 ### 最终代码 {#final-code}
 
 结合以上所有步骤，我们得到了一个简单的类，渲染一个穿过墙壁的路径点，位于 `(0, 100, 0)`。

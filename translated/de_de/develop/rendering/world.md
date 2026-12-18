@@ -74,8 +74,6 @@ Schließlich müssen wir die Ressourcen bereinigen, wenn der Spielrenderer gesch
 
 <<< @/reference/latest/src/client/java/com/example/docs/mixin/client/GameRendererMixin.java
 
-<<< @/reference/latest/src/client/java/com/example/docs/mixin/client/LevelRendererMixin.java
-
 ### Finaler Code {#final-code}
 
 Durch die Kombination aller oben genannten Schritte, erhalten wir eine einfache Klasse, die einen Wegpunkt bei `(0, 100, 0)` durch Wände hindurch rendert.

@@ -39,7 +39,7 @@ description: Узнайте, как создавать команды со сл�
 
 Например, вы можете создать тип аргумента, который преобразует строку в `BlockPos` с форматом: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Регистрация своих типов аргументов {#registering-custom-argument-types}
 

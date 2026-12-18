@@ -39,7 +39,7 @@ description: 学习如何创建带有复杂参数的命令。
 
 举个例子，您可以创建一个参数类型，将 `{x, y, z}` 格式的字符串解析为 `BlockPos`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### 注册自定义参数类型 {#registering-custom-argument-types}
 

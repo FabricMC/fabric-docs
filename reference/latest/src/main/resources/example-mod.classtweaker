@@ -18,8 +18,8 @@ accessible    method    net/minecraft/network/chat/TextColor    formatValue    (
 
 
 # #region accesswidening_examples_fields
-# Makes the field damageTypes of type Registry in DamageSources public.
-accessible    field    net/minecraft/world/damagesource/DamageSources    damageTypes    Lnet/minecraft/core/Registry;
+# Makes the field damageTypes of type HolderGetter in DamageSources public.
+accessible    field    net/minecraft/world/damagesource/DamageSources    damageTypes    Lnet/minecraft/core/HolderGetter;
 # #endregion accesswidening_examples_fields
 
 

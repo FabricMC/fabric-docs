@@ -39,7 +39,7 @@ description: 복잡한 인수를 가진 명령어를 만드는 방법을 알아�
 
 예를 들어, `{x, y, z}` 형태로 입력된 문자열을 `BlockPos`로 변환해보겠습니다.
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### 사용자 정의 인수 타입의 등록 {#registering-custom-argument-types}
 
