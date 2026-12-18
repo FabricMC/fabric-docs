@@ -223,6 +223,7 @@ export default {
         //
         "/",
         "/fabric-mod-json",
+        "/mod-resolution",
       ],
     },
     {
