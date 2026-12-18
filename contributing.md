@@ -61,7 +61,7 @@ editLink: false
 # #endregion frontmatter_optional
 ---
 
-<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [ChoiceComponent, DownloadEntry, script, style, VideoPlayer, VPIcon, VPLink] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [ChoiceComponent, DownloadEntry, script, style, VPIcon, VPLink] } } -->
 
 <script setup lang="ts">
 import { useData } from "vitepress";
@@ -225,11 +225,11 @@ Pages for developers are under `/develop`. These have a greater scope: some are 
 
 You will also find the VitePress framework configuration under `.vitepress`. In there you'll find:
 
-- `config/`: contains general VitePress configuration (`index.ts`), localization setup (`i18n.ts`), and head transformations for SEO and redirects (`head.ts`)
+- `config/`: contains general VitePress configuration (`index.ts`), localization setup (`i18n.ts`), search tweaks (`search.ts`), and head transformations for SEO and redirects (`head.ts`)
 - `plugins/`: contains Vite and markdown-it plugins that transform files before the build
 - `scripts/`: contains scripts that should be executed with `pnpm run [script]`
-  - `build`: builds the versions one-by-one, then merges them together
-  - `bump`: used when a new version of Minecraft is released; archives the current version and initiates a migration to the new one
+  - `build.ts`: builds the versions one-by-one, then merges them together
+  - `bump.ts`: used when a new version of Minecraft is released; archives the current version and initiates a migration to the new one
 - `sidebars/`: contains sidebar configuration, as mentioned earlier
 - `theme/`: contains the theme configuration; in particular, it holds [custom components](#components) under `components/`
 - `constants.ts`: common constants used by the VitePress configuration. Cannot be accessed under `theme/`!
@@ -240,7 +240,7 @@ You will also find the VitePress framework configuration under `.vitepress`. In 
 Then, there are two other subsystems that shouldn't normally be touched manually:
 
 - `translated/`: contains the pages [translated by contributors](#label-i18n-l10n)
-- `versions/`, `.vitepress/sidebars/versioned`, `reference/*.*/`: contain an archive of the documentation for older versions
+- `versions/` and `reference/*.*/`: contain an archive of the documentation for older versions
 
 ### Linting {#ci}
 
@@ -249,7 +249,6 @@ Finally, an intricate combination of CI and linting tools does a general check o
 - `.github/workflows/format.yaml` runs multiple formatting tools to ensure consistency and correctness. This repo makes use of the following tools:
   - [`markdownlint`](https://github.com/DavidAnson/markdownlint): a configurable linter for the Markdown pages
   - [`prettier`](https://prettier.io/): an opinionated code formatter for TypeScript, Vue, JSON, and other file types
-  - [`stylelint`](https://stylelint.io/): a CSS linter that enforces modern, baseline conventions
   - [`checkstyle`](https://checkstyle.sourceforge.io/): a tool that requires Java code to adhere to one same coding standard. Checkstyle cannot fix issues automatically
   - [`spotless`](https://github.com/diffplug/spotless): a tool that automatically applies fixes for some common formatting errors
 - `.github/workflows/build.yaml` will run for every PR, and it will ensure that:
@@ -302,7 +301,7 @@ To run tasks, you can follow the same steps as [running the build task](./develo
 
 Here are some general tips and guidelines for writing Docs pages:
 
-::: tabs
+:::: tabs
 
 == Rules
 
@@ -319,7 +318,11 @@ Here are some general tips and guidelines for writing Docs pages:
 
 == ✔️ Do
 
-_Emphasis highlights differences._
+::: note
+
+Emphasis highlights differences.
+
+:::
 
 ### Adding a _Button_ {#adding-a-button}
 
@@ -331,7 +334,11 @@ _The GUI engine will treat the checkbox like any regular button, without special
 
 == ❌ Don't
 
-_Emphasis highlights differences._
+::: note
+
+Emphasis highlights differences.
+
+:::
 
 <!-- markdownlint-capture -->
 <!-- markdownlint-disable -->
@@ -346,7 +353,7 @@ _Said checkbox is treated by the **Minecraft** GUI engine as a regular button, w
 
 <!-- markdownlint-restore -->
 
-:::
+::::
 
 There are also some additional plugins and features you can use in your pages:
 
@@ -374,13 +381,31 @@ In either case, you should follow the [best practices for accessible link text](
 
 ### Assets {#assets}
 
-You might need to add images, videos, or other assets to your page. You should place those files within `/public/assets/`, and in that directory you need to mirror the file path. For example:
+You might need to add images, videos, or other media to your page; you may do that with the `![Alt](...)` syntax. Be use to give it [proper alternative text](https://www.a11y-collective.com/blog/alternative-text/).
+
+You may place media files within `/public/assets/`, and in that directory you need to mirror the file path. For example:
 
 - **File path**: `/develop/blocks/first-block.md`
 - **Image name**: `block-texture.png`
 - **Image path**: `/public/assets/develop/blocks/first-block/block-texture.png`
 
-When linking to the image in the page, you should add [proper alternative text](https://www.a11y-collective.com/blog/alternative-text/).
+Alternatively, you can also include YouTube videos using the same syntax:
+
+::: tabs
+
+== Preview
+
+<!-- #region youtube -->
+
+![Minecraft Celebrates the Community! (Yes, that means you!)](https://www.youtube.com/watch?v=LMCt-gSvEqU)
+
+<!-- #endregion youtube -->
+
+== Markdown
+
+<<< ./contributing.md#youtube
+
+:::
 
 ### Containers {#containers}
 
@@ -637,7 +662,7 @@ You may run this command in your project's root to build your mod:
 
 ### Custom Components {#components}
 
-<!-- TODO: all of these are deprecated. Mention ![]() syntax for DownloadEntry and VideoPlayer -->
+<!-- TODO: both of these are deprecated -->
 
 The Docs support some custom components that you might want to use within your page. These are available under `.vitepress/theme/components/`. Here are the most important ones:
 
@@ -649,21 +674,25 @@ The Docs support some custom components that you might want to use within your p
 
 <!-- #region choice -->
 
-Choose your mappings:
+Choose your OS:
 
 <ChoiceComponent :choices="[
   {
-    name: 'Mojang Mappings',
-    color: '#EF323D',
-    // Icons from Iconify: https://icon-sets.iconify.design/
-    icon: 'cib:mojang',
-    href: 'https://www.minecraft.net/en-us/article/removing-obfuscation-in-java-edition',
+    name: 'Windows',
+    href: './windows',
+    icon: 'simple-icons:windows',
+    color: '#0078D4',
   },
   {
-    name: 'Fabric Yarn',
-    color: '#2764CF',
-    icon: 'file-icons:fabric',
-    // When href is not specified, the choice is not clickable
+    name: 'macOS',
+    href: './macos',
+    icon: 'simple-icons:apple',
+  },
+  {
+    name: 'Linux',
+    href: './linux',
+    icon: 'simple-icons:linux',
+    color: '#FF9A00',
   },
 ]" />
 
@@ -692,28 +721,6 @@ You can download the favicon used by this website:
 == Markdown
 
 <<< ./contributing.md#download
-
-:::
-
-#### `VideoPlayer` {#video}
-
-The video player supports both [assets](#assets) and external videos:
-
-::: tabs
-
-== Preview
-
-<!-- #region video -->
-
-> Minecraft Celebrates the Community! (Yes, that means you!)
-
-<VideoPlayer src="https://www.youtube.com/watch?v=LMCt-gSvEqU">Minecraft Celebrates the Community! (Yes, that means you!)</VideoPlayer>
-
-<!-- #endregion video -->
-
-== Markdown
-
-<<< ./contributing.md#video
 
 :::
 
