@@ -178,6 +178,7 @@ export default {
             "/loot-tables",
             "/recipes",
             "/tags",
+            "/trades",
             {
               text: "/develop/data-generation/world-generation",
               items: [
