@@ -82,6 +82,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 25
+      - uses: ./.github/actions/setup-maven-central-mirror
       - run: ./gradlew build --stacktrace --warning-mode fail
         working-directory: reference
       - run: ./gradlew runDatagen --stacktrace --warning-mode fail
