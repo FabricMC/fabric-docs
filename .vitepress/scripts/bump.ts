@@ -119,6 +119,7 @@ for (const file of tinyglobby.globSync("**/*.md", {
   ignore: [
     "contributing.md",
     "README.md",
+    "translations.md",
     "translated/*/translations.md",
     "unused.md",
     "versions/**/*",

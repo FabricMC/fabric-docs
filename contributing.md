@@ -208,7 +208,7 @@ The Docs contain two kinds of pages: player-oriented how-tos, and development-ai
 
 Pages for players are under `/players`. They must be simple to follow, and must take into account all three operating systems where relevant: Windows, macOS, and Linux. These pages will be reviewed with greater scrutiny because of how many people will come across them. Relevant paths:
 
-- `.vitepress/sidebars/player.ts`: the sidebar common to all player pages
+- `.vitepress/sidebars/players.ts`: the sidebar common to all player pages
 - `sidebar_translations.json`, keys prefixed with `/players/`: titles of the pages as seen in the sidebar
 - `public/assets/players/`: [assets](#assets) related to player pages, such as screenshots, log files...
 
@@ -326,7 +326,7 @@ Emphasis highlights differences.
 
 :::
 
-### Adding a _Button_ {#adding-a-button}
+### _Adding a Button_ {#adding-a-button}
 
 **Let's** add a **gray** checkbox **centered** on top of the screen, which will be **colored** green when **left-clicked**.
 
@@ -345,7 +345,7 @@ Emphasis highlights differences.
 <!-- markdownlint-capture -->
 <!-- markdownlint-disable -->
 
-### Adding a _button_
+### _Addition of a button_
 
 **I recommend** adding a **grey** checkbox **centred** on top of the screen, which will be **coloured** green when **left clicked**.
 
@@ -383,15 +383,15 @@ In either case, you should follow the [best practices for accessible link text](
 
 ### Assets {#assets}
 
-You might need to add images, videos, or other media to your page; you may do that with the `![Alt](...)` syntax. Be use to give it [proper alternative text](https://www.a11y-collective.com/blog/alternative-text/).
+You might need to add images, videos, or other media to your page; you may do that with the `![Alt](...)` syntax. Don't forget to give it [proper alternative text](https://www.a11y-collective.com/blog/alternative-text/).
 
 You may place media files within `/public/assets/`, and in that directory you need to mirror the file path. For example:
 
-- **File path**: `/develop/blocks/first-block.md`
-- **Image name**: `block-texture.png`
-- **Image path**: `/public/assets/develop/blocks/first-block/block-texture.png`
+- **Page path**: `/develop/blocks/first-block.md`
+- **Media file**: `block-texture.png`
+- **Media path**: `/public/assets/develop/blocks/first-block/block-texture.png`
 
-Alternatively, you can also include YouTube videos using the same syntax:
+Instead of putting videos in the repo, you could also include YouTube videos using the same syntax:
 
 ::: tabs
 

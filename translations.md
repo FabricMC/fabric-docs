@@ -31,7 +31,7 @@ const text = computed(() => data.theme.value.editLink!.text!.replace("GitHub", "
 
 Thank you for your interest in translating the Fabric Docs to your language!
 
-::: warning IMPORTANT
+::: important
 
 The Fabric Team does not generally accept localization contributions except through Crowdin.
 

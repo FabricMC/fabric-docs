@@ -21,7 +21,7 @@ on:
       - "crowdin.yaml"
       - "**/*.md"
       - "*_translations.json"
-      - "contributing.md"
+      - "!contributing.md"
       - "!README.md"
       - "!unused.md"
       - "!translated/**/*"
