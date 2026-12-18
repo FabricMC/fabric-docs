@@ -104,6 +104,7 @@ A good page should help the reader accomplish one concrete goal. When writing a 
 - Link to related pages instead of duplicating large explanations
 - Keep the scope focused; large topics are often better split into multiple pages
 - Ensure examples can be copied and adapted with minimal changes
+- Don't anchor a page to the moment in time it was written - read more about [timeless documentation](https://developers.google.com/style/timeless-documentation)
 
 Remember that many readers will discover pages through search engines rather than through the sidebar, so pages should remain understandable in isolation.
 
@@ -315,6 +316,7 @@ Here are some general tips and guidelines for writing Docs pages:
 - Limit the number of verbs per sentence
 - Avoid complex grammar: long sentences, passive voices...
 - Avoid specifying that the modded game is Minecraft
+- Avoid phrasing that anchors the page to when it was written
 
 == ✔️ Do
 
@@ -349,7 +351,7 @@ Emphasis highlights differences.
 
 To make it **recognisable**, it will be **labelled** _"Enable **ageing** **ingame**."_ Because this needs to be **localisable**, we'll reference **LocalisationHelper** and add a key to the **en_gb.json** file. [Read more here](#adding-a-button).
 
-_Said checkbox is treated by the **Minecraft** GUI engine as a regular button, which means it is up to us to implement different **behaviour** depending on the current state that the checkbox is in, and also add a delay to prevent the button from **being spammed** by the player._
+_**Since 24w14potato**, said checkbox is treated by the **Minecraft** GUI engine as a regular button, which means it is up to us to implement different **behaviour** depending on the current state that the checkbox is in, and also add a delay to prevent the button from **being spammed** by the player._
 
 <!-- markdownlint-restore -->
 
