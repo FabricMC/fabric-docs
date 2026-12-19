@@ -20,7 +20,7 @@ public class ExampleModDynamicSound implements ClientModInitializer {
 	private void playSimpleSoundInstance() {
 		// #region simple_sound_instance
 		Minecraft client = Minecraft.getInstance();
-		client.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+		client.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F, 1.0F));
 		// #endregion simple_sound_instance
 
 		// #region custom_sound_instance

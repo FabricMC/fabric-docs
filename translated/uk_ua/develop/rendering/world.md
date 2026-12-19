@@ -72,10 +72,6 @@ authors:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/CustomRenderPipeline.java#custom_pipelines_clean_up
 
-<<< @/reference/latest/src/client/java/com/example/docs/mixin/client/GameRendererMixin.java
-
-<<< @/reference/latest/src/client/java/com/example/docs/mixin/client/LevelRendererMixin.java
-
 ### Остаточний код {#final-code}
 
 Об'єднавши всі описані вище кроки, ми отримаємо простий клас, який рендерить маршрутну точку на `(0, 100, 0)` через стіни.
