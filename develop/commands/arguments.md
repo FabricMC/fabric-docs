@@ -1,7 +1,6 @@
 ---
 title: Command Arguments
 description: Learn how to create commands with complex arguments.
-# TODO: add authors
 authors:
   - cassiancc
 ---

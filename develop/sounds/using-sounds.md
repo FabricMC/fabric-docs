@@ -9,13 +9,19 @@ Minecraft has a big selection of sounds which you can choose from. Check out the
 
 ## Using Sounds in Your Mod {#using-sounds}
 
+::: important
+
 Make sure to execute the `playSound()` method on the logical server side when using sounds!
 
-In this example, the `interactLivingEntity()` and `useOn()` methods for a custom interactive item are used to play a "placing copper block" and a pillager sound.
+:::
+
+In this example, the `interactLivingEntity()` method for a custom interactive item plays a pillager sound:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#interact
 
-The `playSound()` method is used with the `LivingEntity` object. Only the SoundEvent, the volume and the pitch need to be specified. You can also use the `playSound()` method from the level instance to have a higher level of control.
+Notice how `playSound()` was called on an instance of `LivingEntity`.
+
+In this other example, to play the "placing copper block" sound `useOn()` calls the `playSound()` method on the level instance itself, passing a few more arguments than before. Because this sound is part of a [block sound set](https://minecraft.wiki/w/Block_sound_set_definition), we'll check its existence before playing it.
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#use_on
 

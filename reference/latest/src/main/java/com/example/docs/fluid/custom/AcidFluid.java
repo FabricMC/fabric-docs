@@ -48,7 +48,7 @@ public class AcidFluid extends FlowingFluid {
 	// #region abstract_fluid
 	@Override
 	public void animateTick(Level world, BlockPos pos, FluidState state, RandomSource random) {
-		if (!state.isSource() && !(Boolean) state.isFalling()) {
+		if (!state.isSource() && !state.isFalling()) {
 			if (random.nextInt(64) == 0) {
 				world.playLocalSound(
 						pos.getX() + 0.5,
