@@ -104,8 +104,6 @@ Se as modificações não aparecem, você pode tentar [validar o arquivo](./#val
 
 :::
 
-<!---->
-
 Agora os métodos adicionados podem ser usados nas instâncias da classe onde a interface foi injetada:
 
 <<< @/reference/latest/src/main/java/com/example/docs/interface_injection/ExampleModInterfaceInjection.java#interface_injection_using_added_method

@@ -14,7 +14,9 @@ Mehrdeutigkeit besteht, die vermieden werden sollte.
 
 In diesem Fall musst du nach dem Befehlstext `/command_with_arg` eine ganze Zahl eingeben. Wenn du zum Beispiel `/command_with_arg 3` ausführst, erhältst du eine Rückmeldungsnachricht:
 
-> Aufruf von /command_with_arg mit Wert = 3
+```text
+Aufruf von /command_with_arg mit Wert = 3
+```
 
 Wenn du `/command_with_arg` ohne Argumente eingibst, kann der Befehl nicht korrekt geparst werden.
 

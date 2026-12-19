@@ -34,5 +34,3 @@ Nachdem das Buildskript auf 26.3 aktualisiert wurde, kannst du nun deinen Mod du
 - [_Minecraft: Java Edition 26.3_ im Minecraft-Blog](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3) ist die offizielle Übersicht über die Funktionen, die in 26.3 eingeführt wurden.
 - [_Java Edition 26.3_ im Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_26.3) ist eine inoffizielle Zusammenfassung der Inhalte des Updates.
 - [NeoForge's _Minecraft 26.2 -> 26.3 Mod Leitfäden zur Migration_](https://docs.neoforged.net/primer/docs/26.3/) deckt die Migration von 26.2 auf 26.3 mit Fokus auf Änderungen des Vanilla Code ab.
-
-<!---->

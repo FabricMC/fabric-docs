@@ -101,8 +101,6 @@ extend-enum  <targetClassName>  <ENUM_CONSTANT_NAME>
 
 :::
 
-<!---->
-
 ::: info
 
 Ви не побачите [переданих аргументів конструктора](#passing-constructor-arguments), [реалізацій методів](#implementing-abstract-methods) чи інших елементів у декомпільованому початковому коді.

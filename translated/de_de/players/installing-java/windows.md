@@ -60,7 +60,7 @@ Wenn Sie das getan haben, können Sie `Weiter` klicken und mit der Installation 
 
 Windows teilt nicht immer anderen Programmen erst nach einem Neustart des Computers mit, dass Java installiert ist.
 
-**Starte deinen Computer unbedingt neu, bevor du fortfährst!**
+**Starte deinen Computer unbedingt neu**, bevor du fortfährst!
 
 :::
 

@@ -43,9 +43,7 @@ Der Eingabecontainer ist eine anonyme Unterklasse von `SimpleContainer`, die bei
 
 Um zu prüfen, ob es mit einem Rezept übereinstimmt, stellen wir zunächst sicher, dass wir uns auf der Serverebene befinden, da Clients nicht wissen, welche Rezepte vorhanden sind. Anschließend rufen wir den `RecipeManager` über `serverLevel.recipeAccess()` ab.
 
-:::details Eine Anmerkung am Rande: Rezeptsynchronisierung
-
-> Wenn der Client nicht weiß, welche Rezepte es gibt, wie funktioniert dann das Rezeptbuch?
+:::details Wenn der Client nicht weiß, welche Rezepte es gibt, wie funktioniert dann das Rezeptbuch?
 
 Ich bin froh, dass du gefragt hast. Der Server teilt dem Client mit, welche Rezepte verfügbar sind, je nachdem, welche Rezepte du freigeschaltet hast (dies geschieht durch das Erfüllen bestimmter Kriterien, die in der JSON-Datei zum Fortschritt des jeweiligen Rezepts beschrieben sind, wie beispielsweise das Erlangen eines Items oder das Betreten von Wasser (bei Booten)). Das ist jedoch ziemlich ärgerlich für Mods zur Anzeige von Rezepten, die im Idealfall alle verfügbaren Rezepte anzeigen möchten, nun aber nur noch die Rezepte sehen können, die der Client vom Server erhält. Um dies zu umgehen, können wir [die Fabric-API zur Synchronisierung unserer Rezepte verwenden](../recipes/custom-recipe-types#recipe-synchronization).
 
