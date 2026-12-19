@@ -1,6 +1,8 @@
 ---
 title: Аргументы команд
 description: Узнайте, как создавать команды со сложными аргументами.
+
+# TODO: add authors
 ---
 
 Большинство команд используют аргументы. Иногда они могут быть необязательными, что означает, что команда выполнится, даже если вы не предоставите этот аргумент. Один узел может иметь несколько типов аргументов, но будьте внимательны, чтобы избежать неоднозначности.
@@ -37,7 +39,7 @@ description: Узнайте, как создавать команды со сл�
 
 Например, вы можете создать тип аргумента, который преобразует строку в `BlockPos` с форматом: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Регистрация своих типов аргументов {#registering-custom-argument-types}
 

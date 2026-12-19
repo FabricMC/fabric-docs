@@ -1,6 +1,8 @@
 ---
 title: Befehlsargumente
 description: Lerne, wie man Befehle mit komplexen Parametern erstellt.
+
+# TODO: add authors
 ---
 
 Parameter werden in den meisten Befehlen verwendet. Manchmal sind sie optional, das heißt, wenn du diesen Parameter nicht angibst, wird der Befehl dennoch ausgeführt. Ein Knoten kann mehrere Parametertypen haben, aber es ist zu beachten, dass die Möglichkeit einer
@@ -38,7 +40,7 @@ Du musst die Methode "parse" implementieren, die die Eingabezeichenfolge zu dem 
 
 Du kannst zum Beispiel einen Argumenttyp erstellen, der eine `BlockPos` aus einer Zeichenkette mit dem folgenden Format parst: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Benutzerdefinierte Argumenttypen registrieren {#registering-custom-argument-types}
 

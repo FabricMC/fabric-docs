@@ -6,7 +6,7 @@ authors:
   - kevinthegreat1
 ---
 
-Abbiamo già parlato brevemente di come renderizzare cose sulla HUD nelle pagine [Concetti di Rendering di Base](./basic-concepts) e [Usare il Drawing Context](./draw-context), per cui in questa pagina ci concentreremo sull'API Hud e sul parametro `HudRenderCallback`.
+Abbiamo già parlato brevemente di come renderizzare cose sulla HUD nelle pagine [Concetti di Rendering di Base](./basic-concepts) e [Usare il Drawing Context](./gui-graphics), per cui in questa pagina ci concentreremo sull'API Hud e sul parametro `HudRenderCallback`.
 
 ## `HudRenderCallback` {#hudrendercallback}
 
@@ -20,7 +20,7 @@ Fabric fornisce l'API Hud per renderizzare e sovrapporre elementi nella HUD.
 
 Per iniziare, dobbiamo registrare un listener a `HudLayerRegistrationCallback` che registri i tuoi strati. Ogni strato è un `IdentifiedLayer`, ovver un `LayeredDrawer.Layer` vanilla collegato a un `ResourceLocation`. Un'istanza di `LayeredDrawer.Layer` è solitamente una lambda che accetta un `GuiGraphics` e un'istanza di `DeltaTracker` come parametro. Leggi `HudLayerRegistrationCallback` e le Javadoc correlate per maggiori dettagli sull'uso dell'API.
 
-Il contesto di disegno può essere usato per accedere a varie utilità di rendering fornite dal gioco, e per accedere allo stack di matrici puro. Dovresti dare un'occhiata alla pagina [Usare il Contesto di Disegno](./draw-context) per saperne di più riguardo al contesto di disegno.
+Il contesto di disegno può essere usato per accedere a varie utilità di rendering fornite dal gioco, e per accedere allo stack di matrici puro. Dovresti dare un'occhiata alla pagina [Usare il Contesto di Disegno](./gui-graphics) per saperne di più riguardo al contesto di disegno.
 
 ### Contatore di Tick di Render {#render-tick-counter}
 

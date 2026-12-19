@@ -2,19 +2,18 @@
 title: Data Generation Setup
 description: A guide to setting up Data Generation with Fabric API.
 authors:
-  - skycatminepokie
-  - modmuss50
-  - earthcomputer
-  - shnupbups
-  - arkosammy12
+  - ArkoSammy12
+  - Earthcomputer
   - haykam821
-  - matthewperiut
-  - SolidBlock-cn
   - Jab125
+  - MarcusElg
+  - matthewperiut
+  - modmuss50
+  - Shnupbups
+  - skycatminepokie
+  - SolidBlock-cn
 authors-nogithub:
   - jmanc3
-  - macrafterzz
-
 search: false
 ---
 
@@ -31,7 +30,9 @@ The easiest way to enable datagen is at project creation. Check the "Enable Data
 ![The checked "Data Generation" box on the template generator](/assets/develop/data-generation/data_generation_setup_01.png)
 
 ::: tip
+
 If datagen is enabled, you should have a "Data Generation" run configuration and a `runDatagen` Gradle task.
+
 :::
 
 ### Manually {#manually-enabling-data-generation}
@@ -46,6 +47,7 @@ Next, we need an entrypoint class. This is where our datagen starts. Place this 
 
 Finally, we need to tell Fabric about the entrypoint in our `fabric.mod.json`:
 
+<!-- prettier-ignore -->
 ```json
 {
   // ...
@@ -62,7 +64,9 @@ Finally, we need to tell Fabric about the entrypoint in our `fabric.mod.json`:
 ```
 
 ::: warning
+
 Don't forget to add a comma (`,`) after the previous entrypoint block!
+
 :::
 
 Close and reopen IntelliJ to create a run configuration for datagen.

@@ -4,12 +4,12 @@ description: Ein Leitfaden zur Einrichtung der Generierung von Fortschritten mit
 authors:
   - cassiancc
   - CelDaemon
+  - MarcusElg
   - MattiDragon
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 <!---->
@@ -43,6 +43,12 @@ Ein Fortschritt setzt sich aus mehreren Komponenten zusammen. Neben den Vorausse
 ## Einfacher Fortschritt {#simple-advancements}
 
 Hier ist ein einfacher Fortschritt, um einen Erdblock zu erhalten:
+
+::: tip
+
+Da es sich hierbei um einen Root-Fortschritt handelt, verwenden wir `rootDisplay`, um den Hintergrund des Fortschritt festzulegen. Fortschritte mit Eltern verwenden `display`.
+
+:::
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#datagen_advancements_simple_advancement
 
@@ -86,6 +92,14 @@ Es gibt mehrere andere Belohnungsarten:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#reward_types
 
+::: warning
+
+Hier wird eine temporäre Übergangslösung verwendet, um zu verhindern, dass das Spiel abstürzt, da die Beutetabelle nicht generiert wird.
+
+<<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#terrible_workaround
+
+:::
+
 ## Benutzdefinierte Kriterien {#custom-criteria}
 
 ::: warning
@@ -122,7 +136,7 @@ Puh, das ist eine Menge! Schauen wir uns das mal genauer an.
 
 ::: info
 
-Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../codecs) Seite an.
+Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../serialization/codecs) Seite an.
 
 :::
 

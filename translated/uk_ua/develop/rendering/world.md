@@ -56,6 +56,12 @@ authors:
 
 Тепер ми реалізуємо етап «малювання». Це слід викликати після того, як усі маршрутні точки, які ви хочете рендерити, були додані до `waypointState` під час фази «вилучення».
 
+::: info
+
+У 26.3 ми використовуємо міксин для виклику `draw`, оскільки Fabric API не надає передачу рендера. Див. `LevelRendererMixin`.
+
+:::
+
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/CustomRenderPipeline.java#custom_pipelines_drawing_phase
 
 Зауважте, що розмір, який використовується в конструкторі `StagedVertexBuffer`, залежить від конвеєра рендера, який ви використовуєте. У нашому випадку це `RenderType.SMALL_BUFFER_SIZE`.
@@ -66,14 +72,12 @@ authors:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/CustomRenderPipeline.java#custom_pipelines_clean_up
 
-<<< @/reference/latest/src/client/java/com/example/docs/mixin/client/GameRendererMixin.java
-
 ### Остаточний код {#final-code}
 
 Об'єднавши всі описані вище кроки, ми отримаємо простий клас, який рендерить маршрутну точку на `(0, 100, 0)` через стіни.
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/CustomRenderPipeline.java
 
-Не забудьте також про `GameRendererMixin`! Ось результат:
+Не забувайте про `GameRendererMixin` та `LevelRendererMixin`! Ось результат:
 
 ![Маршрутну точку видко крізь стіни](/assets/develop/rendering/world-rendering-custom-render-pipeline-waypoint.png)

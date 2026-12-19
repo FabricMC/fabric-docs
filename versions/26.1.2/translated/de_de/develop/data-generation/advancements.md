@@ -3,12 +3,12 @@ title: Generierung von Fortschritten
 description: Ein Leitfaden zur Einrichtung der Generierung von Fortschritten mit dem Datengenerator.
 authors:
   - CelDaemon
+  - MarcusElg
   - MattiDragon
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 <!---->
@@ -121,7 +121,7 @@ Puh, das ist eine Menge! Schauen wir uns das mal genauer an.
 
 ::: info
 
-Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../codecs) Seite an.
+Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../serialization/codecs) Seite an.
 
 :::
 

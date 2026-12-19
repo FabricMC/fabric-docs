@@ -6,7 +6,7 @@ authors:
   - ChampionAsh5357
 resources:
   https://fabricmc.net/2026/03/14/261.html: Minecraft 26.1 的 Fabric
-  ./26.1/fabric-api: Fabric API 26.1 移植指南
+  ./fabric-api: Fabric API 26.1 移植指南
   https://minecraft.wiki/w/Java_Edition_26.1: Java Edition 26.1 - Minecraft Wiki
   https://github.com/neoforged/.github/blob/main/primers/26.1/index.md: ChampionAsh5357's 1.21.11 -> 26.1 Migration Primers
 ---
@@ -21,7 +21,7 @@ Minecraft 26.1 版本是未混淆的，其快照也是如此。 知道这一点�
 
 ## 先决条件 {#prerequisites}
 
-如果你的模组还是在使用 Fabric 的 Yarn 映射，你首先需要[将你的模组迁移到 Mojang 的官方映射](../../../develop/porting/mappings/)然后再移植到 26.1。
+如果你的模组还是在使用 Fabric 的 Yarn 映射，你首先需要[将你的模组迁移到 Mojang 的官方映射](../../../1.21.11/develop/porting/mappings/)然后再移植到 26.1。
 
 如果你是使用的 IntelliJ IDEA，还需要将其更新到 `2025.3` 以上版本，才有对 Java 25 的完全支持。
 

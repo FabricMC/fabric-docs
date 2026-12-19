@@ -3,9 +3,9 @@ title: 创建项目
 description: 关于如何使用 Fabric 模板模组生成器创建新的模组项目的逐步指南。
 authors:
   - Cactooz
+  - evelynmeowww
   - IMB11
-  - radstevee
-  - Thomas1034​
+  - Thomas1034
 ---
 
 Fabric 提供了一种简单的方法来使用 Fabric 模板模组生成器来创建新的模组项目——如果你愿意，你可以使用示例模组代码仓库手动创建一个新项目，请参考 [手动创建项目](#manual-project-creation) 章节。
@@ -30,7 +30,7 @@ Fabric 提供了一种简单的方法来使用 Fabric 模板模组生成器来�
 
 ::: info
 
-本站提供的代码示例使用 [Mojang 的官方名称](../migrating-mappings/#mappings)。 如果你的模组使用的映射与这些文档编写的映射不同，你需要使用 [mappings.dev](https://mappings.dev/) 或 [Linkie](https://linkie.shedaniel.dev/mappings?namespace=yarn&translateMode=ns&translateAs=mojang_raw&search=) 等网站转换示例。
+本站提供的代码示例使用 [Mojang 的官方名称](../porting/mappings/#mappings)。 如果你的模组使用的映射与这些文档编写的映射不同，你需要使用 [mappings.dev](https://mappings.dev/) 或 [Linkie](https://linkie.shedaniel.dev/mappings?namespace=yarn&translateMode=ns&translateAs=mojang_raw&search=) 等网站转换示例。
 
 :::
 

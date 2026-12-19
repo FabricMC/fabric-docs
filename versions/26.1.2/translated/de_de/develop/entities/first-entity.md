@@ -25,7 +25,7 @@ Dieses Tutorial führt dich Schritt für Schritt durch die Erstellung eines benu
 
 Der erste Schritt bei der Erstellung einer benutzerdefinierten Entität besteht darin, dessen Klasse zu definieren und sie im Spiel zu registrieren.
 
-Wir werden die Klasse `MiniGolemEntity` für unsere Entität erstellen und beginnen damit, ihr Attribute zu geben. [Attribute](attributes) bestimmen verschiedene Eigenschaften, darunter die maximale Gesundheit, die Geschwindigkeit der Bewegung und die Reichweite der Entität.
+Wir werden die Klasse `MiniGolemEntity` für unsere Entität erstellen und beginnen damit, ihr Attribute zu geben. [Attribute](./attributes) bestimmen verschiedene Eigenschaften, darunter die maximale Gesundheit, die Geschwindigkeit der Bewegung und die Reichweite der Entität.
 
 <<< @/reference/26.1.2/src/main/java/com/example/docs/entity/MiniGolemEntity.java#registerclass
 
@@ -72,7 +72,7 @@ Die Klasse `MiniGolemEntityModel` definiert, wie deine Entität aussieht indem s
 
 ::: warning
 
-Blockbench unterstützt mehrere [Mappings](../migrating-mappings/#mappings) (wie beispielsweise Mojang Mappings, Yarn und andere). Achte darauf, dass du die richtigen Mappings für deine Entwicklungsumgebung auswählst - in diesem Tutorial werden Mojang-Mappings verwendet.
+Blockbench unterstützt mehrere [Mappings](../../../1.21.11/develop/porting/mappings/#mappings) (wie beispielsweise Mojang Mappings, Yarn und andere). Achte darauf, dass du die richtigen Mappings für deine Entwicklungsumgebung auswählst - in diesem Tutorial werden Mojang-Mappings verwendet.
 
 Nicht übereinstimmende Mappings können bei der Integration von durch Blockbench generiertem Code zu Fehlern führen.
 

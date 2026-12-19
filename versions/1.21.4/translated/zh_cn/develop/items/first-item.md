@@ -5,7 +5,7 @@ authors:
   - dicedpixels
   - Earthcomputer
   - IMB11
-  - RaphProductions
+  - raphm4044
 ---
 
 本页会带你介绍物品的一些关键概念，以及如何注册物品、添加纹理、添加模型与命名。
@@ -55,7 +55,7 @@ If you want to change your item's stack size, you can use the `maxStackSize` met
 ## 将物品添加到物品组{#adding-the-item-to-an-item-group}
 
 :::info
-如果想要将物品添加到自定义的 `CreativeModeTab`，请参阅[自定义物品组](./custom-item-groups)页面以了解更多。
+如果想要将物品添加到自定义的 `CreativeModeTab`，请参阅[自定义物品组](./custom-creative-tabs)页面以了解更多。
 :::
 
 这里为举例，我们将这个物品添加到原材料物品组中，你需要使用 Fabric API 的 item group event——也就是 `ItemGroupEvents.modifyEntriesEvent`。

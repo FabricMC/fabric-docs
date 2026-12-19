@@ -3,12 +3,12 @@ title: Создание достижений
 description: Руководство по настройке генерации достижений через datagen.
 authors:
   - CelDaemon
+  - MarcusElg
   - MattiDragon
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 <!---->
@@ -121,7 +121,7 @@ authors-nogithub:
 
 ::: info
 
-Чтобы узнать больше о кодеках, см. страницу [Codecs](../codecs).
+Чтобы узнать больше о кодеках, см. страницу [Codecs](../serialization/codecs).
 
 :::
 

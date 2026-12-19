@@ -12,13 +12,13 @@ authors:
   - Earthcomputer
   - florensie
   - Fusion-Flux
-  - InfinityChances
+  - infinitychances
   - Kilip1000
   - MaxURhino
   - SolidBlock-cn
   - SuperSoupr
-  - Virtuoel
   - UpcraftLP
+  - Virtuoel
 authors-nogithub:
   - alfiejfs
   - salvopelux
@@ -47,10 +47,6 @@ authors-nogithub:
 Объединив всё это вместе, мы получаем следующий класс:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
-
-Внутри `AcidFluid` мы создадим два подкласса для состояний `Source` (источник) и `Flowing` (текучая жидкость).
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
 
 ### Регистрация жидкостей {#registering-fluids}
 
@@ -86,10 +82,6 @@ authors-nogithub:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#acid_bucket
 
-Затем переопределите этот метод в `AcidFluid`, чтобы связать ваше ведро с жидкостью:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#bucket
-
 Не забудьте, что для корректного рендеринга предметам требуются перевод, [текстура](../items/first-item#adding-a-texture), [модель](../items/first-item#adding-a-model) и [клиентский предмет](../items/first-item#creating-the-client-item) с именем `acid_bucket`. Пример текстуры приведен ниже.
 
 <DownloadEntry visualURL="/assets/develop/fluids/acid_bucket.png" downloadURL="/assets/develop/fluids/acid_bucket_small.png">Текстура</DownloadEntry>
@@ -103,10 +95,6 @@ authors-nogithub:
 Пользователи [datagen](../data-generation/tags) могут регистрировать теги через `FabricTagProvider.FluidTagProvider` вместо того, чтобы вписывать их вручную.
 
 :::
-
-Поскольку в текущем и неподвижном состояниях жидкость считается двумя отдельными блоками, для одновременной проверки обоих состояний часто используется тег. Мы создадим тег жидкости в файле `data/example-mod/tags/fluid/acid.json`:
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
 
 ::: tip
 

@@ -11,7 +11,7 @@ authors:
 
 和类似于物品和方块类似，盔甲材料也需要注册。 为了组织好，我们创建一个 `ModArmorMaterials` 类存储我们的自定义盔甲材料。
 
-需要为这个类添加静态的 `initialize()` 方法，并在你的[模组的初始化器](./getting-started/project-structure#entrypoints)入口点中调用，从而注册这些材料。
+需要为这个类添加静态的 `initialize()` 方法，并在你的[模组的初始化器](../getting-started/project-structure#entrypoints)入口点中调用，从而注册这些材料。
 
 ```java
 // Within the ModArmorMaterials class

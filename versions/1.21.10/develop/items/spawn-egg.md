@@ -8,8 +8,12 @@ authors:
   - VatinMc
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 You must first understand [how to create an item](./first-item), which you can then turn into a spawn egg.
+
 :::
 
 Spawn eggs are special items that, when used, spawn their corresponding mob. You can register one with the `register` method from your [items class](./first-item#preparing-your-items-class), by passing `SpawnEggItem::new` to it.
@@ -60,4 +64,4 @@ The spawn egg is added to the spawn egg `CreativeModeTab` in the `initialize()` 
 
 ![Spawn egg item with name and creative tab](/assets/develop/items/spawn_egg_3.png)
 
-Check out [Adding the Item to a Creative Tab](./first-item#adding-the-item-to-a-creative-tabs) for more detailed information.
+Check out [Adding the Item to a Creative Tab](./first-item#adding-the-item-to-a-creative-tab) for more detailed information.

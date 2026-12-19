@@ -47,4 +47,4 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 - «Закуска».
 - Всегда дающим Отравление II на 6 секунд когда съеден.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Suspicious Substance" />
+![Eating the Suspicious Substance](/assets/develop/items/food_0.webm)

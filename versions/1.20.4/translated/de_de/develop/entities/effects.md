@@ -3,14 +3,13 @@ title: Statuseffekte
 description: Lerne, wie man benutzerdefinierte Statuseffekte erstellt.
 authors:
   - dicedpixels
-  - YanisBft
-  - FireBlast
   - Friendly-Banana
   - SattesKrokodil
+  - TheFireBlast
+  - YanisBft
 authors-nogithub:
   - siglong
   - tao0lu
-
 search: false
 ---
 
@@ -26,13 +25,13 @@ In diesem Tutorial fügen wir einen neuen benutzerdefinierten Effekt namens _Tat
 
 Lasst uns eine benutzerdefinierte Effektklasse erstellen, indem wir `MobEffect` erweitern, die die Basisklasse für alle Effekte ist.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/effect/TaterEffect.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/effect/TaterEffect.java)
 
 ### Deinen benutzerdefinierten Effekt registrieren
 
 Ähnlich wie bei der Registrierung von Blöcken und Items verwenden wir `Registry.register`, um unseren benutzerdefinierten Effekt in der `MOB_EFFECT`-Registry zu registrieren. Dies kann in unserem Initialisierer geschehen.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/effect/ExampleModEffects.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/effect/ExampleModEffects.java)
 
 ### Übersetzungen und Texturen
 
@@ -42,7 +41,7 @@ Du kannst deinem Statuseffekt einen Namen geben und ein Textursymbol erstellen, 
 
 Das Statuseffekt-Symbol ist ein 18x18 PNG. Platziere dein eigenes Icon in:
 
-```:no-line-numbers
+```text:no-line-numbers
 resources/assets/example-mod/textures/mob_effect/tater.png
 ```
 

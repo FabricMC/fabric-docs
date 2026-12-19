@@ -3,14 +3,13 @@ title: Mob Effects
 description: Learn how to add custom mob effects.
 authors:
   - dicedpixels
-  - YanisBft
-  - FireBlast
   - Friendly-Banana
   - SattesKrokodil
+  - TheFireBlast
+  - YanisBft
 authors-nogithub:
   - siglong
   - tao0lu
-
 search: false
 ---
 
@@ -40,7 +39,7 @@ Similar to block and item registration, we use `Registry.register` to register o
 
 The status effect icon is a 18x18 PNG which will appear in the player's inventory screen. Place your custom icon in:
 
-```:no-line-numbers
+```text:no-line-numbers
 resources/assets/example-mod/textures/mob_effect/tater.png
 ```
 
@@ -63,5 +62,9 @@ Use the command `/effect give @p example-mod:tater` to give the player our Tater
 Use `/effect clear @p example-mod:tater` to remove the effect.
 
 ::: info
+
 To create a potion that uses this effect, please see the [Potions](../items/potions) guide.
+
 :::
+
+<!---->

@@ -6,6 +6,7 @@ authors:
   - Earthcomputer
   - haykam821
   - Jab125
+  - MarcusElg
   - matthewperiut
   - modmuss50
   - Shnupbups
@@ -13,7 +14,6 @@ authors:
   - SolidBlock-cn
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 ## What Is Data Generation? {#what-is-data-generation}
@@ -36,7 +36,7 @@ If datagen is enabled, you should have a "Data Generation" run configuration and
 
 ### Manually {#manually-enabling-data-generation}
 
-First, we need to enable datagen in the `build.gradle` file.
+First, we need to enable datagen in the `build.gradle` file. Make sure to replace `example-mod` with your mod ID.
 
 <<< @/reference/build.gradle#datagen_setup_configure
 

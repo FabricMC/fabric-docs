@@ -35,9 +35,10 @@ public class CustomSoundItem extends Item {
 		if (!context.getLevel().isClientSide()) {
 			// Play the sound and specify location, category and who made the sound.
 			// No entity made the sound, so we specify null.
-			context.getLevel().playSound(null, context.getClickedPos(),
-					SoundEvents.COPPER_PLACE, SoundSource.PLAYERS,
-					1f, 1f);
+			SoundEvents.COPPER.placeSound().ifPresent(soundEvent -> {
+				context.getLevel().playSound(null, context.getClickedPos(), soundEvent,
+						SoundSource.PLAYERS, 1f, 1f);
+			});
 		}
 
 		return super.useOn(context);

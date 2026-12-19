@@ -3,6 +3,8 @@ title: Contribution Guidelines
 description: Guidelines for contributions to the Fabric Documentation.
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
+
 This website uses [VitePress](https://vitepress.dev/) to generate static HTML from various Markdown files. You should familiarize yourself with the [Markdown extensions that VitePress supports](https://vitepress.dev/guide/markdown#features).
 
 There are three ways you can contribute to this website:

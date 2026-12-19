@@ -86,7 +86,7 @@ Handgehaltene Itemmodelle werden in der Regel für Werkzeuge und Waffen (Äxte, 
 
 == Quellcode
 
-<<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModModelProvider.java#handheld
+<<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModModelProvider.java#guidite_axe
 
 == Client Item
 
@@ -193,7 +193,7 @@ Um den in `ItemModelUtils.plainModel()` übergebenen `Identifier` zu erhalten, v
 
 == Vorschau
 
-<VideoPlayer src="/assets/develop/data-generation/item-model/flashlight_turning_on.webm">Taschenlampe ein- und ausschalten</VideoPlayer>
+![Taschenlampe ein- und ausschalten](/assets/develop/data-generation/item-model/flashlight_turning_on.webm)
 
 ::::
 

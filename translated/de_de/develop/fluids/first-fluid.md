@@ -12,13 +12,14 @@ authors:
   - Earthcomputer
   - florensie
   - Fusion-Flux
-  - InfinityChances
+  - infinitychances
   - Kilip1000
   - MaxURhino
+  - NotNightSky
   - SolidBlock-cn
   - SuperSoupr
-  - Virtuoel
   - UpcraftLP
+  - Virtuoel
 authors-nogithub:
   - alfiejfs
   - salvopelux
@@ -47,10 +48,6 @@ Achte besonders auf die folgenden Methoden:
 Wenn wir all das zusammenfassen, erhalten wir folgende Klasse:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
-
-Innerhalb von `AcidFluid` werden wir zwei Unterklassen für die Flüssigkeiten `Source` und `Flowing` erstellen.
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
 
 ### Flüssigkeiten registrieren {#registering-fluids}
 
@@ -94,10 +91,6 @@ Flüssigkeiten werden in Minecraft normalerweise in Eimern aufbewahrt. Schauen w
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#acid_bucket
 
-Überschreibe dann diese Methode in `AcidFluid`, um deinen Eimer mit der Flüssigkeit zu verknüpfen:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#bucket
-
 Denke daran, dass Items eine Übersetzung, eine [Textur](../items/first-item#adding-a-texture), ein [Modell](../items/first-item#adding-a-model) und ein [Client-Item](../items/first-item#creating-the-client-item) mit dem Namen `acid_bucket` benötigen, damit sie korrekt dargestellt werden. Eine Beispiel-Textur ist unten aufgeführt.
 
 <DownloadEntry visualURL="/assets/develop/fluids/acid_bucket.png" downloadURL="/assets/develop/fluids/acid_bucket_small.png">Textur</DownloadEntry>
@@ -113,8 +106,6 @@ Benutzer von [Datengenerierung](../data-generation/tags) möchten möglicherweis
 :::
 
 Da eine Flüssigkeit im fließenden und im ruhenden Zustand als zwei getrennte Blöcke betrachtet wird, wird häufig ein Tag verwendet, um beide Zustände gemeinsam zu überprüfen. Wir erstellen ein Flüssigkeits-Tag in `data/example-mod/tags/fluid/acid.json`:
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
 
 ::: tip
 
@@ -140,7 +131,7 @@ Der Einfachheit halber verwendet diese Demo `BlockTintSources.constant`, um der 
 
 :::
 
-Füge die folgenden Zeilen zu deinem `ClientModInitializer` hinzu, um ein `FluidModel.Unbaked` zu erstellen, das zwei `Material` für die Texturen – eines für die ruhende Quelle und eines für die fließende Flüssigkeit – sowie eine Blockfärbungs-Quelle für die Farbe, mit der es eingefärbt werden soll, verwendet.
+Füge die folgenden Zeilen zu deinem `ClientModInitializer` hinzu, um ein `FluidModel.Unbaked` zu erstellen. Es nimmt drei `Material`-Objekte für die Texturen entgegen – eines für die ruhige Quelle, eines für die fließende Flüssigkeit und eines für die Flüssigkeitsüberlagerung – sowie eine Blockfarbquelle für die Farbe, mit der es eingefärbt werden soll.
 
 <<< @/reference/latest/src/client/java/com/example/docs/appearance/ExampleModAppearanceClient.java#fluid_texture
 

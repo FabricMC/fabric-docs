@@ -12,9 +12,11 @@ Tools are essential for survival and progression, allowing players to gather res
 ## Creating a Tool Material {#creating-a-tool-material}
 
 ::: info
+
 If you're creating multiple tool materials, consider using an `Enum` to store them. Vanilla does this in the `ToolMaterials` class, which stores all the tool materials that are used in the game.
 
 This class can also be used to determine your tool material's properties in relation to vanilla tool materials.
+
 :::
 
 You can create a tool material by creating a new class that inherits it - in this example, I'll be creating "Guidite" tools:
@@ -33,47 +35,47 @@ The tool material tells the game the following information:
 
 - ### Mining Speed - `getSpeed()` {#mining-speed}
 
-    If the tool is used to break blocks, how fast should it break the blocks?
+  If the tool is used to break blocks, how fast should it break the blocks?
 
-    For reference purposes, the diamond tool material has a mining speed of `8.0F` whilst the stone tool material has a mining speed of `4.0F`.
+  For reference purposes, the diamond tool material has a mining speed of `8.0F` whilst the stone tool material has a mining speed of `4.0F`.
 
-    **Example**
+  **Example**
 
-    @[code transcludeWith=:::3](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
+  @[code transcludeWith=:::3](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
 
 - ### Attack Damage - `getAttackDamageBonus()` {#attack-damage}
 
-    How many points of damage should the tool do when used as a weapon against another entity?
+  How many points of damage should the tool do when used as a weapon against another entity?
 
-    **Example**
+  **Example**
 
-    @[code transcludeWith=:::4](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
+  @[code transcludeWith=:::4](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
 
 - ### Mining Level - `getIncorrectBlocksForDrops()` {#mining-level}
 
-    What blocks can be broken by this tool? Can it mine diamonds?
+  What blocks can be broken by this tool? Can it mine diamonds?
 
-    A mining level of 3+ is needed to require obsidian whilst a level of 2 is required to mine diamonds.
+  A mining level of 3+ is needed to require obsidian whilst a level of 2 is required to mine diamonds.
 
-    **Example**
+  **Example**
 
-    @[code transcludeWith=:::5](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
+  @[code transcludeWith=:::5](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
 
 - ### Enchantability - `getEnchantmentValue()` {#enchantability}
 
-    How easy is it to get better and higher level enchantments with this item? For reference, Gold has an enchantability of 22 whilst Netherite has an enchantability of 15.
+  How easy is it to get better and higher level enchantments with this item? For reference, Gold has an enchantability of 22 whilst Netherite has an enchantability of 15.
 
-    **Example**
+  **Example**
 
-    @[code transcludeWith=:::6](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
+  @[code transcludeWith=:::6](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
 
 - ### Repair Ingredient(s) - `getRepairIngredient()` {#repair-ingredient}
 
-    What item or items are used to repair the tool?
+  What item or items are used to repair the tool?
 
-    **Example**
+  **Example**
 
-    @[code transcludeWith=:::7](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
+  @[code transcludeWith=:::7](@/reference/1.20.4/src/main/java/com/example/docs/item/tool/GuiditeMaterial.java)
 
 Once you have created your tool material and tweaked it to your likings, you can create an instance of it to be used in the tool item constructors.
 

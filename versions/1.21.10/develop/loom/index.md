@@ -19,14 +19,16 @@ Loom provides utilities to install Minecraft and mods in a development environme
 Loom supports _all_ versions of Minecraft, even those not officially supported by Fabric API, because it is version-independent.
 
 ::: warning IMPORTANT
+
 This page is a reference of all options and features of Loom. If you are just getting started, please read the [Introduction to Fabric](../).
+
 :::
 
 ## Depending on Subprojects {#subprojects}
 
 While setting up a multi-project build that depends on another Loom project, you should use the `namedElements` configuration when depending on the other project. By default, a project's "outputs" are remapped to intermediary names. The `namedElements` configuration contains the project outputs that have not been remapped.
 
-```groovy
+```gradle
 dependencies {
  implementation project(path: ":name", configuration: "namedElements")
 }
@@ -34,7 +36,7 @@ dependencies {
 
 If you are using split source sets in a multi-project build, you will also need to add a dependency for the other project's client source set.
 
-```groovy
+```gradle
 dependencies {
  clientImplementation project(":name").sourceSets.client.output
 }
@@ -48,7 +50,7 @@ The following snippet from a `build.gradle` file shows how you can enable this f
 
 Minecraft 1.18 (1.19 recommended), Loader 0.14 and Loom 1.0 or later are required to split the client and common code.
 
-```groovy
+```gradle
 loom {
  splitEnvironmentSourceSets()
 

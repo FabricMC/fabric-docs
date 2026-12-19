@@ -2,20 +2,19 @@
 title: Creating Commands
 description: Create commands with complex arguments and actions.
 authors:
+  - Atakku
   - dicedpixels
+  - haykam821
   - i509VCB
-  - pyrofab
-  - natanfudge
   - Juuxel
-  - solidblock
   - modmuss50
-  - technici4n
-  - atakku
-  - haykam
   - mschae23
-  - treeways
+  - natanfudge
+  - Pyrofab
+  - SolidBlock-cn
+  - Technici4n
+  - Treeways
   - xpple
-
 search: false
 ---
 
@@ -23,10 +22,10 @@ Creating commands can allow a mod developer to add functionality that can be use
 teach you how to register commands and the general command structure of Brigadier.
 
 ::: info
-Brigadier is a command parser and dispatcher written by Mojang for Minecraft. It is a tree-based command library where
+
+[Brigadier](https://github.com/Mojang/brigadier) is an open-source command parser and dispatcher written by Mojang for Minecraft. It is a tree-based command library where
 you build a tree of commands and arguments.
 
-Brigadier is open-source: <https://github.com/Mojang/brigadier>
 :::
 
 ## The `Command` Interface {#the-command-interface}
@@ -74,7 +73,9 @@ Command<ServerCommandSource> command = context -> {
 Commands are registered within the `CommandRegistrationCallback` provided by the Fabric API.
 
 ::: info
-For information on registering callbacks, please see the [Events](../events) guide.
+
+For information on registering callbacks, please see the [Events](../events/) guide.
+
 :::
 
 The event should be registered in your mod's initializer.
@@ -173,6 +174,7 @@ Command redirects - also known as aliases - are a way to redirect the functional
 ### Can I Register Commands at Runtime? {#can-i-register-commands-at-runtime}
 
 ::: warning
+
 You can do this, but it is not recommended. You would get the `CommandManager` from the server and add anything commands
 you wish to its `CommandDispatcher`.
 
@@ -181,11 +183,13 @@ using `CommandManager.sendCommandTree(ServerPlayer)`.
 
 This is required because the client locally caches the command tree it receives during login (or when operator packets
 are sent) for local completions-rich error messages.
+
 :::
 
 ### Can I Unregister Commands at Runtime? {#can-i-unregister-commands-at-runtime}
 
 ::: warning
+
 You can also do this, however, it is much less stable than registering commands at runtime and could cause unwanted side
 effects.
 
@@ -194,4 +198,7 @@ command tree to every player again using `sendCommandTree(ServerPlayer)`.
 
 If you don't send the updated command tree, the client may think a command still exists, even though the server will
 fail execution.
+
 :::
+
+<!---->

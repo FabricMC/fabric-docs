@@ -1,6 +1,8 @@
 ---
 title: 명령어 인수
 description: 복잡한 인수를 가진 명령어를 만드는 방법을 알아보세요.
+
+# TODO: add authors
 ---
 
 인수는 대부분의 명령어에서 사용됩니다. 인수는 항상 필수적이진 않습니다. 다시 말해, 어떤 인수는 값을 입력하지 않더라도 명령어가 정상 작동한다는 의미입니다. 하나의 노드는 여러 개의 타입을 가질 수 있지만, 타입이 모호해지면 오류의 원인이 될 수 있으므로 그런 경우는 최대한 피해야 합니다.
@@ -37,7 +39,7 @@ description: 복잡한 인수를 가진 명령어를 만드는 방법을 알아�
 
 예를 들어, `{x, y, z}` 형태로 입력된 문자열을 `BlockPos`로 변환해보겠습니다.
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### 사용자 정의 인수 타입의 등록 {#registering-custom-argument-types}
 

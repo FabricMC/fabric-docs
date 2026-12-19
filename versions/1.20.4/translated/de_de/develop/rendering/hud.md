@@ -7,7 +7,7 @@ authors:
 search: false
 ---
 
-Wir haben bereits auf der Seite [Grundlegende Rendering-Konzepte](./basic-concepts) und [Den Zeichenkontext verwenden](./draw-context) kurz über das Rendern von Dingen auf dem Hud gesprochen, daher beschränken wir uns auf dieser Seite auf das Event `HudRenderCallback` und den Parameter `deltaTick`.
+Wir haben bereits auf der Seite [Grundlegende Rendering-Konzepte](./basic-concepts) und [Den Zeichenkontext verwenden](./gui-graphics) kurz über das Rendern von Dingen auf dem Hud gesprochen, daher beschränken wir uns auf dieser Seite auf das Event `HudRenderCallback` und den Parameter `deltaTick`.
 
 ## HudRenderCallback
 
@@ -17,7 +17,7 @@ Um dieses Event zu registrieren, kannst du einfach `HudRenderCallback.EVENT.regi
 
 Der Zeichenkontext kann verwendet werden, um auf die verschiedenen Rendering-Utilities zuzugreifen, die vom Spiel zur Verfügung gestellt werden, und um auf den Rohmatrix-Stapel zuzugreifen.
 
-Du solltest dir die Seite [Den Zeichenkontext verwenden](./draw-context) ansehen, um mehr über den Zeichenkontext zu erfahren.
+Du solltest dir die Seite [Den Zeichenkontext verwenden](./gui-graphics) ansehen, um mehr über den Zeichenkontext zu erfahren.
 
 ### DeltaTick
 
@@ -25,6 +25,6 @@ Der Parameter `deltaTick` ist die Zeit seit dem letzten Frame in Sekunden. Dies 
 
 Nehmen wir an, du möchtest eine Farbe im Laufe der Zeit auslöschen. Dazu kannst du den Parameter `deltaTick` verwenden.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/client/java/com/example/docs/rendering/HudRenderingEntrypoint.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/client/java/com/example/docs/rendering/HudRenderingEntrypoint.java)
 
 ![](/assets/develop/rendering/hud-rendering-deltatick.webp)

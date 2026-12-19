@@ -2,9 +2,9 @@ name: Build
 
 on:
   pull_request:
-    types: [opened, ready_for_review, synchronize]
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 concurrency:
@@ -12,40 +12,83 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  versions:
+    runs-on: ubuntu-24.04
+    outputs:
+      latest: ${{ steps.versions.outputs.latest }}
+      versions: ${{ steps.versions.outputs.versions }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/setup@v3.2.0
+      - id: versions
+        run: |
+          versions="$(pnpm run build --list)"
+          echo versions="${versions}" >>"${GITHUB_OUTPUT}"
+
+          latest="$(echo "${versions}" | jq -r ".[0]")"
+          echo latest="${latest}" >>"${GITHUB_OUTPUT}"
+
   docs:
     runs-on: ubuntu-24.04
+    needs:
+      - versions
+    strategy:
+      matrix:
+        version: ${{ fromJSON(needs.versions.outputs.versions) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+          filter: blob:none
+      - run: git checkout HEAD .
+      - uses: pnpm/setup@v3.2.0
+      - run: pnpm run build ${{ matrix.version }}
+      - if: matrix.version != needs.versions.outputs.latest
+        run: |
+          find public/assets -mindepth 1 -maxdepth 1 -type d | while read -r d; do
+            rm -rf ".vitepress/.versions/${{ matrix.version }}/assets/$(basename "${d}")"
+          done
+      - uses: actions/upload-artifact@v7.0.2
         with:
-          node-version-file: .nvmrc
-      - uses: pnpm/action-setup@58e6119fe4f3092a76a7771efb55e04d25b6b26f
+          name: ${{ matrix.version }}
+          path: .vitepress/.versions/${{ matrix.version }}
+          retention-days: 1
+
+  merge:
+    runs-on: ubuntu-24.04
+    needs:
+      - docs
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/setup@v3.2.0
+      - run: mkdir .vitepress/.versions
+      - uses: actions/download-artifact@v8.0.2
         with:
-          run_install: true
-      - run: pnpm build
+          path: .vitepress/.versions/
+          pattern: "*"
+      - run: pnpm run build --skip-build
       - if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6.0.0
       - if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5.0.0
         with:
-          path: ./.vitepress/dist
+          path: .vitepress/dist
 
   mod:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: 25
+      - uses: ./.github/actions/setup-maven-central-mirror
       - run: ./gradlew build --stacktrace --warning-mode fail
-        working-directory: ./reference
+        working-directory: reference
       - run: ./gradlew runDatagen --stacktrace --warning-mode fail
-        working-directory: ./reference
+        working-directory: reference
       - if: failure()
-        uses: FabricMCBot/publish-checkstyle-report@4627c82002aa370b6cb2a3140f34c7a8c55a5297
+        uses: Juuxel/publish-checkstyle-report@v3.0.0
         with:
           reports: reference/**/build/reports/checkstyle/*.xml
       # require clean working directory
@@ -61,22 +104,24 @@ jobs:
   client_game_test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: 25
+      - run: sudo apt-get update
+      - run: sudo apt-get install -y mesa-vulkan-drivers
       - run: ./gradlew runProductionClientGameTest
         # #endregion automatic_testing_game_test_3
-        working-directory: ./reference
+        working-directory: reference
         # #region automatic_testing_game_test_3
-      - if: always()
-        uses: actions/upload-artifact@v4
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7.0.2
         with:
           path: build/run/clientGameTest/screenshots
         # #endregion automatic_testing_game_test_3
-      - if: always()
-        uses: actions/upload-artifact@v4
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7.0.2
         with:
           path: reference/build/run/clientGameTest/screenshots
 
@@ -84,7 +129,7 @@ jobs:
     runs-on: ubuntu-24.04
     if: github.event_name != 'pull_request'
     needs:
-      - docs
+      - merge
       - mod
       - client_game_test
     permissions:
@@ -92,7 +137,7 @@ jobs:
       id-token: write
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

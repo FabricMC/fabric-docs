@@ -5,3 +5,6 @@
 
 [build.environment]
   NODE_OPTIONS = "--max-old-space-size=4096"
+
+[context.deploy-preview]
+  command = "pnpm run build latest"

@@ -2,17 +2,20 @@
 title: Recipe Generation
 description: A guide to setting up recipe generation with datagen.
 authors:
+  - MarcusElg
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
-  - mcrafterzz
   - jmanc3
-
 search: false
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 Make sure you've completed the [datagen setup](./setup) process first.
+
 :::
 
 ## Setup {#setup}
@@ -38,7 +41,9 @@ For a shaped recipe, you define the shape using a `String`, then define what eac
 @[code lang=java transcludeWith=:::datagen-recipes:shaped](@/reference/1.21.1/src/client/java/com/example/docs/datagen/ExampleModRecipeProvider.java)
 
 ::: tip
+
 There's a lot of helper methods for creating common recipes. Check out what `RecipeProvider` has to offer! Use `Alt + 7` in IntelliJ to open the structure of a class, including a method list.
+
 :::
 
 ## Other Recipes {#other-recipes}

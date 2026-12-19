@@ -2,7 +2,6 @@ package com.example.docs.rendering;
 
 import org.joml.Matrix3x2fStack;
 
-import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 
 import net.fabricmc.api.ClientModInitializer;
@@ -18,13 +17,13 @@ public class RenderingConceptsEntrypoint implements ClientModInitializer {
 	public void onInitializeClient() {
 		// "A Practical Example: Rendering a Triangle Strip"
 		// #region registration
-		HudElementRegistry.addLast(Identifier.fromNamespaceAndPath(ExampleMod.MOD_ID, "last_element"), this.hudLayer());
+		HudElementRegistry.addLast(ExampleMod.id("last_element"), this.hudLayer());
 		// #endregion registration
 	}
 
 	// #region hud_layer
 	private HudElement hudLayer() {
-		return (graphics, deltaTracker) -> {
+		return (graphics) -> {
 			// #endregion hud_layer
 
 			if (false) {
@@ -36,7 +35,7 @@ public class RenderingConceptsEntrypoint implements ClientModInitializer {
 			Matrix3x2fStack matrices = graphics.pose();
 
 			// Store the total tick delta in a field, so we can use it later.
-			this.totalTickProgress += deltaTracker.getGameTimeDeltaPartialTick(true);
+			this.totalTickProgress += graphics.deltaTracker().getGameTimeDeltaPartialTick(true);
 
 			// Push a new matrix onto the stack.
 			matrices.pushMatrix();

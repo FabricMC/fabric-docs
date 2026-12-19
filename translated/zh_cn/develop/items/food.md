@@ -39,6 +39,8 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 
 与 [创建你的第一个物品](./first-item) 类似，该示例将使用上述的组件：
 
+<<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#poisonous_apple
+
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#poisonous_apple
 
 这会让物品：
@@ -46,4 +48,4 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 - 总是可食用，无论饥饿值均可以吃。
 - 吃完会总会给予 6 秒中毒 II。
 
-<VideoPlayer src="/assets/develop/items/food_0.webm">吃 Poisonous Apple</VideoPlayer>
+![食用毒苹果](/assets/develop/items/food_0.webm)
