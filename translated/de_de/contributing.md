@@ -3,6 +3,8 @@ title: Beitragsrichtlinen
 description: Richtlinien zur Beitragserstellung für die Fabric-Dokumentation
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
+
 Diese Website nutzt [VitePress](https://vitepress.dev/) um statisches HTML von den verschiedenen Markdown-Dateien zu generrieren. Du solltest dich mit den [Markdown-Erweiterungen vertraut machen, die VitePress unterstützt](https://vitepress.dev/guide/markdown#features).
 
 Du hast drei Möglichkeiten, zu dieser Website beizutragen:
@@ -11,7 +13,7 @@ Du hast drei Möglichkeiten, zu dieser Website beizutragen:
 - [Inhalte beitragen](#contributing-content)
 - [Zum Framework beitragen](#contributing-framework)
 
-Alle Beiträge müssen unseren [Stilrichtlinien](#style-guidelines) entsprechen.
+Alle Beiträge müssen unseren [Stilrichtlinien](#stilrichtlinien) entsprechen.
 
 ## Übersetzen der Dokumentation {#translating-documentation}
 

@@ -13,7 +13,9 @@ description: 복잡한 인수를 가진 명령어를 만드는 방법을 알아�
 
 이런 경우에는, `/command_with_arg` 명령어 다음에 정수를 입력해야 합니다. 예를 들어, 만약 `/command_with_arg 3`를 실행하면, 다음과 같은 피드백 메시지를 받을 것입니다:
 
-> Called /command_with_arg with value = 3
+```text
+Called /command_with_arg with value = 3
+```
 
 만약 `/command_with_arg` 를 아무런 인수 없이 실행하면, 명령어가 올바르게 작동하지 않을 것입니다.
 

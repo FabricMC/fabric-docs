@@ -13,7 +13,9 @@ La maggior parte dei comandi usa i parametri. A volte possono essere opzionali, 
 
 In questo caso, dopo il testo del comando `/command_with_arg`, dovresti scrivere un intero. Per esempio, se eseguissi `/command_with_arg 3`, otterresti come risposta il messaggio:
 
-> Called /command_with_arg with value = 3
+```text
+Called /command_with_arg with value = 3
+```
 
 Se scrivessi `/command_with_arg` senza parametri, non sarebbe possibile fare il parsing del comando correttamente.
 

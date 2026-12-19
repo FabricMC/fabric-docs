@@ -34,5 +34,3 @@ Minecraft — це гра, яка постійно розвивається, н�
 - [_Minecraft: Java Edition 26.3_ у блозі Minecraft](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-3) є офіційним оглядом функцій, представлених у 26.3.
 - [_Java Edition 26.3_ на Вікі Minecraft](https://minecraft.wiki/w/Java_Edition_26.3) — це неофіційний короткий виклад умісту оновлення.
 - [Праймер NeoForge міграції мода Minecraft із версії 26.2 -> 26.3](https://docs.neoforged.net/primer/docs/26.3/) охоплює процес переходу з версії 26.2 на 26.3, зосереджуючись виключно на змінах у стандартному коді.
-
-<!---->

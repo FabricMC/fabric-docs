@@ -43,9 +43,7 @@ O contêiner de entrada é uma subclasse anonima de `SimpleContainer`, que chama
 
 Para ver se alguma receita corresponde, nós vamos primeiro assegurar que nós estamos no nível servidor, assim que os clientes não sabem quais receitas existem. Então, nós vamos buscar pelo `RecipeManager` via `serverLevel.recipeAccess()`.
 
-:::details Uma observação: Sincronia de Receitas
-
-> Se o cliente não sabe quais receitas existem, então como o livro de receitas funciona?
+:::details Se o cliente não sabe quais receitas existem, então como o livro de receitas funciona?
 
 Fico feliz que perguntou. O servidor conta ao cliente quais receitas existem baseado em quais receitas você desbloqueou (feito ao atender certos critérios descritos no Advancement JSON da receita, como, por exemplo, obter um item ou entrar na água (para barcos)). No entando, isso é meio incomodativo para mods visualizadores de receitas, que idealmente gostariam de ver todas as receitas disponíveis, mas podem ver apenas as receitas que o cliente recebe do servidor. Para contornar isso, nós podemos [usar o Fabric API para sincronizar nossas receitas](../recipes/custom-recipe-types#recipe-synchronization).
 

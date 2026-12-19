@@ -13,7 +13,9 @@ Argumentos são usados na maioria dos comandos. Algumas vezes eles podem ser opc
 
 Nesse caso, após o texto do comando `/command_with_arg`, você deve digitar um número inteiro. Por exemplo, se você executar `/command_with_arg 3`, você vai receber a mensagem de feedback:
 
-> Called /command_with_arg with value = 3
+```text
+Called /command_with_arg with value = 3
+```
 
 Se você digitar `/command_with_arg` sem argumentos, o comando não poderá ser analisado corretamente.
 

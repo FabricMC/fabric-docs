@@ -36,7 +36,7 @@ authors-nogithub:
 
 ### Власноруч {#manually-enabling-data-generation}
 
-По-перше, нам потрібно ввімкнути генерацію даних у файлі `build.gradle`.
+По-перше, нам потрібно ввімкнути генерацію даних у файлі `build.gradle`. Обов’язково замініть `example-mod` на ID вашого мода.
 
 <<< @/reference/build.gradle#datagen_setup_configure
 

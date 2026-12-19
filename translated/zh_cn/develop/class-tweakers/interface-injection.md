@@ -103,8 +103,6 @@ inject-interface    <targetClassName>    <injectedInterfaceName>
 
 :::
 
-<!---->
-
 现在，新增的方法可以直接在被注入接口的类实例上使用：
 
 <<< @/reference/latest/src/main/java/com/example/docs/interface_injection/ExampleModInterfaceInjection.java#interface_injection_using_added_method

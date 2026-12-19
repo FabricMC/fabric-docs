@@ -125,4 +125,4 @@ Puoi usare il metodo `lightLevel` per impostare il livello di luce emessa dal bl
 
 Quando avrai completato tutto, il risultato finale dovrebbe avere il seguente aspetto:
 
-![Blocco di Lampada di Prismarino nel gioco](/assets/develop/blocks/blockstates_3.webm)
+![Lampada di prismarino nel gioco](/assets/develop/blocks/blockstates_3.webm)

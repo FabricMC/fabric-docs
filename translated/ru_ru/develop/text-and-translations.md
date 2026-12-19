@@ -8,7 +8,7 @@ resources:
   https://docs.neoforged.net/docs/resources/client/i18n/: Интернационализация и локализация - Документация NeoForge (кроме datagen)
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [br, ColorSwatch, u] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [br, ColorSwatch, u] } } -->
 
 Всякий раз, когда Minecraft отображает текст в игре, он, вероятно, определяется с помощью объекта `Component`.
 Этот пользовательский тип используется вместо `String` для обеспечения более сложного форматирования,

@@ -147,7 +147,9 @@ Das Tag `textures` enthält die Texturen des Modells in Form einer Bezeichnung o
 3. `<texture_variable>`: _String_. Es erstellt eine Variable und weist eine Textur zu. Kann später mit dem Präfix `#` referenziert werden (z.B., `"top": "namespace:path"` ⇒ `#top`)
 
 :::warning WICHTIG
+
 `<layerN>` funktioniert nur, wenn `parent` als `item/generated` gesetzt ist!
+
 :::
 
 ### GUI Licht {#gui-light}

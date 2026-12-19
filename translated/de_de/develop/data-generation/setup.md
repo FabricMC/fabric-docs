@@ -36,7 +36,7 @@ Wenn der Datengenerator aktiviert ist, solltest du eine "Data Generation" Laufko
 
 ### Manuell {#manually-enabling-data-generation}
 
-Zuerst müssen wir den Datengenerator in der Datei `build.gradle` aktivieren.
+Zuerst müssen wir den Datengenerator in der Datei `build.gradle` aktivieren. Achte darauf, `example-mod` durch deine Mod-ID zu ersetzen.
 
 <<< @/reference/build.gradle#datagen_setup_configure
 

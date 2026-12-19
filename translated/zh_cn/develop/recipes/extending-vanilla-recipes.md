@@ -90,7 +90,8 @@ resources:
 
 :::
 
-_嘘，别告诉任何人！ >:)_
+<!-- Shhh, don't tell anyone! >:) -->
+
 ![我在这碗炖菜里加了好多伤害药水](/assets/develop/recipes/stew_spiking.png)
 
 ## 切石机 {#stonecutter}

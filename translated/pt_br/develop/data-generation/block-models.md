@@ -142,15 +142,15 @@ Sobrescreva igualmente o método `canBeReplaced()`, caso contrário você não p
 
 E está pronto! Você pode testar o bloco e colocá-lo dentro do jogo.
 
-### Modelo de Bloco Parente {#parent-block-model}
+### Modelo de Bloco Pai {#parent-block-model}
 
-Agora, vamos criar um modelo de bloco parente. Ele irá determinar o tamanho, a posição na mão ou em outros slots e as coordenadas `x` e `y` da textura.
+Agora, vamos criar um modelo de bloco pai. Ele irá determinar o tamanho, a posição na mão ou em outros slots e as coordenadas `x` e `y` da textura.
 É recomendado usar um editor como [Blockbench](https://www.blockbench.net/) para isso, pois criá-lo manualmente é um processo realmente tedioso. Ele deve se parecer com isso:
 
 <<< @/reference/latest/src/main/resources/assets/example-mod/models/block/vertical_slab.json
 
 Veja [como estados de bloco são formatados](https://pt.minecraft.wiki/w/Defini%C3%A7%C3%A3o_de_estados_de_bloco/formato) para mais informações.
-Note as palavras-chave `#bottom`, `#top`, `#side`. Elas agem como variáveis que podem ser escolhidas por modelos que têm esse como parente:
+Note as palavras-chave `#bottom`, `#top`, `#side`. Elas agem como variáveis que podem ser escolhidas por modelos que têm esse como pai:
 
 ```json
 {
@@ -167,7 +167,7 @@ O valor `bottom` irá substituir o espaço reservado `#bottom` e assim por diant
 
 ### Modelo Personalizado {#custom-model}
 
-Outra coisa que precisará de uma instância é a classe `Model`. Ela representará o verdadeiro [modelo de bloco parente](#parent-block-model) dentro do nosso mod.
+Outra coisa que precisará de uma instância é a classe `Model`. Ela representará o verdadeiro [modelo de bloco pai](#parent-block-model) dentro do nosso mod.
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModModelProvider.java#custom_model
 
@@ -194,7 +194,7 @@ As faces `bottom` e `top` vão usar `oak_log_top.png`, os lados irão usar `oak_
 
 ::: warning
 
-Todas as `TextureSlot`s no TextureMapping **devem** combinar com todas as `TextureSlot`s no seu modelo de bloco parente!
+Todas as `TextureSlot`s no TextureMapping **devem** combinar com todas as `TextureSlot`s no seu modelo de bloco pai!
 
 :::
 

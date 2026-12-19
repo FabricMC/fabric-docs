@@ -13,7 +13,9 @@ description: 学习如何创建带有复杂参数的命令。
 
 在这个例子中，在命令文本 `/command_with_arg` 之后，你需要输入一个整数。例如，如果运行 `/command_with_arg 3`，会收到反馈消息：
 
-> 已调用 /command_with_arg，其中 value = 3
+```text
+已调用 /command_with_arg，其中 value = 3
+```
 
 如果你在不带参数的情况下输入 `/command_with_arg` ，该命令将无法被正确解析。
 

@@ -58,7 +58,9 @@ Per aggiungere un tag forzatamente ignorando il formato errato, usa `forceAddTag
 
 I tag creati dalla tua mod dovrebbero essere accompagnati da traduzioni, cosicché altre mod - come le anteprime di ricette - possano mostrarne il nome correttamente. Se uno dei tuoi tag mancasse di traduzione, potresti leggere un avviso simile al seguente nei log:
 
-> Dev warning - Untranslated Item Tags detected. Please translate your item tags so other mods such as recipe viewers can properly display your tag's name.
+```text
+Dev warning - Untranslated Item Tags detected. Please translate your item tags so other mods such as recipe viewers can properly display your tag's name.
+```
 
 Seguiremo la [guida per la generazione di traduzioni](./translations) per aggiungere una traduzione per il nostro tag. Usando lo stesso costruttore di traduzioni, passiamo la `TagKey` e il nome visualizzato:
 

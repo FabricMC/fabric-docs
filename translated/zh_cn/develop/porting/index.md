@@ -34,5 +34,3 @@ Minecraft 是不断发展中的游戏，新的版本改变游戏的同时也会�
 - [Minecraft 博客上的 _Minecraft: Java Edition 26.3_](https://www.minecraft.net/zh-hans/article/minecraft-java-edition-26-3)是 26.3 引入的功能的官方概述。
 - [Minecraft Wiki 上的“Java版26.3”](https://zh.minecraft.wiki/w/Java%E7%89%8826.3)是此次更新内容的非官方总结。
 - [NeoForge 的 _Minecraft 26.2 -> 26.3 Mod Migration Primer_](https://docs.neoforged.net/primer/docs/26.3/) 涵盖从 26.2 迁移到 26.3，仅关注原始代码更改。
-
-<!---->
