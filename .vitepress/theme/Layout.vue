@@ -45,14 +45,21 @@ useEventListener("click", (event) => {
   }
 
   const tab = event.target.closest(".plugin-tabs--tab");
-  if (!tab) return;
+  if (!tab) {
+    return;
+  }
 
   nextTick(attachZoom);
   const tabId = tab.getAttribute("aria-controls");
-  if (!tabId) return;
-  const panel = document.getElementById(tabId);
+  if (!tabId) {
+    return;
+  }
 
-  if (!(panel instanceof HTMLDivElement)) return;
+  const panel = document.getElementById(tabId);
+  if (!(panel instanceof HTMLDivElement)) {
+    return;
+  }
+
   codeBus.emit(panel);
 });
 </script>

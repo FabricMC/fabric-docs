@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { usePreferredReducedMotion, useEventListener, useEventBus } from "@vueuse/core";
+import { useEventBus, usePreferredReducedMotion } from "@vueuse/core";
 import { onContentUpdated, useData } from "vitepress";
 import { VPIcon } from "vitepress/theme";
 import { computed, nextTick, onUnmounted, ref } from "vue";
@@ -140,7 +140,7 @@ const processCodeBlocks = async (blocks: NodeListOf<HTMLDivElement> | null) => {
 
   const codeBlocks =
     blocks
-    ?? document.querySelectorAll<HTMLDivElement>("div.vp-doc:not(.slot) div[class*='language-']");
+    || document.querySelectorAll<HTMLDivElement>("div.vp-doc:not(.slot) div[class*='language-']");
 
   for (const codeBlock of codeBlocks) {
     const originalCopyButton = codeBlock.querySelector<HTMLButtonElement>("button.copy");
@@ -175,7 +175,10 @@ const processCodeBlocks = async (blocks: NodeListOf<HTMLDivElement> | null) => {
 };
 
 const processTabCodeBlocks = async (panel: HTMLDivElement | null) => {
-  if (!panel) return;
+  if (!panel) {
+    return;
+  }
+
   const codeBlocks = panel.querySelectorAll<HTMLDivElement>("div[class*='language-']");
   await processCodeBlocks(codeBlocks);
 };
