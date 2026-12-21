@@ -264,7 +264,7 @@ export const getLocaleConfig = () => {
           },
           {
             text: resolver("nav.contribute"),
-            link: `${l === "en_us" ? "" : `/${l}`}/contributing`,
+            link: l === "en_us" ? "/contributing" : `/${l}/translations`,
           },
           {
             text: resolver("nav.repo"),
