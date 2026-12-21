@@ -8,7 +8,7 @@ resources:
   https://docs.neoforged.net/docs/resources/client/i18n/: I18n and L10n - NeoForge 文档（datagen 除外）
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [br, ColorSwatch, u] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [br, ColorSwatch, u] } } -->
 
 Minecraft 不论何时在游戏内显示文本，都是使用 `Component` 对象定义的。使用这种自定义的类型而非 `String`，是为了允许更多高级的格式化，包括颜色、加粗、混淆和点击事件。这样还能够容易地访问翻译系统，使得将任何 UI 元素翻译成不同语言都变得容易。
 

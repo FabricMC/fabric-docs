@@ -44,6 +44,12 @@ Un progresso è composto di alcune componenti diverse. Assieme ai requisiti, det
 
 Ecco un semplice progresso per aver ottenuto un blocco di terra:
 
+::: tip
+
+Questo è un progresso senza genitori, per cui usiamo `rootDisplay` per configurarne lo sfondo. I progressi con genitori useranno `display`.
+
+:::
+
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#datagen_advancements_simple_advancement
 
 :::details Output JSON
@@ -85,6 +91,14 @@ Affinché questo progresso sia completato, sarà ora necessario che tutti i crit
 Sono disponibili altri tipi di premi, eccone alcuni:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#reward_types
+
+::: warning
+
+Qui è stato usato un congegno temporaneo per evitare che il gioco vada in crash quando la tabella dei loot non è ancora stata generata.
+
+<<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#terrible_workaround
+
+:::
 
 ## Criteri Personalizzati {#custom-criteria}
 

@@ -105,8 +105,6 @@ authors:
 
 ![Чотири кроки, які показують розташування вершин на екрані для утворення двох трикутників](/assets/develop/rendering/concepts-practical-example-draw-process.png)
 
-Оскільки в цьому прикладі ми малюємо HUD, ми використаємо подію `HudRenderCallback`:
-
 :::warning ВАЖЛИВЕ ОНОВЛЕННЯ
 
 Починаючи з 1.21.8, стек матриць, який передається для рендеру HUD, було змінено з `PoseStack` на `Matrix3x2fStack`. Більшість методів дещо відрізняються й більше не приймають параметр `z`, але поняття ті самі.
@@ -117,11 +115,11 @@ authors:
 
 :::
 
-**Реєстрація елемента:**
+Оскільки в цьому прикладі ми малюємо HUD, ми використаємо подію `HudRenderCallback`. Зареєструймо елемент:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#registration
 
-**Реалізація `hudLayer()`:**
+Це реалізація `hudLayer()`:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#hud_layer
 

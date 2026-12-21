@@ -9,23 +9,29 @@ Minecraft 有大量的声音供您选择。查看 `SoundEvents` 类以查看 Moj
 
 ## 在您的模组中使用声音{#using-sounds}
 
+::: important
+
 使用声音时请确保在逻辑服务端执行 `playSound()` 方法。
 
-在本例中，自定义交互式物品的 `interactLivingEntity()` 和 `useOn()` 方法用于播放“放置铜块”的声音和掠夺者的声音。
+:::
+
+在此示例中，自定义交互物品的 `interactLivingEntity()` 方法会播放掠夺者音效：
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#interact
 
-`playerSound()` 方法与 `LivingEntity` 对象一起使用。只需要指定 SoundEvent、音量（volume）和音高（pitch）。你还可以使用 level 实例中的 `playSound()` 方法以获得更高级别的控制。
+注意 `playSound()` 是如何在 `LivingEntity` 的实例上调用的。
+
+在另一个示例中，为了播放“放置铜块”音效，`useOn()` 在关卡实例本身上调用 `playSound()` 方法，并传入比之前更多的参数。由于此音效是[方块音效集](https://zh.minecraft.wiki/w/%E6%96%B9%E5%9D%97%E9%9F%B3%E6%95%88%E9%9B%86%E5%AE%9A%E4%B9%89%E6%A0%BC%E5%BC%8F)的一部分，我们将在播放前检查其是否存在。
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#use_on
 
-### 声音事件与声音组（SoundCategory）{#soundevent-and-soundcategory}
+### 声音事件与声音组（SoundCategory） {#soundevent-and-soundcategory}
 
 声音事件定义了播放哪个声音。播放声音事件（SoundEvent） 声音事件定义了播放哪个声音。 您也可以[注册您自己的声音事件](./custom)以包含您自己的声音。
 
 Minecraft 在游戏设置中有多个音频滑块。 `SoundCategory` 枚举类用于确定哪个滑块可以调整您声音的音量。
 
-### 音量和音调{#volume-and-pitch}
+### 音量和音调 {#volume-and-pitch}
 
 音量参数可能有些误导。在 `0.0f - 1.0f` 的范围内可以改变声音的实际音量。如果数字大于这个范围，将使用 `1.0f` 的音量，并且仅调整声音能听到的距离。通过 `volume * 16` 可以粗略算出方块距离。
 

@@ -2,6 +2,7 @@
 title: Schermate Personalizzate
 description: Impara come creare schermate personalizzate per la tua mod.
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -26,7 +27,7 @@ Dovresti prendere nota del fatto che:
 - I Widget non vengono creati nel costruttore perché la schermata non è stata ancora inizializzata a quel punto - e alcune variabili, come `width` e `height`, non sono ancora disponibili o non sono ancora accurate.
 - Il metodo `init` viene chiamato quando lo schermo viene inizializzato, e questo è il posto migliore per creare i widget.
   - Si aggiungono widget usando il metodo `addRenderableWidget`, che accetta qualsiasi widget disegnabile.
-- Il metodo `extractRenderState` viene chiamato ogni frame - da questo metodo puoi accedere all'estrattore dalle grafiche GUI e alla posizione del mouse.
+- Il metodo `extractRenderState` viene chiamato ogni frame - da questo metodo puoi accedere all'estrattore dalle grafiche GUI, e ottenere per esempio la posizione del mouse.
 
 Ad esempio, possiamo creare una semplice schermata che ha un pulsante e un'etichetta al di sopra.
 

@@ -105,7 +105,7 @@ Command<CommandSourceStack> command = context -> {
 
 ### 命令要求{#command-requirements}
 
-假如说你希望命令只有管理员可以执行，这时就要用到 `requires()` 方法。 `requires()` 方法有一个 `Predicate<S>` 参数，提供一个 `CommandSourceStack` 以检测并确定 `CommandSource` 能否执行命令。
+假如说你希望命令只有管理员可以执行，这时就要用到 `requires()` 方法。 `requires()` 方法有一个 `PermissionProviderCheck` 参数，它使用 `CommandSourceStack` 进行测试，并确定 `CommandSource` 是否可以执行该命令。作为原版示例，请参见 `Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)`。
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#required_command{3}
 
@@ -161,6 +161,8 @@ Brigadier [只会重定向有参数的命令节点](https://github.com/Mojang/br
 - 检查 `sendSuccess()` 方法 - 你可能忘记了提供第二个参数（一个布尔值）。还需要注意，从 Minecraft 1.20 开始，第一个参数是 `Supplier<Component>` 而不是 `Component`。
 
 - 命令应该返回整数：注册命令时，`executes()` 方法接受一个 `Command` 对象，通常是 lambda。这个 lambda 应该返回整数，而不是其他的类型。
+
+- 确保你的参数类型继承 `StringRepresentableArgument` 并注册到 `BuiltInRegistries#COMMAND_ARGUMENT_TYPE`，你的权限检查实现 `PermissionProviderCheck` 而不仅仅是 `Predicate`，并且你的建议实现 `SerializableCustomSuggestion` 并注册到 `BuiltInRegistries.COMMAND_SUGGESTION_TYPE`。或者，仅服务器建议可以使用 `SuggestionProviders.serverOnly`。
 
 ### 可以运行时注册命令吗？ {#can-i-register-commands-at-runtime}
 

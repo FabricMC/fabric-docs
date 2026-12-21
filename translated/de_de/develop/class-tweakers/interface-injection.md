@@ -106,8 +106,6 @@ Falls die Änderungen nicht sichtbar sind, kannst du versuchen, [die Datei zu va
 
 :::
 
-<!---->
-
 Die hinzugefügten Methoden können nun auf Instanzen der Klasse angewendet werden, in die das Interface injiziert wurde:
 
 <<< @/reference/latest/src/main/java/com/example/docs/interface_injection/ExampleModInterfaceInjection.java#interface_injection_using_added_method
