@@ -10,13 +10,13 @@ authors:
 
 ## Створення предмета {#creating-the-item}
 
-Створімо компостований предмет під назвою «Bone Marrow». Ми почнемо зі [створення предмета](./first-item), як і завжди:
+Створімо компостований предмет під назвою «Bone Marrow». Для початку, як зазвичай, [створюємо предмет](./first-item), а потім додаємо до нього компонент `Compostable` — або безпосередньо через `.component`, або за допомогою допоміжного методу `.compostable`, якщо ви посилаєтеся на `ResourceKey<ContextIntProvider>`:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#bone_marrow_resource
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#bone_marrow
 
-Щоб зробити його компостованим, ми додамо реєстр `CompostableRegistry.INSTANCE` з Fabric API Реєстрації:
+Або ж, якщо ми не самі реєструємо предмет, можна скористатися подією `DefaultItemComponentEvents.MODIFY` з Fabric API Предметів:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#compostable_item
 
@@ -26,4 +26,4 @@ authors:
 
 Ось як це виглядає під час використання в компостері:
 
-<VideoPlayer src="/assets/develop/items/using_bone_marrow.webm">Використання Bone Marrow в компостері</VideoPlayer>
+![Використання Bone Marrow як компост](/assets/develop/items/using_bone_marrow.webm)

@@ -8,10 +8,14 @@ authors:
 search: false
 ---
 
+<!---->
+
 ::: warning
+
 Although Minecraft is built using OpenGL, as of version 1.17+ you cannot use legacy OpenGL methods to render your own things. Instead, you must use the new `BufferBuilder` system, which formats rendering data and uploads it to OpenGL to draw.
 
 To summarize, you have to use Minecraft's rendering system, or build your own that utilizes `GL.glDrawElements()`.
+
 :::
 
 This page will cover the basics of rendering using the new system, going over key terminology and concepts.
@@ -59,12 +63,12 @@ The following `VertexFormat` elements are available:
 
 The draw mode defines how the data is drawn. The following draw modes are available:
 
-| Draw Mode                   | Description                                                                                                                           |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Draw Mode               | Description                                                                                                                           |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `Mode.LINES`            | Each element is made up of 2 vertices and is represented as a single line.                                                            |
 | `Mode.LINE_STRIP`       | The first element requires 2 vertices. Additional elements are drawn with just 1 new vertex, creating a continuous line.              |
-| `Mode.DEBUG_LINES`      | Similar to `Mode.LINES`, but the line is always exactly one pixel wide on the screen.                                             |
-| `Mode.DEBUG_LINE_STRIP` | Same as `Mode.LINE_STRIP`, but lines are always one pixel wide.                                                                   |
+| `Mode.DEBUG_LINES`      | Similar to `Mode.LINES`, but the line is always exactly one pixel wide on the screen.                                                 |
+| `Mode.DEBUG_LINE_STRIP` | Same as `Mode.LINE_STRIP`, but lines are always one pixel wide.                                                                       |
 | `Mode.TRIANGLES`        | Each element is made up of 3 vertices, forming a triangle.                                                                            |
 | `Mode.TRIANGLE_STRIP`   | Starts with 3 vertices for the first triangle. Each additional vertex forms a new triangle with the last two vertices.                |
 | `Mode.TRIANGLE_FAN`     | Starts with 3 vertices for the first triangle. Each additional vertex forms a new triangle with the first vertex and the last vertex. |
@@ -118,7 +122,9 @@ This results in the following being drawn on the HUD:
 ![Final Result](/assets/develop/rendering/concepts-practical-example-final-result.png)
 
 ::: tip
+
 Try mess around with the colors and positions of the vertices to see what happens! You can also try using different draw modes and vertex formats.
+
 :::
 
 ## The `PoseStack` {#the-matrixstack}
@@ -138,9 +144,11 @@ You can also multiply the top matrix on the stack using quaternions, which we wi
 Taking from our example above, we can make our diamond scale up and down by using the `PoseStack` and the `tickDelta` - which is the time that has passed since the last frame.
 
 ::: warning
+
 You must first push the matrix stack and then pop it after you're done with it. If you don't, you'll end up with a broken matrix stack, which will cause rendering issues.
 
 Make sure to push the matrix stack before you get a transformation matrix!
+
 :::
 
 @[code lang=java transcludeWith=:::2](@/reference/1.20.4/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)

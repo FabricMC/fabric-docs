@@ -60,4 +60,4 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 :::
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">使用闪电棒</VideoPlayer>
+![使用闪电棒](/assets/develop/items/custom_items_0.webm)

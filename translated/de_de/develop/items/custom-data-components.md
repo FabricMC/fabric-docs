@@ -1,14 +1,15 @@
 ---
 title: Benutzerdefinierte Datenkomponenten
-description: Lerne, wie du benutzerdefinierte Datenkomponenten zu deinen Items mit Hilfe des neuen 1.20.5 Komponenten-System hinzufügst.
+description: Lerne, wie du mithilfe des Datenkomponentensystems benutzerdefinierte Daten zu deinen Items hinzufügen kannst.
 authors:
   - ekulxam
+  - Maganoos
   - Romejanic
 resources:
   https://minecraft.wiki/w/Data_component_format#List_of_components: Liste an Vanilla Komponenten - Minecraft Wiki
 ---
 
-Je komplexer deine Items werden, desto mehr benutzerdefinierte Daten musst du vielleicht für jedes Item speichern. Das Spiel erlaubt es, persistente Daten in einem `ItemStack` zu speichern, und seit der Version 1.20.5 tun wir das mit Hilfe von **Datenkomponenten**.
+Je komplexer deine Items werden, desto mehr benutzerdefinierte Daten musst du vielleicht für jedes Item speichern. Das Spiel erlaubt es dir, mithilfe von **Datenkomponenten** persistente Daten in einem `ItemStack` zu speichern.
 
 Datenkomponenten ersetzen NBT-Daten aus früheren Versionen durch strukturierte Datentypen, die auf einen `ItemStack` angewendet werden können, um dauerhafte Daten über diesen Stack zu speichern. Datenkomponenten sind namensgebunden, was bedeutet, dass wir unsere eigenen Datenkomponenten implementieren können, um benutzerdefinierte Daten über einen `ItemStack` zu speichern und später darauf zuzugreifen. Eine vollständige Liste der Vanilla-Datenkomponenten kann auf dieser [Minecraft-Wiki-Seite](https://minecraft.wiki/w/Data_component_format#List_of_components) gefunden werden.
 
@@ -50,7 +51,7 @@ Du kannst sehen, dass wir jetzt `<Integer>` als unseren generischen Typ übergeb
 
 Für unseren Codec verwenden wir den mitgelieferten `ExtraCodecs.NON_NEGATIVE_INT` Codec. Für einfache Komponenten wie diese können wir mit einfachen Codecs auskommen, aber komplexere Szenarien erfordern möglicherweise einen benutzerdefinierten Codec (dies wird später kurz behandelt).
 
-Für unseren `StreamCodec` (die Information zum Client senden), verwenden wir `ByteBufCodecs.VAR_INT`. Ein VarInt ist eine Methode, Integer mit einer dynamischen Anzahl an Bytes zu speichern. Ein kleinerer Integer wird in weniger Bytes kodiert, während ein größerer Integer mehr Bytes benötigt.
+Für unseren `StreamCodec` (die Information zum Client senden), verwenden wir `ByteBufCodecs.VAR_INT`. Ein `VarInt` ist eine Methode, Integer mit einer dynamischen Anzahl an Bytes zu speichern. Ein kleinerer Integer wird in weniger Bytes kodiert, während ein größerer Integer mehr Bytes benötigt.
 
 ::: warning
 

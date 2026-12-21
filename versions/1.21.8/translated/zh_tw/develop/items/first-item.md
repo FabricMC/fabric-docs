@@ -55,7 +55,7 @@ If you want to change your item's stack size, you can use the `maxStackSize` met
 ## 把物品添加進物品群組{#adding-the-item-to-an-item-group}
 
 :::info
-如果想要將物品添加進自訂 `CreativeModeTab` 中，請參閱 [自訂物品群組](./custom-item-groups)。
+如果想要將物品添加進自訂 `CreativeModeTab` 中，請參閱 [自訂物品群組](./custom-creative-tabs)。
 :::
 
 舉例來說，如果我們想將這個物品加進「原材料」物品群組中，你會需要使用 Fabric API 的「物品群組事件」——即 `ItemGroupEvents.modifyEntriesEvent`。

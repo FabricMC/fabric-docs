@@ -2,6 +2,7 @@
 title: Command Suggestions
 description: Learn how to suggest command argument values to users.
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -22,16 +23,14 @@ To use a suggestion provider, you need to call the `suggests` method on the argu
 
 There are a few built-in suggestion providers that you can use:
 
-| Suggestion Provider                       | Description                                  |
-| ----------------------------------------- | -------------------------------------------- |
-| `SuggestionProviders.SUMMONABLE_ENTITIES` | Suggests all entities that can be summoned.  |
-| `SuggestionProviders.AVAILABLE_SOUNDS`    | Suggests all sounds that can be played.      |
-| `LootCommand.SUGGESTION_PROVIDER`         | Suggests all loot tables that are available. |
-| `SuggestionProviders.ALL_BIOMES`          | Suggests all biomes that are available.      |
+| Suggestion Provider              | Description                                 |
+| -------------------------------- | ------------------------------------------- |
+| `SuggestSummonableEntities.TYPE` | Suggests all entities that can be summoned. |
+| `SuggestAvailableSounds.TYPE`    | Suggests all sounds that can be played.     |
 
 ## Creating a Custom Suggestion Provider {#creating-a-custom-suggestion-provider}
 
-If a built-in provider doesn't satisfy your needs, you can create your own suggestion provider. To do this, you need to create a class that implements the `SuggestionProvider` interface and override the `getSuggestions` method.
+If a built-in provider doesn't satisfy your needs, you can create your own suggestion provider. To do this, we'll use `SuggestionProviders.serverOnly` to create a method that uses server data to suggest arguments.
 
 For this example, we'll make a suggestion provider that suggests all the player usernames on the server.
 

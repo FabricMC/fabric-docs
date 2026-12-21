@@ -47,4 +47,4 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 - "간식"입니다.
 - 항상 먹을 때마다 독 II를 6초 부여합니다.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm" title="Eating the Suspicious Substance" />
+![Eating the Suspicious Substance](/assets/develop/items/food_0.webm)

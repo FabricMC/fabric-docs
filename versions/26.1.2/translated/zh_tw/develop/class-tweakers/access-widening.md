@@ -121,7 +121,7 @@ authors:
 
 ### mcsrc.dev {#mcsrc-dev}
 
-對於所有提供[未混淆 JAR](../porting/mappings/#whats-going-on-with-mappings) 的版本，也就是 1.21.11 及以上版本，[mcsrc](https://mcsrc.dev) 可讓你在瀏覽器中反編譯並瀏覽 Minecraft 原始碼，並將 Mixin、存取權限擴寬器或存取轉換器目標複製到剪貼簿。
+對於所有提供[未混淆 JAR](../../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings) 的版本，也就是 1.21.11 及以上版本，[mcsrc](https://mcsrc.dev) 可讓你在瀏覽器中反編譯並瀏覽 Minecraft 原始碼，並將 Mixin、存取權限擴寬器或存取轉換器目標複製到剪貼簿。
 
 若要複製存取權限擴寬器條目，請先前往你想修改的類別，然後在目標上按右鍵以開啟快顯選單。
 

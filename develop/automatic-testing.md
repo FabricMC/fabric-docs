@@ -2,6 +2,7 @@
 title: Automated Testing
 description: A guide to writing automatic tests with Fabric Loader JUnit.
 authors:
+  - Earthcomputer
   - kevinthegreat1
 ---
 
@@ -37,7 +38,7 @@ One naming convention is to mirror the package structure of the class you are te
 
 Another naming convention is to have a `test` package, such as `src/test/java/com/example/docs/test/codec/BeanTypeTest.java`. This prevents some problems that may arise with using the same package if you use Java modules.
 
-After creating the test class, use <kbd>⌘/CTRL</kbd>+<kbd>N</kbd> to bring up the Generate menu. Select Test and start typing your method name, usually starting with `test`. Press <kbd>ENTER</kbd> when you're done. For more tips and tricks on using the IDE, see [IDE Tips and Tricks](./getting-started/tips-and-tricks#code-generation).
+After creating the test class, use <kbd>⌘/CTRL</kbd>+<kbd>N</kbd> to bring up the Generate menu. Select Test and start typing your method name, usually starting with `test`. Press <kbd>ENTER</kbd> when you're done. For more tips and tricks on using the IDE, see [IDE Tips and Tricks](./getting-started/intellij-idea/tips-and-tricks#code-generation).
 
 ![Generating a test method](/assets/develop/misc/automatic-testing/unit_testing_01.png)
 
@@ -86,6 +87,12 @@ Add this to your `.github/workflows/build.yaml` file, below the `./gradlew build
       **/build/test-results/
 ```
 
+### Auditing Mixins {#auditing-mixins}
+
+Mixins can be audited in a unit test, allowing you to ensure all your mixins apply without needing to run the game. This requires [Fabric Loader JUnit](#setting-up-fabric-loader-junit).
+
+<<< @/reference/latest/src/test/java/com/example/MixinApplyTest.java#mixin_apply_test
+
 ## Game Tests {#game-tests}
 
 Minecraft provides the game test framework for testing server-side features. Fabric additionally provides client game tests for testing client-side features, similar to an end-to-end test.
@@ -128,6 +135,12 @@ You can now create server and client game tests in the `src/gametest/java` direc
 
 See the respective Javadocs in Fabric API for more info.
 
+::: warning
+
+In a client gametest, actions on the client, such as user input like flicking a lever in-game, may not be observed immediately on the server, and actions on the server, such as setting a block, may not be observed immediately on the client. Use `TestServerConnection.waitForServerboundPackets` and `TestServerConnection.waitForClientboundPackets` to account for the delay caused by sending packets between the client and the server. On top of these, you may need additional `waitTick`s if changes are batched.
+
+:::
+
 ### Running Game Tests {#running-game-tests}
 
 Server game tests will be run automatically with the `build` Gradle task. You can run client game tests with the `runClientGameTest` Gradle task.
@@ -135,12 +148,6 @@ Server game tests will be run automatically with the `build` Gradle task. You ca
 ### Run Game Tests on GitHub Actions {#run-game-tests-on-github-actions}
 
 Existing GitHub Action workflows using `build` will run server game tests automatically. To run client game tests with GitHub Actions, add the following snippet to your `build.gradle` and the following job to your workflow. The Gradle snippet will run client game tests using [Loom's production run tasks](./loom/production-run-tasks), and the job will execute the production run task in the CI.
-
-::: warning
-
-Currently, game test may fail on GitHub Actions due to an error in the network synchronizer. If you encounter this error, you can add `-Dfabric.client.gametest.disableNetworkSynchronizer=true` to the JVM args in your production run task declaration.
-
-:::
 
 <<< @/reference/latest/build.gradle#automatic_testing_game_test_2
 <<< @/.github/workflows/build.yaml#automatic_testing_game_test_3

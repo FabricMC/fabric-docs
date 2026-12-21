@@ -66,4 +66,4 @@ InteractionResultHolder.success(heldStack);
 
 正如你所见，闪电应该在你（玩家）面前 10 个方块远处产生。
 
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">使用 Lightning Stick</VideoPlayer>
+![使用 Lightning Stick](/assets/develop/items/custom_items_0.webm)

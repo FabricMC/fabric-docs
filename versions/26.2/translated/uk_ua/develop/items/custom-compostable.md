@@ -26,4 +26,4 @@ authors:
 
 Ось як це виглядає під час використання в компостері:
 
-<VideoPlayer src="/assets/develop/items/using_bone_marrow.webm">Використання Bone Marrow в компостері</VideoPlayer>
+![Використання Bone Marrow в компостері](/assets/develop/items/using_bone_marrow.webm)

@@ -63,4 +63,4 @@ resources:
 
 Теперь у вас должен быть рабочий эффект зачарования! Проверьте это, зачаровав оружие чарами и ударив моба. Пример приведен в следующем видео:
 
-<VideoPlayer src="/assets/develop/enchantment-effects/thunder.webm">Использование зачарования грозы</VideoPlayer>
+![Использование зачарования грозы](/assets/develop/enchantment-effects/thunder.webm)

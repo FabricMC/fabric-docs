@@ -39,7 +39,7 @@ Você precisará implementar o método `parse`, que irá analisar a string de en
 
 Por exemplo, você pode criar um tipo de argumento que analise um `BlockPos` a partir de uma string no seguinte formato: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Registrando Tipos de Argumento Personalizados {#registering-custom-argument-types}
 

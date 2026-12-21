@@ -122,7 +122,7 @@ authors:
 
 ### mcsrc.dev {#mcsrc-dev}
 
-Доступный для всех версий с [необфусцированным JAR](../porting/mappings/#whats-going-on-with-mappings), а именно 1.21.11 и выше,
+Доступный для всех версий с [необфусцированным JAR](../../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings), а именно 1.21.11 и выше,
 [mcsrc](https://mcsrc.dev) позволяет декомпилировать и просматривать исходный код Minecraft в браузере, а также копировать цели для Mixin, access widener или access transformer в буфер обмена.
 
 Чтобы скопировать запись access widener, сначала перейдите к классу, который вы хотите изменить, и ПКМ по нужному элементу, чтобы открыть контекстное меню.

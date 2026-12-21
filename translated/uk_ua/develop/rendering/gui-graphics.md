@@ -65,7 +65,7 @@ authors:
 
 Загалом, рекомендується використовувати перевантаження, яке визначає параметри `textureWidth` і `textureHeight`. Це тому, що клас `GuiGraphicsExtractor` прийматиме ці значення, якщо ви їх не надасте, що іноді може бути неправильним.
 
-Вам також потрібно буде вказати, який конвеєр рендера використовуватиме ваша текстура. Для базових текстур зазвичай завжди буде `RenderPipelines.GUI_TEXTURED`.
+Вам також потрібно буде вказати, який конвеєр рендера використовуватиме ваша текстура. Для базових текстур зазвичай завжди буде `GuiPipeline.TEXTURED`.
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/DrawContextExampleScreen.java#draw_entire_texture
 

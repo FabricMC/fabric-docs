@@ -7,8 +7,12 @@ authors:
 search: false
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 This page builds on top of the [Playing Sounds](../sounds/using-sounds) and the [Creating Custom Sounds](../sounds/custom) pages!
+
 :::
 
 ## Problems with `SoundEvents` {#problems-with-soundevents}
@@ -33,10 +37,7 @@ Again, most modern DAWs (Digital Audio Workstation Software) should be capable o
 
 Our [starting sound](https://freesound.org/people/el-bee/sounds/644881/) will be coming from an engine.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_0.wav" type="audio/wav">
-    Your browser does not support the audio element.
-</audio>
+![Original engine sound](/assets/develop/sounds/dynamic-sounds/step_0.wav)
 
 Let's load the file into our DAW of choice.
 
@@ -81,17 +82,11 @@ Let's compare the original file with the cleaned up version.
 
 You can hear a distinct humming and beeping sound from maybe an electrical element of the engine, in the original sound.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_5_first.ogg" type="audio/ogg">
-    Your browser does not support the audio element.
-</audio>
+![Engine sound with a humming and beeping](/assets/develop/sounds/dynamic-sounds/step_5_first.ogg)
 
 With an EQ filter we were able to remove it almost completely. It is definitely more pleasant to listen to.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_5_second.ogg" type="audio/ogg">
-    Your browser does not support the audio element.
-</audio>
+![Engine sound after the EQ filter](/assets/develop/sounds/dynamic-sounds/step_5_second.ogg)
 
 ### Making It Loop {#making-it-loop}
 
@@ -115,10 +110,7 @@ If you are not sure how to do that, take a look at the [Creating Custom Sounds](
 
 This is now the finished looping engine audio for the `SoundEvent` called `ENGINE_LOOP`.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_8.ogg" type="audio/ogg">
-    Your browser does not support the audio element.
-</audio>
+![Finished looping engine sound](/assets/develop/sounds/dynamic-sounds/step_8.ogg)
 
 ## Using a `SoundInstance` {#using-a-soundinstance}
 
@@ -131,6 +123,7 @@ Keep in mind that this will only be played on the specific client, which execute
 @[code lang=java transcludeWith=:::1](@/reference/1.21.1/src/client/java/com/example/docs/ExampleModDynamicSound.java)
 
 ::: warning
+
 Please note that in the `AbstractSoundInstance` class, which `SoundInstance`s inherit from, has the `@Environment(EnvType.CLIENT)` annotation.
 
 This means that this class (and all its subclasses) will only be available to the client side.
@@ -140,6 +133,7 @@ but a server in a Multiplayer environment will crash, since it won't be able to 
 
 If you struggle with those issues, it is recommended to create your mod from the [Online template generator](https://fabricmc.net/develop/template/)
 with the `Split client and common sources` option turned on.
+
 :::
 
 A `SoundInstance` can be more powerful than just playing sounds once.
@@ -174,11 +168,13 @@ This concludes the explanation of creating and using a simple custom `SoundInsta
 ## Advanced SoundInstances {#advanced-soundinstances}
 
 ::: warning
+
 The following content covers an advanced topic.
 
 At this point you should have a solid grasp on Java, object-oriented programming, generics and callback systems.
 
 Having knowledge on `Entities`, `BlockEntities` and custom networking will also help a lot in understanding the use case and the applications of advanced sounds.
+
 :::
 
 To show an example of how more elaborate `SoundInstance` systems can be created, we will add extra functionality, abstractions
@@ -211,8 +207,10 @@ Overall our sound system might look like this, when we are done.
 ![Structure of the custom Sound System](/assets/develop/sounds/dynamic-sounds/custom-dynamic-sound-handling.jpg)
 
 ::: info
+
 All of those enums, interfaces and classes will be newly created. Adjust the system and utilities to your specific use case as you see fit.
 This is only an example of how you can approach such topics.
+
 :::
 
 ### `DynamicSoundSource` Interface {#dynamicsoundsource-interface}
@@ -231,10 +229,12 @@ like your custom `BlockEntity`, Entities or even, using Mixins, on already exist
 After creating this interface, make sure to implement it in the necessary classes too.
 
 ::: info
+
 This is a utility, which may be used on both the client and the logical server side.
 
 So this Interface should be stored in the common packages instead of the client only packages, if you make use of the
 "split sources" option
+
 :::
 
 ### `TransitionState` Enum {#transitionstate-enum}
@@ -262,11 +262,13 @@ But when those values are sent over the network you might want to define a `Reso
 @[code lang=java transcludeWith=:::1](@/reference/1.21.1/src/main/java/com/example/docs/sound/TransitionState.java)
 
 ::: info
+
 Again, if you make use of "split sources" you need to think about where you will be using this enum.
 Technically, only the custom `SoundInstance`s which are only available on the client side, will use those enum values.
 
 But if this enum is used anywhere else, e.g. in custom network packets, you may have to put this enum also into the common packages
 instead of the client only packages.
+
 :::
 
 ### `SoundInstanceCallback` Interface {#soundinstancecallback-interface}
@@ -363,7 +365,7 @@ from entities or just custom S2C networking, you can now start and stop your cus
 The final product can adjust its volume based on the sound phase to smoothen out the transitions and change the pitch based on a stress value, which is
 coming from the sound source.
 
-<VideoPlayer src="/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm" title="Engine BlockEntity with dynamic sound changes" />
+![Engine BlockEntity with dynamic sound changes](/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm)
 
 You could add another value to your sound source, which keeps track of an "overheat" value and, in addition, let a hissing `SoundInstance` slowly fade in if the value is above 0
 or add a new interface to your custom dynamic `SoundInstance`s which assigns a priority value to the sound types, which helps out choosing which sound to play, if they

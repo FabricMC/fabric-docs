@@ -61,7 +61,7 @@ Para fazer isso, nós adicionaremos uma função `tick` ao `DuplicatorBlockEntit
 
 Agora o `DuplicatorBlock` deve ter um método `getTicker` que retorna uma referência para o `DuplicatorBlockEntity::tick`.
 
-<VideoPlayer src="/assets/develop/blocks/container_2.mp4">Duplicator block duplicando um tronco de carvalho</VideoPlayer>
+![Duplicator block duplicando um tronco de carvalho](/assets/develop/blocks/container_2.mp4)
 
 ## Worldly Containers {#worldly-containers}
 
@@ -85,7 +85,7 @@ Da mesma forma, nós devemos modificar o método `useItemOn` para que ele realme
 
 Agora, se nós tentarmos inserir itens a partir das laterais ao invés da parte cima, não vai funcionar!
 
-<VideoPlayer src="/assets/develop/blocks/container_3.webm">O Duplicador ativando apenas ao interagir com a parte de cima</VideoPlayer>
+![O Duplicador ativando apenas ao interagir com a parte de cima](/assets/develop/blocks/container_3.webm)
 
 ## Menus {#menus}
 

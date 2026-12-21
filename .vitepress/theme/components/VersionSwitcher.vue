@@ -9,7 +9,7 @@ import { useIconSpan } from "../composables/iconSpan.ts";
 const props = defineProps<{
   h1?: boolean;
   screenMenu?: boolean;
-  versioningPlugin: unknown;
+  versioningPlugin?: unknown;
 }>();
 
 const data = useData<ThemeConfig>();

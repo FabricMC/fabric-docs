@@ -40,7 +40,7 @@ Du musst die Methode "parse" implementieren, die die Eingabezeichenfolge zu dem 
 
 Du kannst zum Beispiel einen Argumenttyp erstellen, der eine `BlockPos` aus einer Zeichenkette mit dem folgenden Format parst: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Benutzerdefinierte Argumenttypen registrieren {#registering-custom-argument-types}
 

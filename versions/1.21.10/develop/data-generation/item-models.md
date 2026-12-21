@@ -7,8 +7,12 @@ authors:
   - VatinMc
 ---
 
+<!---->
+
 ::: info PREREQUISITES
+
 Make sure you've completed the [datagen setup](./setup) and created your [first item](../items/first-item).
+
 :::
 
 For each item model we want to generate, we must create two separate JSON files:
@@ -104,7 +108,9 @@ The method for dyeable items generates a simple item model and a client item whi
 @[code transcludeWith=:::dyeable](@/reference/1.21.10/src/client/java/com/example/docs/datagen/ExampleModModelProvider.java)
 
 ::: warning IMPORTANT
+
 You have to add your item to the `ItemTags.DYEABLE` tag to be able to dye it in your inventory!
+
 :::
 
 == Client Item
@@ -149,7 +155,9 @@ The third and fourth parameters are the models to be used when the property is `
 @[code transcludeWith=:::condition](@/reference/1.21.10/src/client/java/com/example/docs/datagen/ExampleModModelProvider.java)
 
 ::: warning IMPORTANT
+
 To obtain the `ResourceLocation` that is passed in `ItemModelUtils.plainModel()`, always use `itemModelGenerator.createFlatItemModel()`, otherwise only the client items will be generated, not the item models!
+
 :::
 
 == Client Item
@@ -174,7 +182,7 @@ To obtain the `ResourceLocation` that is passed in `ItemModelUtils.plainModel()`
 
 == Preview
 
-<VideoPlayer src="/assets/develop/data-generation/item-model/flashlight_turning_on.webm">Flashlight turning on and off</VideoPlayer>
+![Flashlight turning on and off](/assets/develop/data-generation/item-model/flashlight_turning_on.webm)
 
 ::::
 
@@ -331,6 +339,7 @@ To do this, we'll create `resources/assets/example-mod/models/item/scaled2x.json
 @[code](@/reference/1.21.10/src/main/resources/assets/example-mod/models/item/scaled2x.json)
 
 <!-- TODO: does this not make the model eight times as big? -->
+
 This will make the model twice as big as the simple ones.
 
 ### Creating the `ModelTemplate` {#custom-item-model}

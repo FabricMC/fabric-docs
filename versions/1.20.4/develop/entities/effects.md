@@ -62,5 +62,9 @@ Use the command `/effect give @p example-mod:tater` to give the player our Tater
 Use `/effect clear @p example-mod:tater` to remove the effect.
 
 ::: info
+
 To create a potion that uses this effect, please see the [Potions](../items/potions) guide.
+
 :::
+
+<!---->

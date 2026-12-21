@@ -41,9 +41,11 @@ An example of the `condensed_oak_log_horizontal.json` file:
 @[code](@/reference/1.21.8/src/main/generated/assets/fabric-docs-reference/models/block/condensed_oak_log_horizontal.json)
 
 ::: info
+
 Remember, blockstate files can be found in the `assets/mod-id/blockstates` folder, the name of the blockstate file should match the block ID used when registering your block in the `ModBlocks` class. For instance, if the block ID is `condensed_oak_log`, the file should be named `condensed_oak_log.json`.
 
 For a more in-depth look at all the modifiers available in the blockstate files, check out the [Minecraft Wiki - Models (Block States)](https://minecraft.wiki/w/Tutorials/Models#Block_states) page.
+
 :::
 
 Next, we need to create a blockstate file, which is where the magic happens. Pillar blocks have three axes, so we'll use specific models for the following situations:
@@ -101,7 +103,9 @@ Since this block only has two possible variants, as it only has one property (`a
 @[code](@/reference/1.21.8/src/main/generated/assets/fabric-docs-reference/blockstates/prismarine_lamp.json)
 
 ::: tip
+
 Don't forget to add an [Item Model Description](../items/first-item#creating-the-item-model-description) for the block so that it will show in the inventory!
+
 :::
 
 Since the example block is a lamp, we also need to make it emit light when the `activated` property is true. This can be done through the block settings passed to the constructor when registering the block.
@@ -116,4 +120,4 @@ You can use the `luminance` method to set the light level emitted by the block, 
 
 Once you've completed everything, the final result should look something like the following:
 
-<VideoPlayer src="/assets/develop/blocks/blockstates_3.webm">Prismarine Lamp Block in-game</VideoPlayer>
+![Prismarine Lamp Block in-game](/assets/develop/blocks/blockstates_3.webm)
