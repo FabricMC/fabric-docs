@@ -277,6 +277,7 @@ export default {
         "/resource-conditions",
         "/statistics",
         "/text-and-translations",
+        "/using-ai",
       ],
     },
   ].map((i) => ({ collapsed: true, ...i })),
