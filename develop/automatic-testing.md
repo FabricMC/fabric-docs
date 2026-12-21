@@ -137,7 +137,7 @@ See the respective Javadocs in Fabric API for more info.
 
 ::: warning
 
-In a client gametest, effects on the client, such user input like flicking a lever in-game, may not be observed immediately on the server, and effects on the server, such as setting a block, may not be observed immediately on the client. Use `TestServerConnection.waitForServerboundPackets` and `TestServerConnection.waitForClientboundPackets` to account for the delay caused by sending packets between the client and the server. On top of these, you may need additional `waitTick`s if changes are batched.
+In a client gametest, actions on the client, such as user input like flicking a lever in-game, may not be observed immediately on the server, and actions on the server, such as setting a block, may not be observed immediately on the client. Use `TestServerConnection.waitForServerboundPackets` and `TestServerConnection.waitForClientboundPackets` to account for the delay caused by sending packets between the client and the server. On top of these, you may need additional `waitTick`s if changes are batched.
 
 :::
 
