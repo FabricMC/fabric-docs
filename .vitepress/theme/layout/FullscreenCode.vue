@@ -1,10 +1,9 @@
 <script setup lang="ts">
-import { useEventBus, usePreferredReducedMotion } from "@vueuse/core";
+import { useEventListener, usePreferredReducedMotion } from "@vueuse/core";
 import { onContentUpdated, useData } from "vitepress";
 import { VPIcon } from "vitepress/theme";
-import { computed, nextTick, onUnmounted, ref } from "vue";
+import { computed, ref } from "vue";
 import type { ThemeConfig } from "../../types.d.ts";
-import { useIconSpan } from "../composables/iconSpan.ts";
 
 const prefersReducedMotion = usePreferredReducedMotion();
 const data = useData<ThemeConfig>();
@@ -12,8 +11,6 @@ const markdown = computed(() => data.site.value.locales[data.localeIndex.value].
 
 const options = computed(() => data.theme.value.code);
 const copyOptions = computed(() => markdown.value.codeCopyButton!);
-
-const icon = useIconSpan("lucide:maximize-2");
 
 const dialog = ref<HTMLDialogElement>();
 const originalCopyButton = ref<HTMLButtonElement>();
@@ -125,71 +122,26 @@ const handleExitFullscreen = () => {
   dialog.value.addEventListener("animationend", onAnimationend, { once: true });
 };
 
-onContentUpdated(() =>
-  nextTick(async () => {
-    await processCodeBlocks(null);
-  })
-);
+onContentUpdated(handleExitFullscreen);
 
-const processCodeBlocks = async (blocks: NodeListOf<HTMLDivElement> | null) => {
-  if (!dialog.value) {
+useEventListener("click", (event) => {
+  if (!(event.target instanceof Element)) {
     return;
   }
 
-  handleExitFullscreen();
-
-  const codeBlocks =
-    blocks
-    || document.querySelectorAll<HTMLDivElement>("div.vp-doc:not(.slot) div[class*='language-']");
-
-  for (const codeBlock of codeBlocks) {
-    const originalCopyButton = codeBlock.querySelector<HTMLButtonElement>("button.copy");
-    if (!originalCopyButton) {
-      continue;
-    }
-
-    const enterFullscreenButton =
-      codeBlock.querySelector<HTMLButtonElement>("button.fullscreen")
-      || document.createElement("button");
-    enterFullscreenButton.title = options.value.enterFullscreen;
-    enterFullscreenButton.setAttribute("aria-label", options.value.enterFullscreen);
-    enterFullscreenButton.className = "fullscreen";
-    enterFullscreenButton.innerHTML = icon;
-    enterFullscreenButton.onclick = (event) => {
-      if (!(event.currentTarget instanceof HTMLButtonElement)) {
-        return;
-      }
-
-      event.currentTarget.blur();
-
-      const codeBlock = event.currentTarget.closest<HTMLDivElement>("div[class*='language-']");
-      if (!codeBlock) {
-        return;
-      }
-
-      handleEnterFullscreen(codeBlock);
-    };
-
-    codeBlock.prepend(enterFullscreenButton);
-  }
-};
-
-const processTabCodeBlocks = async (panel: HTMLDivElement | null) => {
-  if (!panel) {
+  const button = event.target.closest<HTMLButtonElement>("button.fullscreen");
+  if (!button) {
     return;
   }
 
-  const codeBlocks = panel.querySelectorAll<HTMLDivElement>("div[class*='language-']");
-  await processCodeBlocks(codeBlocks);
-};
+  const codeBlock = button.closest<HTMLDivElement>("div[class*='language-']");
+  if (!codeBlock) {
+    return;
+  }
 
-const codeBus = useEventBus<HTMLDivElement>("process-code");
-
-codeBus.on(async (panel) => {
-  await processTabCodeBlocks(panel);
+  button.blur();
+  handleEnterFullscreen(codeBlock);
 });
-
-onUnmounted(() => dialog.value?.close());
 </script>
 
 <template>

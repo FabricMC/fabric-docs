@@ -16,6 +16,7 @@ import {
   LATEST_VERSION,
 } from "../constants.ts";
 import { downloadImagePlugin } from "../plugins/downloadImage.ts";
+import { fullscreenCodePlugin } from "../plugins/fullscreenCode.ts";
 import { transformFilesPlugin } from "../plugins/transformFiles.ts";
 import { videoImagePlugin } from "../plugins/videoImage.ts";
 import type { Config } from "../types.d.ts";
@@ -43,7 +44,7 @@ export default defineVersionedConfig(
     // Set head tags on the client side
     head: [["script", { "data-gen": "" }, getClientTransformHead()]],
 
-    icons: { include: ["lucide:download"] },
+    icons: { include: ["lucide:download", "lucide:maximize-2"] },
 
     // Allow builds with incomplete translations
     ignoreDeadLinks: [
@@ -72,6 +73,7 @@ export default defineVersionedConfig(
         md.use(tabsMarkdownPlugin);
         md.use(downloadImagePlugin);
         md.use(videoImagePlugin);
+        md.use(fullscreenCodePlugin);
       },
       container: {
         // TODO: acknowledge ::: caution and ::: note
