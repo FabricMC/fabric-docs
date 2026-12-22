@@ -42,7 +42,6 @@ useEventListener("click", (event) => {
     return;
   }
 
-  // TODO: reuse this for FabricMC/fabric-docs#663
   if (event.target.closest(".plugin-tabs--tab")) {
     nextTick(attachZoom);
   }
