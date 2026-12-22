@@ -1,11 +1,11 @@
 ---
 title: Parametri dei Comandi
 description: Impara come creare comandi con parametri complessi.
-
-# TODO: add authors
+authors:
+  - cassiancc
 ---
 
-La maggior parte dei comandi usa i parametri. A volte possono essere opzionali, il che significa che se non viene fornito quel parametri, il comando verrà eseguito comunque. Ogni nodo può avere tipi di parametri multipli, ma ricorda che c'è una possibilità di ambiguità, che dovrebbe essere evitata.
+La maggior parte dei comandi usa i parametri. A volte possono essere opzionali, il che significa che se non viene fornito quel parametri, il comando verrà eseguito comunque. Ogni nodo può avere più parametri, ma ricorda che c'è una possibilità di ambiguità, che dovrebbe essere evitata.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#command_with_arg{3}
 
@@ -13,7 +13,9 @@ La maggior parte dei comandi usa i parametri. A volte possono essere opzionali, 
 
 In questo caso, dopo il testo del comando `/command_with_arg`, dovresti scrivere un intero. Per esempio, se eseguissi `/command_with_arg 3`, otterresti come risposta il messaggio:
 
-> Called /command_with_arg with value = 3
+```text
+Called /command_with_arg with value = 3
+```
 
 Se scrivessi `/command_with_arg` senza parametri, non sarebbe possibile fare il parsing del comando correttamente.
 
@@ -31,37 +33,37 @@ Potresti pensare che sia inutile specificare esecuzioni simili due volte. Per cu
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#execute_common
 
-## Tipi di Parametri Personalizzati {#custom-argument-types}
+## Parametri Personalizzati {#custom-arguments}
 
-Se vanilla non fornisce il tipo di parametro che ti serve, puoi creartene uno. Per fare questo, hai bisogno di creare una classe che implementa l'interfaccia `ArgumentType<T>` dove `T` è il tipo del parametro.
+Se vanilla non fornisce il parametro che ti serve, puoi creartene uno. Per fare questo, hai bisogno di creare una classe che implementa l'interfaccia `SerializableArgument<T>` dove `T` è il tipo del parametro.
 
-Avrai bisogno d'implementare il metodo `parse`, che farà il parsing della stringa in input nel tipo desiderato.
+Avrai bisogno d'implementare il metodo `parse`, che farà il parsing della stringa in input nel tipo desiderato, e il metodo `type` che fornirà il codec per serializzare l'argomento.
 
-Per esempio, puoi creare un tipo di parametro che fa il parsing di un `BlockPos` da una stringa con il formato seguente: `{x, y, z}`
+Per esempio, puoi creare un parametro che fa il parsing di un `BlockPos` da una stringa con il formato seguente: `{x, y, z}`
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
-### Registrare i Tipi di Parametri Personalizzati {#registering-custom-argument-types}
+### Registrare parametri personalizzati {#registering-custom-argument-types}
 
 ::: warning
 
-Avrai bisogno di registrare i tipi di parametri personalizzati sia sul server sia sul client altrimenti il comando non funzionerà!
+Avrai bisogno di registrare i parametri personalizzati sia sul server sia sul client altrimenti il comando non funzionerà!
 
 :::
 
-Puoi registrare il tuo tipo di parametro personalizzato nel metodo `onInitialize` dell'[inizializer della tua mod](../getting-started/project-structure#entrypoints) usando la classe `ArgumentTypeRegistry`:
+Puoi registrare il tuo parametro personalizzato nel metodo `onInitialize` dell'[inizializer della tua mod](../getting-started/project-structure#entrypoints).
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#register_custom_arg
 
-### Usare i Tipi di Parametri Personalizzati {#using-custom-argument-types}
+### Usare parametri personalizzati {#using-custom-arguments}
 
-Possiamo usare il nostro tipo di parametro personalizzato in un comando - passando un'istanza di esso nel metodo `.argument` del costruttore del comando.
+Possiamo usare il nostro parametro personalizzato in un comando - passando un'istanza di esso nel metodo `.argument` del costruttore del comando.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#custom_arg_command{3}
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#execute_custom_arg_command{2}
 
-Eseguendo il comando possiamo testare se il tipo di parametro funziona o meno:
+Eseguendo il comando possiamo testare se il parametro funziona o meno:
 
 ![Parametro non valido](/assets/develop/commands/custom-arguments_fail.png)
 

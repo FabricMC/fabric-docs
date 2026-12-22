@@ -2,6 +2,7 @@
 title: Suggerimenti dei Comandi
 description: Impara come suggerire i valori per gli argomenti dei comandi agli utenti.
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -23,16 +24,14 @@ Per usare un provider di suggerimenti, devi chiamare il metodo `suggests` nel co
 
 Ci sono alcuni provider di suggerimenti predefiniti che puoi usare:
 
-| Provider di Suggerimenti                  | Descrizione                                                             |
-| ----------------------------------------- | ----------------------------------------------------------------------- |
-| `SuggestionProviders.SUMMONABLE_ENTITIES` | Suggerisce tutte le entità che possono essere evocate.  |
-| `SuggestionProviders.AVAILABLE_SOUNDS`    | Suggerisce tutti i suoni che possono essere riprodotti. |
-| `LootCommand.SUGGESTION_PROVIDER`         | Suggerisce tutte le loot table disponibili.             |
-| `SuggestionProviders.ALL_BIOMES`          | Suggerisce tutti i biomi disponibili.                   |
+| Provider di Suggerimenti         | Descrizione                                                             |
+| -------------------------------- | ----------------------------------------------------------------------- |
+| `SuggestSummonableEntities.TYPE` | Suggerisce tutte le entità che possono essere evocate.  |
+| `SuggestAvailableSounds.TYPE`    | Suggerisce tutti i suoni che possono essere riprodotti. |
 
 ## Creare un Provider di Suggerimenti Personalizzato {#creating-a-custom-suggestion-provider}
 
-Se un provider predefinito non soddisfa i tuoi requisiti, puoi creare il tuo provider di suggerimenti personalizzato. Per fare questo, devi creare una classe che implementa l'interfaccia `SuggestionProvider` e fare override del metodo `getSuggestions`.
+Se un provider predefinito non soddisfa i tuoi requisiti, puoi creare il tuo provider di suggerimenti personalizzato. Per fare ciò, useremo `SuggestionProviders.serverOnly` per creare un metodo che usa dati dal server per suggerire argomenti.
 
 Per questo esempio, creeremo un provider di suggerimenti che suggerisce tutti i nomi utente dei giocatori sul server.
 

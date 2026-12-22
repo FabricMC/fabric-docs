@@ -2,6 +2,7 @@
 title: 自定义屏幕
 description: 学习如何给你的模组创建自定义屏幕。
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -26,7 +27,7 @@ authors:
 - 组件不应该在 `Screen` 的构造函数里创建，因为此时屏幕还没有初始化，并且某些变量（比如屏幕的宽 `width` 和高 `height`）也还没有正确地初始化。
 - 当屏幕正在初始化时，`init` 方法将被调用，这是创建组件对象的最佳时机。
   - 你可以通过 `addRenderableWidget` 方法来添加组件，这个方法接收任何实现了 `Drawable` 和 `Element` 接口的组件对象。
-- `extractRenderState` 方法将在每一帧被调用，你可以在这个方法里获取诸多上下文，比如鼠标的位置。
+- `extractRenderState` 方法每一帧都会被调用——你可以从该方法访问GUI图形提取器（提供鼠标位置）。
 
 举个例子，我们可以创建一个简单的屏幕，这个屏幕有一个按钮和一个按钮的标签。
 

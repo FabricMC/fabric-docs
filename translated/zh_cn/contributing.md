@@ -3,6 +3,8 @@ title: 贡献指南
 description: Fabric 文档贡献指南
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
+
 此网站使用 [VitePress](https://vitepress.dev/) 从多个 Markdown 文件生成静态 HTML 网页。你应该熟悉 [VitePress 支持的 Markdown 扩展](https://vitepress.dev/guide/markdown#features)。
 
 贡献此网站有三种方法：
@@ -223,7 +225,7 @@ authors:
 
 任何图片都应该放置在 `/public/assets` 文件夹中的合适位置。
 
-### 使用相对链接！ {#use-relative-links}
+### 使用相对链接！使用相对链接！ {#use-relative-links}
 
 这是因为版本管理系统会处理链接，在链接中预先添加版本号。如果你使用绝对链接，链接中不会添加版本号。
 

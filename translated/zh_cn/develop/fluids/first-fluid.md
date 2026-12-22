@@ -37,7 +37,7 @@ authors-nogithub:
 
 ## 创建流体类 {#creating-the-fluid-class}
 
-首先，我们会创建一个抽象类，这里命名为 `AcidFluid`，并让它继承基础的 `FlowingFluid` 类。随后，我们会重写那些源流体和流动流体都应保持一致的方法。
+首先，我们会创建一个抽象类，这里命名为 `AcidFluid`，并让它继承基础的 `FlowingFluid` 类。然后，我们将开始重写方法。
 
 请特别注意以下方法：
 
@@ -55,17 +55,19 @@ authors-nogithub:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/ModFluidIds.java#register
 
-我们将在一个新的类中使用这些 ID 来注册所有流体实例。并将其命名为 `ModFluids`。
+我们将在一个新类中使用这些 ID 来注册我们的流体。并将其命名为 `ModFluids`。
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/ModFluids.java#register
 
+与方块类似，流体也有属性。其中一个属性是用于舀起该流体的桶。我们尚未注册桶，但我们可以继续将其物品 ID 添加到流体属性中，并在稍后使用该 ID 注册物品。
+
+打开你的 `ModItemIds` 类并添加以下 `ResourceKey`：
+
+<<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#acid_bucket
+
 和方块一样，你需要确保该类被加载，这样所有包含流体实例的静态字段才会完成初始化。你可以创建一个空的 `initialize` 方法，并在你的[模组初始化器](../getting-started/project-structure#entrypoints)中调用它，以触发静态初始化。
 
-现在，回到 `AcidFluid` 类，添加以下方法，将已注册的流体实例与该流体关联起来：
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#sources
-
-到目前为止，我们已经注册了流体的源状态和流动状态。接下来，还需要为它注册一个桶和一个 `LiquidBlock`。
+到目前为止，我们已经注册了流体的状态。接下来，还需要为它注册一个桶和一个 `LiquidBlock`。
 
 ### 注册流体方块 {#fluid-blocks}
 
@@ -105,15 +107,11 @@ Minecraft 中的流体通常可以装入桶中，因此我们来看看如何为�
 
 :::
 
-::: tip
-
-Minecraft 还提供了其他标签，用于控制流体的行为：
+Minecraft 提供了标签（定义在 `FluidTags` 中）来控制流体的行为：
 
 - 如果你需要让模组的流体表现得像水一样（水下迷雾、可被海绵吸收、可游泳、减缓实体速度等），可以考虑将其添加到 `minecraft:water` 流体标签中。
 - 如果你需要让它表现得像熔岩一样（熔岩迷雾、可被炽足兽/恶魂游泳通过、减缓实体速度等），可以考虑将其添加到 `minecraft:lava` 流体标签中。
 - 如果你只需要其中的_部分_行为，则可以考虑使用 Mixin 对行为进行更精细的控制。
-
-:::
 
 在这个演示中，我们还会将酸液流体标签添加到水流体标签 `data/minecraft/tags/fluid/water.json` 中。
 

@@ -58,7 +58,9 @@ Um zwangsweise ein Tag hinzuzufügen und das defekte Format zu ignorieren, verwe
 
 Von deinem Mod erstellte Tags sollten Übersetzungen haben, damit andere Mods, wie beispielsweise Rezeptanzeigen, den Namen des Tags korrekt anzeigen können. Wenn für eines deiner Tags keine Übersetzung vorliegt, wirst du möglicherweise in deinen Logs eine Warnung sehen, die etwa wie folgt lautet:
 
-> Dev warning - Untranslated Item Tags detected. Please translate your item tags so other mods such as recipe viewers can properly display your tag's name.
+```text
+Dev warning - Untranslated Item Tags detected. Please translate your item tags so other mods such as recipe viewers can properly display your tag's name.
+```
 
 Wir können dem [Leitfaden zur Erstellung von Übersetzungen](./translations) folgen, um eine Übersetzung für unser Tag hinzuzufügen. Wir können denselben Übersetzungsbauer verwenden und den `TagKey` sowie den Anzeigenamen übergeben:
 

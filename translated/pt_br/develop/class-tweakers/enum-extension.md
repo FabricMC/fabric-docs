@@ -101,8 +101,6 @@ Se as modificações não aparecem, você pode tentar [validar o arquivo](./#val
 
 :::
 
-<!---->
-
 ::: info
 
 Você não verá [argumentos de construtor passados](#passing-constructor-arguments), [implementação de métodos](#implementing-abstract-methods) ou outros elementos no código-fonte descompilado.

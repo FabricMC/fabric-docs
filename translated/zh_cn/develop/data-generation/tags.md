@@ -58,7 +58,9 @@ Fabric 提供了几个辅助标签提供程序，其中一个用于物品，`Fab
 
 你所创建的标签应当包含翻译，以便其他模组（例如配方查看类模组）能够正确显示该标签的名称。如果您的某个标签缺少翻译，您可能会在日志中看到类似以下内容的警告：
 
-> Dev warning - Untranslated Item Tags detected. Please translate your item tags so other mods such as recipe viewers can properly display your tag's name.
+```text
+Dev warning - Untranslated Item Tags detected. Please translate your item tags so other mods such as recipe viewers can properly display your tag's name.
+```
 
 我们可以按照[翻译生成指南](./translations)为我们的标签添加译文。我们可以使用同一个翻译构建器，并传入 `TagKey` 以及显示名称：
 

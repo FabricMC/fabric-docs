@@ -102,8 +102,6 @@ Falls die Änderungen nicht sichtbar sind, kannst du versuchen, [die Datei zu va
 
 :::
 
-<!---->
-
 ::: info
 
 Im dekompilierten Quellcode wirst du weder [an den Konstruktor übergebene Argumente](#passing-constructor-arguments) noch [Methodenimplementierungen](#implementing-abstract-methods) oder andere Elemente sehen.

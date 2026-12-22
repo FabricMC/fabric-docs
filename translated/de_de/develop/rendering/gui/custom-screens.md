@@ -2,6 +2,7 @@
 title: Benutzerdefinierte Oberflächen
 description: Lerne, wie man benutzerdefinierte Oberflächen für deinen Mod erstellt.
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -26,7 +27,7 @@ Folgendes solltest du beachten:
 - Widgets werden nicht im Konstruktor erstellt, weil die Oberfläche zu diesem Zeitpunkt noch nicht initialisiert ist - und bestimmte Variablen, wie `width` (Breite) und `height` (Höhe), sind noch nicht verfügbar oder noch nicht genau.
 - Die `init`-Methode wird aufgerufen, wenn die Oberfläche initialisiert wird, und sie ist der beste Ort, um Widgets zu erstellen.
   - Du kannst Widgets mit der Methode `addRenderableWidget` hinzufügen, die jedes zeichenbare Widget akzeptiert.
-- Die Methode `extractRenderState` wird jeden Frame aufgerufen - über diese Methode kannst du auf den GUI-Grafik-Extraktor und die Mausposition zugreifen.
+- Die Methode `extractRenderState` wird jeden Frame aufgerufen - von dieser Methode aus kannst du auf den GUI-Grafik-Extraktor (der die Position der Maus bereitstellt) zugreifen.
 
 Als Beispiel können wir eine einfache Oberfläche erstellen, der eine Schaltfläche und eine Beschriftung darüber enthält.
 

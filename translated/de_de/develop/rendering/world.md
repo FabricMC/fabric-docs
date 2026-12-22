@@ -32,7 +32,7 @@ Nachdem wir nun diese beiden Phasen kennengelernt haben, wollen wir uns ansehen,
 
 ## Benutzerdefinierte Render-Pipelines {#custom-render-pipelines}
 
-Nehmen wir an, wir möchten Wegpunkte rendern, die durch Wände hindurch sichtbar sein sollen. Die nächstgelegene Vanilla-Pipeline dafür wäre `RenderPipelines#DEBUG_FILLED_BOX`, aber diese rendert nicht durch Wände hindurch, sodass wir eine benutzerdefinierte Render-Pipeline benötigen.
+Nehmen wir an, wir möchten Wegpunkte rendern, die durch Wände hindurch sichtbar sein sollen. Die nächstgelegene Vanilla-Pipeline dafür wäre `RenderPipelines#debugPrimitive` mit `DebugPrimitiveRenderPipelineVariant#QUADS`, aber diese rendert nicht durch Wände hindurch, sodass wir eine benutzerdefinierte Render-Pipeline benötigen.
 
 ### Eine benutzerdefinierte Render-Pipeline definieren {#defining-a-custom-render-pipeline}
 
@@ -56,12 +56,6 @@ Beachte, dass wir im obigen Code den `WaypointRenderState` in einem Feld speiche
 
 Jetzt werden wir die "Zeichenphase" implementieren. Dies sollte aufgerufen werden, nachdem alle Wegpunkte, die du rendern möchtest, während der "Extraktionsphase" zum `waypointState` hinzugefügt wurden.
 
-::: info
-
-In 26.3 verwenden wir ein Mixin, um `draw` aufzurufen, da die Fabric API keinen Render-Pass bereitstellt. Siehe `LevelRendererMixin`.
-
-:::
-
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/CustomRenderPipeline.java#custom_pipelines_drawing_phase
 
 Beachte, dass die im `StagedVertexBuffer` Konstruktor verwendete Größe von der verwendeten Render-Pipeline abhängt. In unserem Fall ist es `RenderType.SMALL_BUFFER_SIZE`.
@@ -80,6 +74,6 @@ Durch die Kombination aller oben genannten Schritte, erhalten wir eine einfache 
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/CustomRenderPipeline.java
 
-Vergiss auch nicht das `GameRendererMixin` und das `LevelRendererMixin`! Hier ist das Ergebnis:
+Vergiss auch nicht das `GameRendererMixin`! Hier ist das Ergebnis:
 
 ![Ein Wegpunkt, der durch Wände hindurch gerendert wird](/assets/develop/rendering/world-rendering-custom-render-pipeline-waypoint.png)

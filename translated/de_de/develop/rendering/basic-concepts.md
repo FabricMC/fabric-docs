@@ -105,8 +105,6 @@ Dies sollte einen schönen Diamanten ergeben - da wir den Zeichenmodus `TRIANGLE
 
 ![Vier Schritte, die die Platzierung der Eckpunkte auf der Oberfläche zeigen, um zwei Dreiecke zu formen](/assets/develop/rendering/concepts-practical-example-draw-process.png)
 
-Da wir in diesem Beispiel auf dem HUD zeichnen, werden wir die `HudElementRegistry` verwenden:
-
 :::warning WICHTIGES UPDATE
 
 Ab Version 1.21.8 wurde der für die HUD-Rendering übergebene Matrixstapel von `PoseStack` zu `Matrix3x2fStack` geändert. Die meisten Methoden unterscheiden sich geringfügig und verwenden keinen Parameter `z` mehr, aber die Konzepte sind dieselben.
@@ -117,11 +115,11 @@ Lies für weitere Informationen die wichtige Aktualisierung oben.
 
 :::
 
-**Registrierung des Elements:**
+Da wir in diesem Beispiel auf dem HUD zeichnen, werden wir die `HudElementRegistry` verwenden. Lasst uns das Element registrieren:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#registration
 
-**Implementation von `hudLayer()`:**
+Dies ist die Implementation von `hudLayer()`:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#hud_layer
 

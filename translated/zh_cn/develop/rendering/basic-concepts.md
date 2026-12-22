@@ -105,8 +105,6 @@ Minecraft 26.2 不支持使用原始 OpenGL，因为[它已发布可选的 Vulka
 
 ![四个步骤展示顶点在屏幕上的放置是如何形成两个三角形的](/assets/develop/rendering/concepts-practical-example-draw-process.png)
 
-由于我们在本例中在平视显示器（HUD）上绘制，因此我们将使用 `HudElementRegistry`：
-
 :::warning 重要更新
 
 从 1.21.8 开始，传入 HUD 渲染的矩阵栈由 `PoseStack` 改变为 `Matrix3x2fStack`。大多数方法都略有些不同，不再接收 `z` 参数，但概念还是相同的。
@@ -117,11 +115,11 @@ Minecraft 26.2 不支持使用原始 OpenGL，因为[它已发布可选的 Vulka
 
 :::
 
-**元素注册：**
+由于本示例中我们要在平视显示器（HUD）上绘制，因此将使用 `HudElementRegistry`。让我们注册该元素：
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#registration
 
-**`hudLayer()` 的实现：**
+这是 `hudLayer()` 的实现：
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#hud_layer
 

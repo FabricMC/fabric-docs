@@ -105,8 +105,6 @@ Questo dovrebbe darci un diamante carino - siccome stiamo usando la modalità di
 
 ![Quattro passaggi che mostrano il posizionamento dei vertici sullo schermo per formare due triangoli](/assets/develop/rendering/concepts-practical-example-draw-process.png)
 
-Siccome stiamo disegnando sulla HUD in questo esempio, useremo la `HudElementRegistry`:
-
 :::warning AGGIORNAMENTO IMPORTANTE
 
 A partire da 1.21.8, il matrix stack usato per il rendering del HUD è cambiato da `PoseStack` a `Matrix3x2fStack`. La maggior parte dei metodi è leggermente diversa, e non prende più un parametro `z`, ma i concetti sono gli stessi.
@@ -117,11 +115,11 @@ Leggi l'aggiornamento importante sopra per maggiori informazioni.
 
 :::
 
-**Registrazione dell'elemento:**
+Siccome stiamo disegnando sulla HUD in questo esempio, useremo la `HudElementRegistry`. Registriamo l'elemento:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#registration
 
-**Implementazione di `hudLayer()`:**
+Questa è l'implementazione di `hudLayer()`:
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java#hud_layer
 
