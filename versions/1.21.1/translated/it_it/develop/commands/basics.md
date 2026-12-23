@@ -2,18 +2,18 @@
 title: Creare Comandi
 description: Creare comandi con parametri e azioni complesse.
 authors:
+  - Atakku
   - dicedpixels
+  - haykam821
   - i509VCB
-  - pyrofab
-  - natanfudge
   - Juuxel
-  - solidblock
   - modmuss50
-  - technici4n
-  - atakku
-  - haykam
   - mschae23
-  - treeways
+  - natanfudge
+  - Pyrofab
+  - SolidBlock-cn
+  - Technici4n
+  - Treeways
   - xpple
 ---
 
@@ -62,10 +62,10 @@ Command<ServerCommandSource> command = context -> {
 I comandi sono registrati all'interno del `CommandRegistrationCallback` fornito dall'API di Fabric.
 
 :::info
-Per informazioni su come registrare i callback, vedi per favore la guida [Eventi](../events).
+Per informazioni su come registrare i callback, vedi per favore la guida [Eventi](../events/).
 :::
 
-L'evento dovrebbe essere registrato nell'[initializer della tua mod](./getting-started/project-structure#entrypoints).
+L'evento dovrebbe essere registrato nell'[initializer della tua mod](../getting-started/project-structure#entrypoints).
 
 Il callback ha tre parametri:
 

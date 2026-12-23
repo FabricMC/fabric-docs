@@ -64,7 +64,7 @@ Befehle werden innerhalb des `CommandRegistrationCallback` registriert, der von 
 
 ::: info
 
-Informationen zur Registrierung von Callbacks findest du in der Anleitung [Events](../events).
+Informationen zur Registrierung von Callbacks findest du in der Anleitung [Events](../events/).
 
 :::
 
@@ -108,7 +108,7 @@ Falls gewünscht, kannst du auch dafür sorgen, dass ein Befehl nur unter bestim
 
 ### Befehlsanforderungen {#command-requirements}
 
-Angenommen, du hast einen Befehl, den nur Moderatoren ausführen können sollen. An dieser Stelle kommt die Methode `requires()` ins Spiel. Die Methode `requires()` hat ein Argument vom Typ `Predicate<S>`, das einen `CommandSourceStack` bereitstellt, mit dem getestet und festgestellt wird, ob die `CommandSource` den Befehl ausführen kann.
+Angenommen, du hast einen Befehl, den nur Moderatoren ausführen können sollen. An dieser Stelle kommt die Methode `requires()` ins Spiel. Die Methode `requires()` hat ein Argument vom Typ `PermissionProviderCheck`, das einen `CommandSourceStack` verwendet, mit dem getestet und festgestellt wird, ob die `CommandSource` den Befehl ausführen kann. Als ein Vanilla Beispiel siehe `Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#required_command{3}
 
@@ -164,6 +164,8 @@ Brigadier [wird nur Befehlsknoten mit Argumenten umleiten](https://github.com/Mo
 - Überprüfe die Methode `sendSuccess()` – Möglicherweise hast du vergessen, einen booleschen Wert als zweites Argument anzugeben. Denke auch daran dass seit Minecraft 1.20 der erste Parameter `Supplier<Component>` anstelle eines `Component` ist.
 
 - Ein Befehl sollte eine ganze Zahl zurückgeben - Bei der Registrierung von Befehlen akzeptiert die Methode `executes()` ein `Command` Objekt, das normalerweise ein Lambda ist. Das Lambda sollte eine ganze Zahl zurückgeben, anstelle anderen Typen.
+
+- Stelle sicher, dass deine Argumenttypen von `StringRepresentableArgument` erben und unter `BuiltInRegistries#COMMAND_ARGUMENT_TYPE` registriert sind, dass deine Berechtigungsprüfungen `PermissionProviderCheck` und nicht nur `Predicate` implementieren und dass deine Vorschläge `SerializableCustomSuggestion` implementieren und in `BuiltInRegistries.COMMAND_SUGGESTION_TYPE` registriert sind. Alternativ können rein serverseitige Vorschläge `SuggestionProviders.serverOnly` verwenden.
 
 ### Kann ich Befehle zur Laufzeit registrieren? {#can-i-register-commands-at-runtime}
 

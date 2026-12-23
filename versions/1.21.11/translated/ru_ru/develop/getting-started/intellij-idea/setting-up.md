@@ -2,10 +2,10 @@
 title: Настройка IntelliJ IDEA
 description: Пошаговое руководство по настройке IntelliJ IDEA для создания модов с помощью Fabric.
 authors:
-  - 2xsaiko
   - Andrew6rant
   - asiekierka
   - Daomephsta
+  - dblsaiko
   - dicedpixels
   - falseresync
   - IMB11
@@ -55,4 +55,4 @@ next:
 
 ### О создании проекта {#about-creating-a-project}
 
-Хотя можно создать проект с помощью этого плагина, делать это не рекомендуется, поскольку шаблоны часто устаревают. Вместо этого воспользуйтесь [Создание проекта](.../creating-a-project), чтобы использовать Fabric Template Mod Generator.
+Хотя можно создать проект с помощью этого плагина, делать это не рекомендуется, поскольку шаблоны часто устаревают. Вместо этого воспользуйтесь [Создание проекта](../creating-a-project), чтобы использовать Fabric Template Mod Generator.

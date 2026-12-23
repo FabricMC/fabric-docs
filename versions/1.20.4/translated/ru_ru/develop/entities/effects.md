@@ -3,14 +3,13 @@ title: Эффекты состояния
 description: Узнайте, как создавать свои собственные эффекты состояния.
 authors:
   - dicedpixels
-  - YanisBft
-  - FireBlast
   - Friendly-Banana
   - SattesKrokodil
+  - TheFireBlast
+  - YanisBft
 authors-nogithub:
   - siglong
   - tao0lu
-
 search: false
 ---
 
@@ -26,13 +25,13 @@ search: false
 
 Давайте создадим класс нашего эффекта, который будет наследовать основной класс всех эффектов — `MobEffect`.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/effect/TaterEffect.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/effect/TaterEffect.java)
 
 ### Регистрация нашего эффекта
 
 Схожим с регистрацией блоков и предметов образом, мы используем `Registry.register`, чтобы зарегистрировать наш эффект в реестре `MOB_EFFECT`. Это можно сделать в нашем инициализаторе.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/effect/ExampleModEffects.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/effect/ExampleModEffects.java)
 
 ### Переводы и текстуры
 
@@ -42,7 +41,7 @@ search: false
 
 Иконка эффекта состояния представляет собой PNG-файл размером 18×18 пикселей. Поместите свою иконку в папку:
 
-```:no-line-numbers
+```text:no-line-numbers
 resources/assets/example-mod/textures/mob_effect/tater.png
 ```
 

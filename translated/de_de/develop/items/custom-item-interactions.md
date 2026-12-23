@@ -23,7 +23,7 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 ## Überschreibbare Events {#overridable-events}
 
-Glücklicherweise verfügt die Klasse Item über viele Methoden, die überschrieben werden können, um zusätzliche Funktionen zu deinen Items hinzuzufügen.
+Glücklicherweise verfügt die Item-Klasse über viele Methoden, die überschrieben werden können, um zusätzliche Funktionen zu deinen Items hinzuzufügen.
 
 ::: info
 
@@ -54,10 +54,4 @@ Wie üblich solltest du deine Items registrieren, ein Modell und eine Textur hin
 
 Wie du sehen kannst, sollte der Blitz 10 Blöcke vor dir - dem Spieler - erscheinen.
 
-:::warning WARNUNG: KANN ANFÄLLE AUSLÖSEN!
-
-Das folgende Video enthält Bildmaterial und anhaltende Lichtblitze, die bei Personen, die anfällig für photosensitive Epilepsie sind oder unter anderen Lichtempfindlichkeiten leiden, Beschwerden auslösen können.
-
-:::
-
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">Den Blitzstick benutzen</VideoPlayer>
+![Verwendung des Blitz-Stabs](/assets/develop/items/custom_items_0.webm){warn}

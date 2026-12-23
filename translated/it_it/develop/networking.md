@@ -14,11 +14,12 @@ authors:
   - NetUserGet
   - NShak
   - parzivail
+  - skippyall
   - skycatminepokie
   - SolidBlock-cn
   - Voleil
   - Wxffel
-  - YTG123-Mods
+  - YTG1234
   - zulrang
 ---
 
@@ -50,7 +51,7 @@ Un payload sono i dati che vengono inviati in un pacchetto.
 
 :::
 
-Questo può essere fatto creando un `Record` Java con un parametro `BlockPos` che implementi `CustomPacketPayload`.
+Questo può essere fatto creando un `Record` Java con parametri `BlockPos` e `int`, che implementi `CustomPacketPayload`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/networking/basic/ClientboundSummonLightningPayload.java#summon_lightning_payload
 
@@ -97,7 +98,7 @@ Inviamo pacchetti solo quando l'azione viene avviata sul server, uscendo anticip
 
 <<< @/reference/latest/src/main/java/com/example/docs/networking/basic/LightningTaterItem.java#client_check
 
-Creiamo un'istanza del payload con la posizione dell'utente:
+Creiamo un'istanza del payload con la posizione dell'utente e l'ID dell'entità per il fulmine:
 
 <<< @/reference/latest/src/main/java/com/example/docs/networking/basic/LightningTaterItem.java#payload_instance
 
@@ -127,7 +128,7 @@ In questo caso, definiremo l'azione da attivare all'interno dell'implementazione
 
 Esaminiamo il codice sopra.
 
-Possiamo accedere ai dati dal nostro payload chiamando i metodi getter del Record. In questo caso `payload.pos()`. Che può poi essere usato per ottenere le coordinate `x`, `y` e `z`.
+Possiamo accedere ai dati dal nostro payload chiamando i metodi getter del Record. In questo caso si può usare `payload.pos()` per ottenere le posizioni `x`, `y` e `z`, e `payload.id()` per l'ID dell'entità:
 
 <<< @/reference/latest/src/client/java/com/example/docs/network/basic/ExampleModNetworkingBasicClient.java#payload_pos
 
@@ -137,7 +138,7 @@ Infine, creiamo una `LightningBolt` e aggiungiamola al livello.
 
 Ora, aggiungendo questa mod a un server, e quando un giocatore usa il nostro oggetto Lightning Tater, ogni giocatore vedrà un fulmine colpire la posizione dell'utente.
 
-<VideoPlayer src="/assets/develop/networking/summon-lightning.webm">Evocazione di un lampo con una Lightning Tater</VideoPlayer>
+![Evocazione di un lampo con una Lightning Tater](/assets/develop/networking/summon-lightning.webm)
 
 ### Inviare un Pacchetto al Server {#sending-a-packet-to-the-server}
 
@@ -187,4 +188,4 @@ Inoltre, l'entità-bersaglio deve essere un'entità vivente, e limitiamo la dist
 
 Ora, quando un giocatore cerca di usare una Patata Velenosa su un'entità vivente, l'effetto Luminescenza verrà applicato.
 
-<VideoPlayer src="/assets/develop/networking/use-poisonous-potato.webm">Effetto Luminescenza applicato quando una Patata Velenosa viene usata su un'entità vivente</VideoPlayer>
+![Effetto Luminescenza applicato quando una Patata Velenosa viene usata su un'entità vivente](/assets/develop/networking/use-poisonous-potato.webm)

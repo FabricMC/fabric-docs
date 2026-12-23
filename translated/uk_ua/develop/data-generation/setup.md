@@ -6,14 +6,14 @@ authors:
   - Earthcomputer
   - haykam821
   - Jab125
+  - MarcusElg
   - matthewperiut
   - modmuss50
   - Shnupbups
   - skycatminepokie
-  - SolidBlock
+  - SolidBlock-cn
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 ## Що таке генерація даних? {#what-is-data-generation}
@@ -36,7 +36,7 @@ authors-nogithub:
 
 ### Власноруч {#manually-enabling-data-generation}
 
-По-перше, нам потрібно ввімкнути генерацію даних у файлі `build.gradle`.
+По-перше, нам потрібно ввімкнути генерацію даних у файлі `build.gradle`. Обов’язково замініть `example-mod` на ID вашого мода.
 
 <<< @/reference/build.gradle#datagen_setup_configure
 

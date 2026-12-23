@@ -2,18 +2,18 @@
 title: Befehle erstellen
 description: Befehle mit komplexen Parametern und Aktionen erstellen.
 authors:
+  - Atakku
   - dicedpixels
+  - haykam821
   - i509VCB
-  - pyrofab
-  - natanfudge
   - Juuxel
-  - solidblock
   - modmuss50
-  - technici4n
-  - atakku
-  - haykam
   - mschae23
-  - treeways
+  - natanfudge
+  - Pyrofab
+  - SolidBlock-cn
+  - Technici4n
+  - Treeways
   - xpple
 ---
 
@@ -61,10 +61,10 @@ Command<ServerCommandSource> command = context -> {
 Befehle werden innerhalb des `CommandRegistrationCallback` registriert, der von der Fabric API bereitgestellt wird.
 
 :::info
-Informationen zur Registrierung von Callbacks findest du in der Anleitung [Events](../events).
+Informationen zur Registrierung von Callbacks findest du in der Anleitung [Events](../events/).
 :::
 
-Das Event sollte in deinem [Mod Initialisierer](./getting-started/project-structure#entrypoints) registriert werden.
+Das Event sollte in deinem [Mod Initialisierer](../getting-started/project-structure#entrypoints) registriert werden.
 
 Der Callback hat drei Parameter:
 

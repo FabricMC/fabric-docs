@@ -12,9 +12,11 @@ Armor provides the player with increased defense against attacks from mobs and o
 ## Creating an Armor Material {#creating-an-armor-material}
 
 ::: info
+
 If you plan to make multiple armor materials, consider using an `Enum` to store them. Vanilla does this in the `ArmorMaterials` class, which stores all the armor materials that are used in the game.
 
 This class can also be used to determine your armor material's properties in relation to vanilla armor materials.
+
 :::
 
 All armor items - like tools - have an armor material.
@@ -133,7 +135,9 @@ For example purposes, you may use the following textures and model JSON as a ref
 <DownloadEntry type="Item Textures" visualURL="/assets/develop/items/armor_0.png" downloadURL="/assets/develop/items/example_armor_item_textures.zip" />
 
 ::: info
+
 You will need model JSON files for all the items, not just the helmet, it's the same principle as other item models.
+
 :::
 
 @[code](@/reference/1.20.4/src/main/resources/assets/example-mod/models/item/guidite_helmet.json)

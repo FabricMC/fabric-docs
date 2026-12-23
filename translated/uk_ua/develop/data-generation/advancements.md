@@ -4,12 +4,12 @@ description: Посібник із налаштування генерації �
 authors:
   - cassiancc
   - CelDaemon
+  - MarcusElg
   - MattiDragon
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 <!---->
@@ -43,6 +43,12 @@ authors-nogithub:
 ## Прості досягнення {#simple-advancements}
 
 Ось просте досягнення для отримання ґрунту:
+
+::: tip
+
+Це кореневе досягнення, тому ми використовуємо `rootDisplay` для встановлення тла цього досягнення. Дочірні досягнення використовують `display`.
+
+:::
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#datagen_advancements_simple_advancement
 
@@ -86,6 +92,14 @@ authors-nogithub:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#reward_types
 
+::: warning
+
+Тут застосовано тимчасове обхідне рішення, щоб уникнути збою гри через те, що таблиця здобичі не генерується.
+
+<<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#terrible_workaround
+
+:::
+
 ## Власні критерії {#custom-criteria}
 
 ::: warning
@@ -122,7 +136,7 @@ authors-nogithub:
 
 ::: info
 
-Щоб дізнатися більше про кодеки, перегляньте сторінку [кодеків](../codecs).
+Щоб дізнатися більше про кодеки, див. сторінку про [кодеки](../serialization/codecs).
 
 :::
 
@@ -192,6 +206,6 @@ authors-nogithub:
 
 ## Умови ресурсів {#resource-conditions}
 
-Щоб застосувати [умову ресурсів](../resource-conditions) до досягнення, згенерованого на основі даних, оберніть споживача за допомогою `withConditions` і вкажіть будь-які умови ресурсів, які ви хочете застосувати. Тоді це створить досягнення із застосованими умовами ресурсів:
+Щоб застосувати [умову ресурсів](../resource-conditions) до генерованого даними досягнення, оберніть споживача за допомогою `withConditions` і вкажіть будь-які умови ресурсів, які ви хочете застосувати. Тоді це створить досягнення із застосованими умовами ресурсів:
 
 <<< @/reference/latest/src/client/java/com/example/docs/datagen/ExampleModAdvancementProvider.java#datagen_advancements_conditions

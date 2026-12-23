@@ -1,22 +1,15 @@
 {
   "explorer.autoRevealExclude": {
-    "versions/**": true
+    "versions/**/*": true
   },
   "explorer.excludeGitIgnore": true,
   "files.exclude": {
-    "translated/**": true,
-    "versions/**": true
+    "translated/**/*": true,
+    "versions/**/*": true
   },
   "markdown.copyFiles.destination": {
     "*": "public/assets/${documentRelativeDirName}/${documentBaseName}/${fileName}"
   },
-  "markdownlint.lintWorkspaceGlobs": [
-    "**/*.md",
-    "!node_modules/**",
-    "!README.md",
-    "!translated/**",
-    "!versions/**"
-  ],
   "markdown.validate.enabled": true,
-  "sarif-viewer.connectToGithubCodeScanning": "off"
+  "vue.server.includeLanguages": ["vue", "markdown"]
 }

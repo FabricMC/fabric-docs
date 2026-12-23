@@ -32,7 +32,7 @@ Now, with these two phases in mind, let's look at how to create a custom render 
 
 ## Custom Render Pipelines {#custom-render-pipelines}
 
-Let's say we want to render waypoints, which should appear through walls. The closest vanilla pipeline for that would be `RenderPipelines#DEBUG_FILLED_BOX`, but it doesn't render through walls, so we will need a custom render pipeline.
+Let's say we want to render waypoints, which should appear through walls. The closest vanilla pipeline for that would be `RenderPipelines#debugPrimitive` with `DebugPrimitiveRenderPipelineVariant#QUADS`, but it doesn't render through walls, so we will need a custom render pipeline.
 
 ### Defining a Custom Render Pipeline {#defining-a-custom-render-pipeline}
 

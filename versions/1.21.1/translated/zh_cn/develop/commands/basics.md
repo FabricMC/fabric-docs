@@ -2,18 +2,18 @@
 title: 创建命令
 description: 创建带有复杂参数和行为的命令。
 authors:
+  - Atakku
   - dicedpixels
+  - haykam821
   - i509VCB
-  - pyrofab
-  - natanfudge
   - Juuxel
-  - solidblock
   - modmuss50
-  - technici4n
-  - atakku
-  - haykam
   - mschae23
-  - treeways
+  - natanfudge
+  - Pyrofab
+  - SolidBlock-cn
+  - Technici4n
+  - Treeways
   - xpple
 ---
 
@@ -60,10 +60,10 @@ Command<ServerCommandSource> command = context -> {
 可以通过 Fabric API 提供的 `CommandRegistrationCallback` 来注册命令 。
 
 :::info
-关于如何注册回调，请查看[事件](../events) 指南。
+关于如何注册回调，请查看[事件](../events/) 指南。
 :::
 
-该事件应要在你的模组的[入口点](./getting-started/project-structure#entrypoints)中注册。
+该事件应要在你的模组的[入口点](../getting-started/project-structure#entrypoints)中注册。
 
 这个回调有三个参数：
 

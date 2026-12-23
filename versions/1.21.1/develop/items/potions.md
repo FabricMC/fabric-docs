@@ -3,9 +3,9 @@ title: Potions
 description: Learn how to add a custom potion for various mob effects.
 authors:
   - dicedpixels
-  - PandoricaVi
   - Drakonkinst
   - JaaiDead
+  - PandoricaVi
 
 search: false
 ---
@@ -32,7 +32,9 @@ We pass an instance of `MobEffectInstance`, which takes 3 parameters:
 - `int amplifier` - An amplifier for the effect. For example, Haste II would have an amplifier of 1.
 
 ::: info
+
 To create your own potion effect, please see the [Effects](../entities/effects) guide.
+
 :::
 
 ### Registering the Potion {#registering-the-potion}

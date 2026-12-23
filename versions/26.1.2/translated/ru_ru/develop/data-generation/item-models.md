@@ -193,7 +193,7 @@ resources:
 
 == Предпросмотр
 
-<VideoPlayer src="/assets/develop/data-generation/item-model/flashlight_turning_on.webm">Фонарик включается и выключается</VideoPlayer>
+![Фонарик включается и выключается](/assets/develop/data-generation/item-model/flashlight_turning_on.webm)
 
 ::::
 

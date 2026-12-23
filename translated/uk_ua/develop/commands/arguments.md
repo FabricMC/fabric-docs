@@ -1,6 +1,8 @@
 ---
 title: Аргументи команд
 description: Дізнайтеся, як створювати команди зі складними аргументами.
+
+# TODO: add authors
 ---
 
 Аргументи використовуються в більшості команд. Іноді вони можуть бути необов’язковими, тобто якщо ви не надасте аргумент, команда також буде виконана. Один нод може мати кілька типів аргументів, але майте на увазі, що існує можливість двозначність, якої слід уникати.
@@ -39,7 +41,7 @@ description: Дізнайтеся, як створювати команди зі
 
 Наприклад, ви можете створити тип аргументу, який аналізує `BlockPos` із рядка в такому форматі: `{x, y, z}`
 
-<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgumentType.java#custom_argument_types
+<<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
 ### Реєстрація спеціальних типів аргументів {#registering-custom-argument-types}
 

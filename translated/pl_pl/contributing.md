@@ -3,11 +3,13 @@ title: Wytyczne współtworzenia
 description: Wytyczne dotyczące współtworzenia i wnoszenia wkładu do dokumentacji Fabric.
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
+
 Ta strona używa [VitePress](https://vitepress.dev/) do generowania statycznego HTML-a z różnych plików Markdown. Powinieneś zapoznać się z [rozszerzeniami języka Markdown obsługiwanymi przez vitepress](https://vitepress.dev/guide/markdown#features).
 
 Istnieją trzy sposoby, w jakie możesz pomóc współtworzyć tę stronę:
 
-- [Tłumaczenie dokumentacji](#translating-documentation)
+- [Tłumaczenie](#translating-documentation)
 - [Współtworzenie treści](#contributing-content)
 - [Współtworzenie frameworka](#contributing-framework)
 

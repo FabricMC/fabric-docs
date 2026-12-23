@@ -1,15 +1,17 @@
 ---
 title: Інструкції щодо внеску
-description: Інструкції щодо додавання до документації Fabric.
+description: Інструкції щодо внесків до документації Fabric.
 ---
 
-Цей сайт використовує [VitePress](https://vitepress.dev/) для створення статичного HTML з різних файлів Markdown. Ви повинні ознайомитися з розширеннями [Markdown, які підтримує VitePress](https://vitepress.dev/guide/markdown#features).
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
 
-Ви можете зробити свій внесок у розвиток цього сайту трьома способами:
+Ця сторінка використовує [VitePress](https://vitepress.dev/) для створення статичного HTML з різних файлів Markdown. Ви повинні ознайомитися з розширеннями [Markdown, які підтримує VitePress](https://vitepress.dev/guide/markdown#features).
+
+Ви можете зробити свій внесок у розвиток цієї сторінки трьома способами:
 
 - [Переклад документації](#translating-documentation)
-- [Доповнення вмісту](#contributing-content)
-- [Доповнення фреймворку](#contributing-framework)
+- [Додатковий уміст](#contributing-content)
+- [Додатковий каркас](#contributing-framework)
 
 Усі внески мають відповідати нашим [правилам стилю](#style-guidelines).
 
@@ -19,7 +21,7 @@ description: Інструкції щодо додавання до докуме�
 
 <!-- markdownlint-disable titlecase-rule -->
 
-## <Badge type="tip">new-content</Badge> Доповнення вмісту {#contributing-content}
+## <Badge type="tip">new-content</Badge> Додатковий вміст {#contributing-content}
 
 <!-- markdownlint-enable titlecase-rule -->
 
@@ -33,14 +35,14 @@ description: Інструкції щодо додавання до докуме�
 4. <Badge type="tip">stage:cleanup</Badge> — граматика, лінтування…
 5. <Badge type="tip">stage:ready</Badge>: — готово до об’єднання!
 
-Весь вміст має відповідати нашим [правилам стилю](#style-guidelines).
+Весь уміст має відповідати нашим [правилам стилю](#style-guidelines).
 
 ### 1. Підготуйте свої зміни {#1-prepare-your-changes}
 
 Ця сторінка має відкритий код у репозиторії GitHub, що означає, що ми покладаємося на потік GitHub:
 
 1. [Форк репозиторію GitHub](https://github.com/FabricMC/fabric-docs/fork)
-2. Створіть нову гілку у вашому форку
+2. Створіть нову гілку вашого форка
 3. Унесіть зміни в цю гілку
 4. Відкрийте запит на зміни в початковому репозиторії
 
@@ -48,7 +50,7 @@ description: Інструкції щодо додавання до докуме�
 
 Ви можете вносити зміни за допомогою вебінтерфейсу на GitHub або розробляти та переглядати сторінку локально.
 
-#### Клонування вашого форку {#clone-your-fork}
+#### Клонування вашого форка {#clone-your-fork}
 
 Якщо ви хочете розробляти локально, вам потрібно буде встановити [Git](https://git-scm.com/).
 
@@ -111,7 +113,7 @@ git push
 
 Якщо команда документації вважає, що ви можете розширити свій запит на зміну, член команди додасть мітку <Badge type="tip">stage:expansion</Badge> до вашого запиту разом із коментарем, у якому пояснюється, що, на їхню думку, ви можете розширити. Якщо ви згодні з пропозицією, ви можете розширити свій запит на зміну.
 
-Якщо ви не хочете розширювати свій запит на зміни, але ви раді, щоб хтось інший розширив його пізніше, вам слід створити проблему на [сторінці проблем](https://github.com/FabricMC/ fabric-docs/issues) і поясніть, що, на вашу думку, можна розширити. Потім команда документації додасть мітку <Badge type="tip">help-wanted</Badge> до вашого запиту.
+Якщо ви не хочете розширювати свій запит на зміни, але ви раді, щоб хтось інший розширив його пізніше, вам слід створити проблему на [сторінці проблем](https://github.com/FabricMC/fabric-docs/issues) і поясніть, що, на вашу думку, можна розширити. Потім команда документації додасть мітку <Badge type="tip">help-wanted</Badge> до вашого запиту.
 
 ### 3. <Badge type="tip">stage:verification</Badge> — перевірка вмісту {#3-content-verification}
 

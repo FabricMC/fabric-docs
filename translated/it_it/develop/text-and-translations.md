@@ -8,7 +8,7 @@ resources:
   https://docs.neoforged.net/docs/resources/client/i18n/: I18n e L10n - NeoForge Docs (EN, tranne la generazione)
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [br, ColorSwatch, u] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [br, ColorSwatch, u] } } -->
 
 Ogni volta che Minecraft mostra testo nel gioco, è con tutta probabilità definito da un oggetto `Component`.
 Questo tipo personalizzato è preferito ad una `String` per permettere formattazione più avanzata, che comprende colori, grassetto, offuscamento, ed eventi ai clic. Permettono inoltre accesso più semplice al sistema di traduzione, rendendo semplice la traduzione di qualsiasi elemento dell'interfaccia.
@@ -84,7 +84,7 @@ Se vuoi fare riferimento a ciò che, nel nostro caso, è l'attaccante, useresti 
 
 <!-- NOTE: These have been put into the example mod as they're likely to be updated to codecs in the next few updates. -->
 
-Come già accennato prima, puoi serializzare testo a JSON con il codec di testo. Per maggiori informazioni, vedi la pagina sui [Codec](./codecs).
+Come già accennato prima, puoi serializzare testo a JSON con il codec di testo. Per maggiori informazioni, vedi la pagina sui [Codec](./serialization/codecs).
 
 <<< @/reference/latest/src/client/java/com/example/docs/rendering/TextTests.java#component_to_string
 

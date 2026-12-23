@@ -1,14 +1,15 @@
 ---
 title: Custom Data Components
-description: Learn how to add custom data to your items using the new 1.20.5 component system.
+description: Learn how to add custom data to your items using the data component system.
 authors:
-  - Romejanic
   - ekulxam
+  - Maganoos
+  - Romejanic
 resources:
   https://minecraft.wiki/w/Data_component_format#List_of_components: List of vanilla components - Minecraft Wiki
 ---
 
-As your items grow more complex, you may find yourself needing to store custom data associated with each item. The game allows you to store persistent data within an `ItemStack`, and as of 1.20.5 the way we do that is by using **Data Components**.
+As your items grow more complex, you may find yourself needing to store custom data associated with each item. The game allows you to store persistent data within an `ItemStack` by using **Data Components**.
 
 Data Components replace NBT data from previous versions with structured data types which can be applied to an `ItemStack` to store persistent data about that stack. Data components are namespaced, meaning we can implement our own data components to store custom data about an `ItemStack` and access it later. A full list of the vanilla data components can be found on this [Minecraft wiki page](https://minecraft.wiki/w/Data_component_format#List_of_components).
 
@@ -50,7 +51,7 @@ You can see that we're now passing `<Integer>` as our generic type, indicating t
 
 For our codec, we are using the provided `ExtraCodecs.NON_NEGATIVE_INT` codec. We can get away with using basic codecs for simple components like this, but more complex scenarios might require a custom codec (this will be covered briefly later on).
 
-For our `StreamCodec` (sending the information to the client), we're using `ByteBufCodecs.VAR_INT`. A VarInt is a method of storing integers using a dynamic number of bytes. A smaller integer will be encoded in less bytes, while a larger integer will require more bytes.
+For our `StreamCodec` (sending the information to the client), we're using `ByteBufCodecs.VAR_INT`. A `VarInt` is a method of storing integers using a dynamic number of bytes. A smaller integer will be encoded in less bytes, while a larger integer will require more bytes.
 
 ::: warning
 
@@ -252,7 +253,7 @@ public record AdvancedCustomComponent(float temperature, boolean burnt) {
 }
 ```
 
-Since we are defining a custom data structure, there won't be a pre-existing `Codec` for our use case like with the [basic component](#basic-data-components). This means we're going to have to construct our own codec. Let's define one in our record class using a `RecordCodecBuilder` which we can reference once we register the component. For more details on using a `RecordCodecBuilder` you can refer to [this section of the Codecs page](../codecs#merging-codecs-for-record-like-classes).
+Since we are defining a custom data structure, there won't be a pre-existing `Codec` for our use case like with the [basic component](#basic-data-components). This means we're going to have to construct our own codec. Let's define one in our record class using a `RecordCodecBuilder` which we can reference once we register the component. For more details on using a `RecordCodecBuilder` you can refer to [this section of the Codecs page](../serialization/codecs#merging-codecs-for-record-like-classes).
 
 <<< @/reference/latest/src/main/java/com/example/docs/component/AdvancedCustomComponent.java#codec
 
@@ -260,7 +261,7 @@ You can see that we are defining a list of custom fields based on the primitive 
 
 You can also define optional fields by using `optionalFieldOf()` and passing a default value as the second argument. Any fields not marked optional will be required when setting the component using `/give` so make sure you mark any optional arguments as such when creating your codec.
 
-Finally, we call `apply()` and pass our record's constructor. For more details on how to construct codecs and more advanced use cases, be sure to read the [Codecs](../codecs) page.
+Finally, we call `apply()` and pass our record's constructor. For more details on how to construct codecs and more advanced use cases, be sure to read the [Codecs](../serialization/codecs) page.
 
 We will also need to construct our `StreamCodec`.
 

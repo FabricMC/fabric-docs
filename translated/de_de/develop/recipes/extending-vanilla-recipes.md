@@ -90,7 +90,8 @@ Wir benötigen nur den Typ, damit Minecraft weiß, dass wir das Rezept laden mö
 
 :::
 
-_Pssst, sag es niemandem! >:)_
+<!-- Shhh, don't tell anyone! >:) -->
+
 ![Ich habe so viele schädliche Tränke in diese Suppe gegeben](/assets/develop/recipes/stew_spiking.png)
 
 ## Steinsäge {#stonecutter}

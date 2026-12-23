@@ -46,4 +46,4 @@ new Item.Properties().food(new FoodProperties.Builder().build())
 - 배고픔의 양에 상관없이 항상 먹을 수 있습니다.
 - 항상 먹을 때마다 독 II를 6초 부여합니다.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm">독사과를 섭취하는 모습</VideoPlayer>
+![독사과를 섭취하는 모습](/assets/develop/items/food_0.webm)

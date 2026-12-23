@@ -32,7 +32,7 @@ Nachdem wir nun diese beiden Phasen kennengelernt haben, wollen wir uns ansehen,
 
 ## Benutzerdefinierte Render-Pipelines {#custom-render-pipelines}
 
-Nehmen wir an, wir möchten Wegpunkte rendern, die durch Wände hindurch sichtbar sein sollen. Die nächstgelegene Vanilla-Pipeline dafür wäre `RenderPipelines#DEBUG_FILLED_BOX`, aber diese rendert nicht durch Wände hindurch, sodass wir eine benutzerdefinierte Render-Pipeline benötigen.
+Nehmen wir an, wir möchten Wegpunkte rendern, die durch Wände hindurch sichtbar sein sollen. Die nächstgelegene Vanilla-Pipeline dafür wäre `RenderPipelines#debugPrimitive` mit `DebugPrimitiveRenderPipelineVariant#QUADS`, aber diese rendert nicht durch Wände hindurch, sodass wir eine benutzerdefinierte Render-Pipeline benötigen.
 
 ### Eine benutzerdefinierte Render-Pipeline definieren {#defining-a-custom-render-pipeline}
 

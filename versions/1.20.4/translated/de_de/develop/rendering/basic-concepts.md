@@ -2,8 +2,8 @@
 title: Grundlegende Rendering-Konzepte
 description: Lerne, die grundlegenden Konzepte des Renderings mit der Rendering-Engine von Minecraft kennen.
 authors:
-  - IMB11
   - "0x3C50"
+  - IMB11
 
 search: false
 ---
@@ -98,7 +98,7 @@ Es ist einfacher, anhand eines praktischen Beispiels zu erklären, wie man in de
 
 Wir werden Eckpinkt an den folgenden Punkten auf dem HUD zeichnen (in dieser Reihenfolge):
 
-```txt
+```text
 (20, 20)
 (5, 40)
 (35, 40)
@@ -111,7 +111,7 @@ Dies sollte einen schönen Diamanten ergeben - da wir den Zeichenmodus `TRIANGLE
 
 Da wir in diesem Beispiel auf dem HUD zeichnen, verwenden wir das Event `HudRenderCallback`:
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
 
 Dies führt dazu, dass auf dem HUD folgendes gezeichnet wird:
 
@@ -143,7 +143,7 @@ You must first push the matrix stack and then pop it after you're done with it. 
 Stelle sicher, dass du den Matrixstapel verschiebst, bevor du eine Transformationsmatrix erhältst!
 :::
 
-@[code lang=java transcludeWith=:::2](@/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
+@[code lang=java transcludeWith=:::2](@/reference/1.20.4/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
 
 ![Ein Video, das die Vergrößerung und Verkleinerung eines Diamanten zeigt](/assets/develop/rendering/concepts-matrix-stack.webp)
 
@@ -155,7 +155,7 @@ Es ist sehr unwahrscheinlich, dass du jemals eine Quaternion-Klasse direkt benut
 
 Nehmen wir an, wir wollen unseren Diamanten um die Z-Achse drehen. Wir können dies tun, indem wir den `PoseStack` und die Methode `mulPose(Quaternion, x, y, z)` verwenden.
 
-@[code lang=java transcludeWith=:::3](@/reference/latest/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
+@[code lang=java transcludeWith=:::3](@/reference/1.20.4/src/client/java/com/example/docs/rendering/RenderingConceptsEntrypoint.java)
 
 Daraus ergibt sich Folgendes:
 

@@ -1,6 +1,6 @@
 ---
 title: Створення вашого першого блока
-description: Навчіться як створювати власні блоки в Minecraft.
+description: Дізнайтеся, як створити власні блоки в Minecraft.
 authors:
   - bluebear94
   - cassiancc
@@ -8,8 +8,8 @@ authors:
   - Earthcomputer
   - IMB11
   - its-miroma
-  - xEobardThawne
   - NotNightSky
+  - xEobardThawne
 resources:
   https://docs.neoforged.net/docs/blocks/: Блоки — Документація NeoForge
 ---

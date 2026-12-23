@@ -12,13 +12,14 @@ authors:
   - Earthcomputer
   - florensie
   - Fusion-Flux
-  - InfinityChances
+  - infinitychances
   - Kilip1000
   - MaxURhino
+  - NotNightSky
   - SolidBlock-cn
   - SuperSoupr
-  - Virtuoel
   - UpcraftLP
+  - Virtuoel
 authors-nogithub:
   - alfiejfs
   - salvopelux
@@ -47,10 +48,6 @@ authors-nogithub:
 Зібравши все це разом, ми отримаємо наступний клас:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
-
-Усередині `AcidFluid` ми створимо два підкласи для рідин `Source` і `Flowing`.
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
 
 ### Реєстрація рідин {#registering-fluids}
 
@@ -94,10 +91,6 @@ authors-nogithub:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#acid_bucket
 
-Потім змініть цей метод у `AcidFluid`, щоб пов’язати ваше відро з рідиною:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#bucket
-
 Не забувайте, що предмети вимагають перекладу, [текстури](../items/first-item#adding-a-texture), [моделі](../items/first-item#adding-a-model) та [клієнтського предмета](../items/first-item#creating-the-client-item) з назвою `acid_bucket` для правильного рендера. Приклад текстури наведено нижче.
 
 <DownloadEntry visualURL="/assets/develop/fluids/acid_bucket.png" downloadURL="/assets/develop/fluids/acid_bucket_small.png">Текстура</DownloadEntry>
@@ -111,10 +104,6 @@ authors-nogithub:
 Користувачі [генерації даних](../data-generation/tags) можуть забажати зареєструвати теґи через `FabricTagProvider.FluidTagProvider`, а не писати їх вручну.
 
 :::
-
-Оскільки рідина вважається двома окремими блоками в її поточному та нерухомому станах, теґ часто використовується для перевірки обох станів разом. Ми створимо теґ рідини в `data/example-mod/tags/fluid/acid.json`:
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
 
 ::: tip
 
@@ -140,7 +129,7 @@ Minecraft також надає інші теґи для контролю пов
 
 :::
 
-Додайте наступні рядки до свого `ClientModInitializer`, щоб створити `FluidModel.Unbaked`, який приймає два `Material` для текстур — один для нерухомого джерела та один для текучої рідини, а також відтінок кольору блока джерела, яким його потрібно відтінити.
+Додайте відповідні рядки до `ClientModInitializer`, щоб створити `FluidModel.Unbaked`. Він приймає три об'єкти `Material` для текстур — один для нерухомого джерела, один для текучої рідини та один для накладання на рідину, — а також джерело відтінку блока, що використовується для надання рідині відповідного кольору.
 
 <<< @/reference/latest/src/client/java/com/example/docs/appearance/ExampleModAppearanceClient.java#fluid_texture
 

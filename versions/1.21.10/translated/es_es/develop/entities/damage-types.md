@@ -4,7 +4,7 @@ description: Aprende a agregar tipos de daño personalizados.
 authors:
   - dicedpixels
   - hiisuuii
-  - mattidragon
+  - MattiDragon
 ---
 
 Los tipos de daño definen los tipos de daño que pueden tomar las entidades. Desde Minecraft 1.19.4, la creación de nuevos tipos de daño se ha vuelto basada en datos, lo que significa que se crean mediante archivos JSON.
@@ -13,7 +13,7 @@ Los tipos de daño definen los tipos de daño que pueden tomar las entidades. De
 
 Procedamos a crear un nuevo tipo de daño llamado _Tater_. Empezaremos creando el archivo JSON para tu tipo de daño. Este archivo será puesto en el folder de `data` de tu mod, en un sub-folder llamado `damage_types`.
 
-```:no-line-numbers
+```text:no-line-numbers
 resources/data/example-mod/damage_type/tater.json
 ```
 
@@ -61,7 +61,7 @@ Ahora cuando una entidad viviente pise sobre nuestro bloque personalizado, tomar
 
 Puedes definir un mensje de muerte para el tipo de daño en el formato de `death.attack.<message_id>` en nuestro archivo `en_us.json` de nuestro mod.
 
-@[code lang=json transclude={4-4}](@/reference/1.21.10/src/main/resources/assets/example-mod/lang/en_us.json)
+@[code lang=json transclude={4-4}](@/reference/1.21.10/src/main/generated/assets/example-mod/lang/en_us.json)
 
 Cuando suceda una muerta por nuestro tipo de daño, verás el siguiente mensaje:
 
@@ -83,7 +83,7 @@ Agreguemos nuestro tipo de daño de Tater al tag de `bypasses_armor`.
 
 Para agregar nuestro tipo de daño a uno de estos tags, crearemos un archivo JSON bajo el namespace de `minecraft`.
 
-```:no-line-numbers
+```text:no-line-numbers
 data/minecraft/tags/damage_type/bypasses_armor.json
 ```
 

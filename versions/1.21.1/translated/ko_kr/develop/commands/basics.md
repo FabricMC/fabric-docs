@@ -2,18 +2,18 @@
 title: 명령어 만들기
 description: 복잡한 인수와 동작을 가진 명령어를 만들어 보세요.
 authors:
+  - Atakku
   - dicedpixels
+  - haykam821
   - i509VCB
-  - pyrofab
-  - natanfudge
   - Juuxel
-  - solidblock
   - modmuss50
-  - technici4n
-  - atakku
-  - haykam
   - mschae23
-  - treeways
+  - natanfudge
+  - Pyrofab
+  - SolidBlock-cn
+  - Technici4n
+  - Treeways
   - xpple
 ---
 
@@ -60,7 +60,7 @@ Command<ServerCommandSource> command = context -> {
 명령어는 Fabric API에서 제공하는 `CommandRegistrationCallback` 을 통해 등록됩니다.
 
 :::info
-콜백을 등록하는 방법은 [이벤트](../events) 가이드를 참고하세요.
+콜백을 등록하는 방법은 [이벤트](../events/) 가이드를 참고하세요.
 :::
 
 이벤트는 모드 초기화 단계에 등록되어야 합니다.

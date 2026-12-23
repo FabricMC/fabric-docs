@@ -2,12 +2,12 @@
 title: Generierung von Fortschritten
 description: Ein Leitfaden zur Einrichtung der Generierung von Fortschritten mit dem Datengenerator.
 authors:
+  - MarcusElg
   - MattiDragon
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 :::info VORAUSSETZUNGEN
@@ -87,7 +87,7 @@ Puh, das ist eine Menge! Schauen wir uns das mal genauer an.
 - `Conditions` haben auch einen `CODEC`. Dieser `Codec` ist einfach der Codec für sein einziges Feld, `playerPredicate`, mit zusätzlichen Anweisungen zur Konvertierung zwischen ihnen (`xmap`).
 
 :::info
-Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../codecs) Seite an.
+Um mehr über Codecs zu erfahren, sieh dir die [Codecs](../serialization/codecs) Seite an.
 :::
 
 Wir brauchen einen Weg, um zu überprüfen, ob Bedingungen erfüllt sind. Lasst uns eine Hilfsmethode zu `Conditions` hinzufügen:

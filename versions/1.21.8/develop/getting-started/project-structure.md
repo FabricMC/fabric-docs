@@ -23,7 +23,9 @@ The most important fields in the `fabric.mod.json` file are:
 You can see an example `fabric.mod.json` file below - this is the `fabric.mod.json` file for the reference project that powers this documentation site.
 
 ::: details Reference Project `fabric.mod.json`
+
 @[code lang=json](@/reference/1.21.8/src/main/resources/fabric.mod.json)
+
 :::
 
 ## Entrypoints {#entrypoints}

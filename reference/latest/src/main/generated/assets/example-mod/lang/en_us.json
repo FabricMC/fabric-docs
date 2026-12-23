@@ -36,8 +36,12 @@
   "item.example-mod.guidite_boots": "Guidite Boots",
   "item.example-mod.guidite_chestplate": "Guidite Chestplate",
   "item.example-mod.guidite_helmet": "Guidite Helmet",
+  "item.example-mod.guidite_hoe": "Guidite Hoe",
   "item.example-mod.guidite_leggings": "Guidite Leggings",
+  "item.example-mod.guidite_pickaxe": "Guidite Pickaxe",
   "item.example-mod.guidite_shield": "Guidite Shield",
+  "item.example-mod.guidite_shovel": "Guidite Shovel",
+  "item.example-mod.guidite_spear": "Guidite Spear",
   "item.example-mod.guidite_sword": "Guidite Sword",
   "item.example-mod.hot_tater": "Hot Tater",
   "item.example-mod.leather_gloves": "Leather Gloves",
@@ -54,5 +58,8 @@
   "key.category.example-mod.custom_category": "Example Mod Custom Category",
   "key.example-mod.send_to_chat": "Send to Chat",
   "sound.example-mod.metal_whistle": "Metal Whistle",
+  "tag.item.example-mod.repairs_guidite_armor": "Repairs Guidite Armor",
+  "tag.item.example-mod.smelly_items": "Smelly Items",
+  "text.example-mod.existing": "Loaded from an existing language file.",
   "text.example-mod.greeting": "Hello there!"
 }

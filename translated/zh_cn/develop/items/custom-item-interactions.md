@@ -23,7 +23,7 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 ## 可重写事件 {#overridable-events}
 
-`Item` 类有许多方法可以被重写，从而为物品添加额外的功能。
+幸运的是，`Item` 类中有许多可以重写的方法，用于为你的物品添加额外功能。
 
 ::: info
 
@@ -54,10 +54,4 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 正如你所见，闪电应该在你（玩家）面前 10 个方块远处产生。
 
-:::warning 癫痫发作警告！
-
-以下视频包含视觉效果和持续闪光，可能会对光敏性癫痫患者或其他光敏人群造成影响。
-
-:::
-
-<VideoPlayer src="/assets/develop/items/custom_items_0.webm">使用闪电棒</VideoPlayer>
+![使用闪电杖](/assets/develop/items/custom_items_0.webm){warn}

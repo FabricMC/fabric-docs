@@ -6,7 +6,7 @@ authors:
   - dicedpixels
   - Earthcomputer
   - IMB11
-  - RaphProductions
+  - raphm4044
 ---
 
 На этой странице вы познакомитесь с некоторыми ключевыми концепциями, касающимися предметов, а также с тем, как их регистрировать, задавать текстуры, моделировать и давать названия.
@@ -170,18 +170,6 @@ Minecraft автоматические не узнает, где можно на
 Теперь ваш предмет в игре должен выглядеть так:
 
 ![Предмет с правильной моделью](/assets/develop/items/first_item_2.png)
-
-## Сделать предмет компостируемым или топливом {#making-the-item-compostable-or-a-fuel}
-
-Fabric API предоставляет различные реестры, которые можно использовать для добавления дополнительных свойств вашему предмету.
-
-Например, если вы хотите сделать свой предмет компостируемым, то вы можете использовать `CompostableRegistry`:
-
-<<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#compostable_item
-
-Также если вы хотите сделать ваш предмет топливом, вы можете использовать класс `FuelRegistry`:
-
-<<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#fuel_item
 
 ## Добавление рецепта создания {#adding-a-basic-crafting-recipe}
 

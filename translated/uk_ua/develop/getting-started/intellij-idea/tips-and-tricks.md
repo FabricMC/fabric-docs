@@ -64,7 +64,7 @@ IntelliJ має багато різних способів проходженн�
 Якщо вам потрібно перевірити визначення або використання змінних, методів, класів та інших речей, ви можете натиснути <kbd>⌘/CTRL</kbd>+<kbd>ЛКМ/B</kbd>, або скористайтеся <kbd>СКМ</kbd> (натискання коліщатка миші) на їхніх іменах. Таким чином ви можете уникнути тривалих сеансів прокручування чи посібника
 пошук визначення, яке знаходиться в іншому файлі.
 
-Ви також можете використовувати <kbd>⌘/CTRL</kbd>+<kbd>⌥/Shift</kbd>+<kbd>ЛКМ/B</kbd>, щоб переглянути всі реалізації класу чи інтерфейсу.
+Ви також можете використовувати <kbd>⌘/CTRL</kbd>+<kbd>⌥/Alt</kbd>+<kbd>ЛКМ/B</kbd>, щоб переглянути всі реалізації класу чи інтерфейсу.
 
 ### Закладки {#bookmarks}
 
@@ -312,19 +312,19 @@ Jetbrains має багато хороших доповідей, відео та
 Використовуйте PostFix Completion, щоб змінити код після його швидкого написання. Часто використовувані приклади містять `.not`, `.if`, `.var`, `.null`, `.nn`, `.for`, `.fori`, `.return` та `.new`.
 Крім наявних, ви також можете створити власні в налаштуваннях IntelliJ.
 
-<VideoPlayer src="https://youtu.be/wvo9aXbzvy4">Поради IntelliJ IDEA Pro: завершення Postfix на YouTube</VideoPlayer>
+![IntelliJ IDEA Pro Tips: Postfix Completion на YouTube](https://youtu.be/wvo9aXbzvy4)
 
 ### Живі шаблони {#live-templates}
 
 Використовуйте живі шаблони, щоб швидше генерувати власний шаблонний код.
 
-<VideoPlayer src="https://youtu.be/XhCNoN40QTU">Поради IntelliJ IDEA Pro: живі шаблони на YouTube</VideoPlayer>
+![IntelliJ IDEA Pro Tips: Live Templates на YouTube](https://youtu.be/XhCNoN40QTU)
 
 ### Більше порад і підказок {#more-tips}
 
 Антон Архипов з Jetbrains також детально розповів про зіставлення регулярних виразів, завершення коду, налагодження та багато інших тем в IntelliJ.
 
-<VideoPlayer src="https://youtu.be/V8lss58zBPI">Доповідь Антона Архипова про IntelliJ на YouTube</VideoPlayer>
+![Розмова про IntelliJ від Антона Архіпова на YouTube](https://youtu.be/V8lss58zBPI)
 
 Для отримання додаткової інформації відвідайте [сайт Jetbrains з порадами та підказками](https://blog.jetbrains.com/idea/category/tips-tricks) і [документацію IntelliJ](https://www.jetbrains.com/help/idea/getting-started).
 Більшість їхніх публікацій також стосуються екосистеми Fabric.

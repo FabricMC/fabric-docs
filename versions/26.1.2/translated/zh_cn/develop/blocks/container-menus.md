@@ -4,8 +4,8 @@ description: 讲解如何为容器方块创建简单菜单的指南。
 authors:
   - bluebear94
   - cassiancc
-  - ChampionAsh5357
   - CelDaemon
+  - ChampionAsh5357
   - Tenneb22
 resources:
   https://docs.neoforged.net/docs/inventories/menus: Menus - NeoForge 文档
@@ -41,7 +41,7 @@ resources:
 
 菜单实现后，当玩家被推离时，菜单将自动关闭。
 
-<VideoPlayer src="/assets/develop/blocks/menu_still_valid.webm">当玩家超出范围时容器菜单关闭</VideoPlayer>
+![当玩家超出范围时容器菜单关闭](/assets/develop/blocks/menu_still_valid.webm)
 
 ### 打开菜单 {#opening-the-screen}
 
@@ -69,9 +69,9 @@ resources:
 
 `quickMoveStack` 处理菜单中按住 Shift 键点击的物品。 这个示例复现了原版菜单（如箱子和发射器）的行为。
 
-然后我们需要在一个新的 `ModMenuType` 类中注册菜单：
+然后我们需要在一个新的 `ModMenuTypes` 类中注册菜单：
 
-<<< @/reference/26.1.2/src/main/java/com/example/docs/menu/ModMenuType.java#register_menu
+<<< @/reference/26.1.2/src/main/java/com/example/docs/menu/ModMenuTypes.java#register_menu
 
 现在我们可以将方块实体中的 `createMenu` 的返回值设置为使用我们的菜单：
 

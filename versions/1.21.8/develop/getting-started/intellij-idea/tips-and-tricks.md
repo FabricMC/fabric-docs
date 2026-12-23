@@ -14,8 +14,10 @@ This page gives useful bits of information, to speed up and ease the workflow of
 It may take some time to learn and get used to the shortcuts and other options. You can use this page as a reference for that.
 
 ::: warning
+
 Key binds in the text refer to the default keymap of IntelliJ IDEA, if not stated otherwise.
 Refer to the `File > Settings > Keymap` Settings or search for the functionality elsewhere if you are using a different keyboard layout.
+
 :::
 
 ## Traversing Projects {#traversing-projects}
@@ -73,7 +75,7 @@ Creating `Mnemonic Bookmarks` enables you to quickly switch back to those bookma
 ![set Bookmark](/assets/develop/misc/using-the-ide/traversing_05.png)
 
 It is possible to create multiple Bookmark lists at the same time if you need to separate or order them, in the `Bookmarks` window.
-[Breakpoints](./basic-problem-solving#breakpoint) will also be displayed there.
+[Breakpoints](../../debugging#breakpoints) will also be displayed there.
 
 ![Bookmark window](/assets/develop/misc/using-the-ide/traversing_06.png)
 
@@ -110,7 +112,7 @@ For example, when using lambda expressions, you can write them quickly using thi
 
 The Generate menu can be quickly accessed with <kbd>Alt</kbd>+<kbd>Insert</kbd> (<kbd>⌘ Command</kbd>+<kbd>N</kbd> on Mac) or by going to `Code` at the top and selecting `Generate`.
 In a Java file, you will be able to generate constructors, getters, setters, and override or implement methods, and much more.
-You can also generate accessors and invokers if you have the [Minecraft Development plugin](./getting-started/setting-up-a-development-environment#minecraft-development) installed.
+You can also generate accessors and invokers if you have the [Minecraft Development plugin](./setting-up#installing-idea-plugins) installed.
 
 In addition, you can quickly override methods with <kbd>⌘/CTRL</kbd>+<kbd>O</kbd> and implement methods with <kbd>⌘/CTRL</kbd>+<kbd>I</kbd>.
 
@@ -227,7 +229,9 @@ To create a custom block which can be collapsed, use the `region` and `endregion
 ![Region collapse](/assets/develop/misc/using-the-ide/comments_02.png)
 
 ::: warning
+
 If you notice that you are using too many of them, consider refactoring your code to make it more readable!
+
 :::
 
 ### Disabling the Formatter {#disabling-formatter}
@@ -259,7 +263,9 @@ new ArrayList().add("bananas");
 ```
 
 ::: warning
+
 If you notice that you are suppressing too many warnings, consider rewriting your code to not produce so many warnings!
+
 :::
 
 ### TODO and FIXME Notes {#todo-and-fixme-notes}
@@ -303,19 +309,19 @@ Jetbrains has many good talks, videos and documentation pages about how to furth
 Use PostFix Completion to alter code after writing it quickly. Often used examples contain `.not`, `.if`, `.var`, `.null`, `.nn`, `.for`, `.fori`, `.return` and `.new`.
 Besides the existing ones, you can also create your own in IntelliJ's Settings.
 
-<VideoPlayer src="https://youtu.be/wvo9aXbzvy4">IntelliJ IDEA Pro Tips: Postfix Completion on YouTube</VideoPlayer>
+![IntelliJ IDEA Pro Tips: Postfix Completion on YouTube](https://youtu.be/wvo9aXbzvy4)
 
 ### Live Templates {#live-templates}
 
 Use Live Templates to generate your custom boilerplate code faster.
 
-<VideoPlayer src="https://youtu.be/XhCNoN40QTU">IntelliJ IDEA Pro Tips: Live Templates on YouTube</VideoPlayer>
+![IntelliJ IDEA Pro Tips: Live Templates on YouTube](https://youtu.be/XhCNoN40QTU)
 
 ### More Tips and Tricks {#more-tips}
 
 Anton Arhipov from Jetbrains also had an in depth talk about Regex Matching, Code Completion, Debugging and many other topics in IntelliJ.
 
-<VideoPlayer src="https://youtu.be/V8lss58zBPI">IntelliJ talk by Anton Arhipov on YouTube</VideoPlayer>
+![IntelliJ talk by Anton Arhipov on YouTube](https://youtu.be/V8lss58zBPI)
 
 For even more information, check out [Jetbrains' Tips & Tricks site](https://blog.jetbrains.com/idea/category/tips-tricks) and [IntelliJ's documentation](https://www.jetbrains.com/help/idea/getting-started).
 Most of their posts are also applicable to Fabric's ecosystem.

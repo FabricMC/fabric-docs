@@ -16,7 +16,9 @@ next: false
 Download the `.exe` version of the Fabric Installer from the [Fabric Website](https://fabricmc.net/use/), by clicking on `Download for Windows`.
 
 ::: tip
+
 The `.exe` version for Windows does not require Java to be installed, because it uses the Java bundled with the official Minecraft Launcher.
+
 :::
 
 ## 2. Run the Fabric Installer {#2-run-the-fabric-installer}

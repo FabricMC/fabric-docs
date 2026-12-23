@@ -2,19 +2,20 @@
 title: Benutzerdefinierte Projektile
 description: Lerne, wie man benutzerdefinierte Projektile hinzufügt.
 authors:
-  - ayutac
+  - Ayutac
   - cassiancc
+  - CelDaemon
   - ChampionAsh5357
   - dicedpixels
   - Earthcomputer
   - ekulxam
-  - haykam
+  - haykam821
   - kanpov
   - NetUserGet
   - onlyspxctre
-  - patrickmsm
+  - PatrickMSM
   - tianjun
-  - upcraftlp
+  - UpcraftLP
 resources:
   https://minecraft.wiki/w/Projectile: Projektile - Minecraft Wiki
   https://docs.neoforged.net/docs/entities/#projectiles: Projektile - NeoForge Docs
@@ -134,7 +135,11 @@ Vergiss nicht, ein [Modell](../items/first-item#adding-a-model), eine [Textur](.
 
 <DownloadEntry visualURL="/assets/develop/projectiles/hot_tater_preview.png" downloadURL="/assets/develop/projectiles/hot_tater.png">Textur</DownloadEntry>
 
-Registriere auch die Entität, wie wir es in dem Leitfaden [Erstellen deiner ersten Entität](./first-entity#preparing-your-first-entity) getan haben, indem du als statisches Feld in `ModEntityTypes` hinzufügst. Da Entitäten und Items in getrennten Registrierungen gespeichert sind, verwendet der Entitätstyp einfach denselben Pfad wie das Item, wie beispielsweise bei `snowball` in Vanilla:
+Stelle sicher, dass du die ID der neuen Entität zu `ModEntityTypeIds` hinzufügst:
+
+<<< @/reference/latest/src/main/java/com/example/docs/entity/ModEntityTypeIds.java#hot_tater
+
+Registriere jetzt die Entität, wie wir es in dem Leitfaden [Erstellen deiner ersten Entität](./first-entity#preparing-your-first-entity) getan haben, indem du als statisches Feld in `ModEntityTypes` hinzufügst. Da Entitäten und Items in getrennten Registrierungen gespeichert sind, verwendet der Entitätstyp einfach denselben Pfad wie das Item, wie beispielsweise bei `snowball` in Vanilla:
 
 <<< @/reference/latest/src/main/java/com/example/docs/entity/ModEntityTypes.java#hot_tater
 
@@ -144,4 +149,4 @@ Lasst uns schließlich den Vanilla `ThrownItemRenderer` im Client-Initialisierer
 
 Und du bist fertig!
 
-<VideoPlayer src="/assets/develop/projectiles/hot-tater.mp4">Eine Hot Tater (Heiße Kartoffel), die einen Dorfbewohner in Brand setzt</VideoPlayer>
+![Eine Heiße Kartoffel, die einen Dorfbewohner in Flammen setzt](/assets/develop/projectiles/hot-tater.mp4)

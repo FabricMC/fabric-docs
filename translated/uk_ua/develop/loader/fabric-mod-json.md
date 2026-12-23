@@ -3,13 +3,12 @@ title: fabric.mod.json
 description: Дізнайтеся про особливості `fabric.mod.json`.
 authors:
   - cassiancc
-  - Deximus-Maximus
+  - dexman545
   - falseresync
-  - jamieswhiteshirt
   - IMB11
+  - JamiesWhiteShirt
+  - Skylandia
   - SolidBlock-cn
-authors-nogithub:
-  - skyland1a
 resources:
   https://github.com/FabricMC/fabric-loom/blob/dev/1.16/src/main/java/net/fabricmc/loom/api/fmj/FabricModJsonV1Spec.java: Початковий код особливостей fabric.mod.json v1
   https://github.com/FabricMC/fabric-language-kotlin: Постачальник мови від Fabric Language Kotlin
@@ -17,6 +16,8 @@ resources:
   https://semver.org/: Семантичне версіювання
   https://dexman545.github.io/outlet-database/floaderValidator: Інструмент завантажувача Fabric для порівняння версій
 ---
+
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Range] } } -->
 
 Файл `fabric.mod.json` — це файл метаданих, який використовується Завантажувачем Fabric для завантаження модів. Його потрібно розмістити в кореневому каталозі JAR, щоб мод завантажився.
 
@@ -204,7 +205,7 @@ resources:
 
 ### Постачальники {#provides}
 
-- **`provides`**： масив ID модів, які будуть псевдонімами мода. Завантажувач Fabric розглядатиме ці ID так, ніби відповідні моди існують. Якщо будь-який інший мод використовує один з них, він не буде завантажений.
+- **`provides`**: масив ID модів, які будуть псевдонімами мода. Завантажувач Fabric розглядатиме ці ID так, ніби відповідні моди існують. Якщо будь-який інший мод використовує один з них, він не буде завантажений.
 
 ```json
 "provides": [

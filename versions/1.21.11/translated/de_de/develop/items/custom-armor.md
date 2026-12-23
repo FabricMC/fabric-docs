@@ -76,7 +76,7 @@ Benutzerdefinierte Rüstung {#custom-armor}
 
 ### Itemtexturen und Modell {#item-textures-and-model}
 
-Diese Texturen unterscheiden sich nicht von anderen Items - Du musst die Texturen erstellen und ein generisches Itemmodell erstellen, was in der Anleitung [Erstellen des ersten Items](./first-item#adding-a-texture-and-model) behandelt wurde.
+Diese Texturen unterscheiden sich nicht von anderen Items - Du musst die Texturen erstellen und ein generisches Itemmodell erstellen, was in der Anleitung [Erstellen des ersten Items](./first-item#adding-a-client-item-texture-and-model) behandelt wurde.
 
 Als Beispiel dient das folgende Textur- und Modell-JSON als Referenz.
 

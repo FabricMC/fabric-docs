@@ -2,10 +2,11 @@
 title: Einrichtung der Datengenerierung
 description: Ein Leitfaden zur Einrichtung der Datengenerierung mit der Fabric API.
 authors:
-  - Treeways
+  - ArkoSammy12
   - Earthcomputer
   - haykam821
   - Jab125
+  - MarcusElg
   - matthewperiut
   - modmuss50
   - Shnupbups
@@ -13,7 +14,6 @@ authors:
   - SolidBlock-cn
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 ## Was ist Datengenerierung? {#what-is-data-generation}
@@ -36,7 +36,7 @@ Wenn der Datengenerator aktiviert ist, solltest du eine "Data Generation" Laufko
 
 ### Manuell {#manually-enabling-data-generation}
 
-Zuerst müssen wir den Datengenerator in der Datei `build.gradle` aktivieren.
+Zuerst müssen wir den Datengenerator in der Datei `build.gradle` aktivieren. Achte darauf, `example-mod` durch deine Mod-ID zu ersetzen.
 
 <<< @/reference/build.gradle#datagen_setup_configure
 

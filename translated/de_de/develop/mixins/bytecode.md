@@ -9,6 +9,8 @@ resources:
   https://en.wikipedia.org/wiki/List_of_JVM_bytecode_instructions: Liste an JVM Bytecode Anweisungen - Wikipedia
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [init] } } -->
+
 Mixins arbeiten mit Java-Bytecode, daher muss man deren Grundlagen verstehen, um sie zu begreifen.
 
 Um herauszufinden, wie du den Bytecode einer Klasse in deiner IDE anzeigen kannst, lies bitte den Abschnitt Anzeigen von Bytecode auf der Seite [Tipps und Tricks](../getting-started/tips-and-tricks).
@@ -140,7 +142,7 @@ static add (DDD)D
 
 Wir haben gesehen, dass Bytecode die Namen lokaler Variablen nicht benötigt, da er sie anhand ihres LVT-Index identifiziert. Trotzdem behalten viele Bibliotheken Debugging-Informationen bei, darunter auch die Namen lokaler Variablen, um das Debugging zu vereinfachen und dir zu ermöglichen, bei der Entwicklung von Mixins lokale Variablen anhand deren Namen anzusprechen.
 
-Dies gilt für Minecraft 26.1 und höher, da diese Versionen nicht verschleiert sind. Beachte, dass [vorherige Versionen von Minecraft verschleiert sind](../porting/mappings/#whats-going-on-with-mappings).
+Dies gilt für Minecraft 26.1 und höher, da diese Versionen nicht verschleiert sind. Beachte, dass [vorherige Versionen von Minecraft verschleiert sind](../../1.21.11/develop/porting/mappings/#whats-going-on-with-mappings).
 
 :::
 
@@ -476,11 +478,7 @@ Der Operandenstapel muss zwei Zeiger auf dasselbe Objekt enthalten, da einer von
 
 Lädt die Variable aus dem LVT-Slot 0 (`level`) und pusht ihren Wert auf den Operandenstapel.
 
-<!-- markdownlint-disable no-inline-html -->
-
 == invokespecial <init>
-
-<!-- markdownlint-enable no-inline-html -->
 
 | Index | Lokale Variablentabelle | Operandenstapel |
 | ----- | ----------------------- | --------------- |

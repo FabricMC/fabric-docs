@@ -3,12 +3,12 @@ title: 进度生成
 description: 使用数据生成器设置进度生成的指南。
 authors:
   - CelDaemon
+  - MarcusElg
   - MattiDragon
   - skycatminepokie
   - Spinoscythe
 authors-nogithub:
   - jmanc3
-  - mcrafterzz
 ---
 
 <!---->
@@ -99,7 +99,7 @@ authors-nogithub:
 
 ::: info
 
-要了解有关 codec 的更多信息，请参阅 [Codec](../codecs) 页面。
+要了解有关 codec 的更多信息，请参阅 [Codec](../serialization/codecs) 页面。
 
 :::
 

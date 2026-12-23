@@ -15,7 +15,7 @@ Along with registering custom components, this page covers the general usage of 
 
 As with anything else in your mod you will need to register your custom component using a `DataComponentType`. This component type takes a generic argument containing the type of your component's value. We will be focusing on this in more detail further down when covering [basic](#basic-data-components) and [advanced](#advanced-data-components) components.
 
-Choose a sensible class to place this in. For this example we're going to make a new package called `component` and a class to contain all of our component types called `ModComponents`. Make sure you call `ModComponents.initialize()` in your [mod's initializer](./getting-started/project-structure#entrypoints).
+Choose a sensible class to place this in. For this example we're going to make a new package called `component` and a class to contain all of our component types called `ModComponents`. Make sure you call `ModComponents.initialize()` in your [mod's initializer](../getting-started/project-structure#entrypoints).
 
 @[code transcludeWith=::1](@/reference/1.21.4/src/main/java/com/example/docs/component/ModComponents.java)
 
@@ -120,7 +120,9 @@ When you register your item and pass a `Item.Properties` object to your item con
 When a new item is created, it will automatically apply our custom component with the given value.
 
 ::: warning
+
 Using commands, it is possible to remove a default component from an `ItemStack`. You should refer to the next two sections to properly handle a scenario where the component is not present on your item.
+
 :::
 
 ### Reading with a Default Value {#reading-default-value}
@@ -212,7 +214,7 @@ Notice that there's a set of brackets after the class name. This is where we def
 
 @[code transcludeWith=::1](@/reference/1.21.4/src/main/java/com/example/docs/component/MyCustomComponent.java)
 
-Since we are defining a custom data structure, there won't be a pre-existing `Codec` for our use case like with the [basic component](#basic-data-components). This means we're going to have to construct our own codec. Let's define one in our record class using a `RecordCodecBuilder` which we can reference once we register the component. For more details on using a `RecordCodecBuilder` you can refer to [this section of the Codecs page](../codecs#merging-codecs-for-record-like-classes).
+Since we are defining a custom data structure, there won't be a pre-existing `Codec` for our use case like with the [basic component](#basic-data-components). This means we're going to have to construct our own codec. Let's define one in our record class using a `RecordCodecBuilder` which we can reference once we register the component. For more details on using a `RecordCodecBuilder` you can refer to [this section of the Codecs page](../serialization/codecs#merging-codecs-for-record-like-classes).
 
 @[code transcludeWith=::2](@/reference/1.21.4/src/main/java/com/example/docs/component/MyCustomComponent.java)
 
@@ -220,7 +222,7 @@ You can see that we are defining a list of custom fields based on the primitive 
 
 You can also define optional fields by using `optionalFieldOf()` and passing a default value as the second argument. Any fields not marked optional will be required when setting the component using `/give` so make sure you mark any optional arguments as such when creating your codec.
 
-Finally, we call `apply()` and pass our record's constructor. For more details on how to construct codecs and more advanced use cases, be sure to read the [Codecs](../codecs) page.
+Finally, we call `apply()` and pass our record's constructor. For more details on how to construct codecs and more advanced use cases, be sure to read the [Codecs](../serialization/codecs) page.
 
 Registering a composite component is similar to before. We just pass our record class as the generic type, and our custom `Codec` to the `codec()` method.
 

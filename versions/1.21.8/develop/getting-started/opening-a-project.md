@@ -4,28 +4,25 @@ description: How to open a Minecraft mod project in your IDE.
 authors:
   - Cactooz
   - dicedpixels
+  - evelynmeowww
   - IMB11
   - its-miroma
-  - radstevee
   - Thomas1034
-outline: false
 ---
 
-<script setup lang="ts">
-const choices = [
+## Choose Your IDE {#choose-your-ide}
+
+<ChoiceComponent :choices="[
   {
     name: 'IntelliJ IDEA',
     href: './intellij-idea/opening-a-project',
-    image: '/assets/develop/getting-started/intellij/logo.svg',
+    icon: 'simple-icons:intellijidea',
+    color: '#FE2857',
   },
   {
     name: 'Visual Studio Code',
     href: './vscode/opening-a-project',
-    image: '/assets/develop/getting-started/vscode/logo.svg',
+    icon: 'simple-icons:visualstudiocode',
+    color: '#007ACC',
   },
-];
-</script>
-
-## Choose Your IDE {#choose-your-ide}
-
-<ChoiceComponent :choices />
+]" />

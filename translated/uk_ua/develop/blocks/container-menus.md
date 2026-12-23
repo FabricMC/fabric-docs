@@ -4,8 +4,8 @@ description: Посібник, що пояснює, як створити про
 authors:
   - bluebear94
   - cassiancc
-  - ChampionAsh5357
   - CelDaemon
+  - ChampionAsh5357
   - Tenneb22
 resources:
   https://docs.neoforged.net/docs/inventories/menus: Меню — Документація NeoForge
@@ -41,7 +41,7 @@ resources:
 
 Після впровадження нашого меню воно закриється автоматично, коли гравця відштовхнуть.
 
-<VideoPlayer src="/assets/develop/blocks/menu_still_valid.webm">Меню контейнера закривається, коли гравець виходить за межі діапазону</VideoPlayer>
+![Меню контейнера закривається коли гравець задалеко](/assets/develop/blocks/menu_still_valid.webm)
 
 ### Відкриття меню {#opening-the-screen}
 

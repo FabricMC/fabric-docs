@@ -9,13 +9,19 @@ Minecraft ha una grande selezione di suoni da cui puoi scegliere. Controlla la c
 
 ## Usare Suoni nella Tua Mod {#using-sounds}
 
+::: important
+
 Assicurati di eseguire il metodo `playSound()` sul lato del server logico quando usi i suoni!
 
-In questo esempio, i metodi `interactLivingEntity()` e `useOn()` per un oggetto interattivo personalizzato sono usati per riprodurre un suono "piazzando blocco di rame" e un suono "predone".
+:::
+
+In questo esempio, il metodo `interactLivingEntity()` di un oggetto interattivo personalizzato riproduce un suono di villano:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#interact
 
-Il metodo `playSound()` è usato con l'oggetto `LivingEntity`. Solo il SoundEvent, il volume e il tono devono essere specificati. Puoi anche usare il metodo `playSound()` dall'istanza del livello per avere un livello di controllo più alto.
+Nota che `playSound()` è chiamato su un'istanza di `LivingEntity`.
+
+In quest'altro esempio, per riprodurre il suono "piazzando blocco di rame", `useOn()` chiama `playSound()` dall'istanza del livello stessa, per cui passa un po' di parametri in più. Poiché il suono è parte di un [insieme di suoni di un blocco](https://minecraft.wiki/w/Block_sound_set_definition), controlliamo che esista prima di riprodurlo.
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#use_on
 

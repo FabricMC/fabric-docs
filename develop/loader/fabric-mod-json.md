@@ -3,13 +3,12 @@ title: fabric.mod.json
 description: A guide to the `fabric.mod.json` specification.
 authors:
   - cassiancc
-  - Deximus-Maximus
+  - dexman545
   - falseresync
-  - jamieswhiteshirt
   - IMB11
+  - JamiesWhiteShirt
+  - Skylandia
   - SolidBlock-cn
-authors-nogithub:
-  - skyland1a
 resources:
   https://github.com/FabricMC/fabric-loom/blob/dev/1.16/src/main/java/net/fabricmc/loom/api/fmj/FabricModJsonV1Spec.java: Source Code for fabric.mod.json v1 Spec
   https://github.com/FabricMC/fabric-language-kotlin: Fabric Language Kotlin's Language Provider
@@ -17,6 +16,8 @@ resources:
   https://semver.org/: Semantic Versioning
   https://dexman545.github.io/outlet-database/floaderValidator: Fabric Loader Version Comparison Tool
 ---
+
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Range] } } -->
 
 The `fabric.mod.json` file is a metadata file used by Fabric Loader to load mods. It must be placed in the JAR's root directory for the mod to get loaded.
 
@@ -204,7 +205,7 @@ If you're not using Java, you should consult the language adapter's documentatio
 
 ### Provides {#provides}
 
-- **`provides`**： An array of mod IDs that will be aliases for the mod. Fabric Loader will treat these IDs as if the respective mods exist. If any other mod uses one of them, it will not be loaded.
+- **`provides`**: An array of mod IDs that will be aliases for the mod. Fabric Loader will treat these IDs as if the respective mods exist. If any other mod uses one of them, it will not be loaded.
 
 ```json
 "provides": [

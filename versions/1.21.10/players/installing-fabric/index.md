@@ -9,8 +9,12 @@ authors:
   - modmuss50
 ---
 
+<!---->
+
 ::: info
+
 This guide only applies for the official Minecraft Launcher. For third party launchers, you should consult their documentation.
+
 :::
 
 ## Choose Your OS {#choose-your-os}
@@ -19,7 +23,7 @@ This guide only applies for the official Minecraft Launcher. For third party lau
   {
     name: 'Windows',
     href: './windows',
-    icon: 'mage:microsoft-windows',
+    icon: 'simple-icons:windows',
     color: '#0078D4',
   },
   {
@@ -30,7 +34,7 @@ This guide only applies for the official Minecraft Launcher. For third party lau
   {
     name: 'Linux',
     href: './linux',
-    icon: 'codicon:terminal-linux',
+    icon: 'simple-icons:linux',
     color: '#FF9A00',
   },
 ]" />

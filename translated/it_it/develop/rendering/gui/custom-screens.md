@@ -2,6 +2,7 @@
 title: Schermate Personalizzate
 description: Impara come creare schermate personalizzate per la tua mod.
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -26,7 +27,7 @@ Dovresti prendere nota del fatto che:
 - I Widget non vengono creati nel costruttore perché la schermata non è stata ancora inizializzata a quel punto - e alcune variabili, come `width` e `height`, non sono ancora disponibili o non sono ancora accurate.
 - Il metodo `init` viene chiamato quando lo schermo viene inizializzato, e questo è il posto migliore per creare i widget.
   - Si aggiungono widget usando il metodo `addRenderableWidget`, che accetta qualsiasi widget disegnabile.
-- Il metodo `extractRenderState` viene chiamato ogni frame - da questo metodo puoi accedere all'estrattore dalle grafiche GUI e alla posizione del mouse.
+- Il metodo `extractRenderState` viene chiamato ogni frame - da questo metodo puoi accedere all'estrattore dalle grafiche GUI, e ottenere per esempio la posizione del mouse.
 
 Ad esempio, possiamo creare una semplice schermata che ha un pulsante e un'etichetta al di sopra.
 
@@ -36,10 +37,10 @@ Ad esempio, possiamo creare una semplice schermata che ha un pulsante e un'etich
 
 ## Aprire la Schermata {#opening-the-screen}
 
-Puoi aprire la schermata usando il metodo `setScreen` di `Minecraft` - puoi farlo da vari posti, come un'associazione a un tasto, un comando, o un gestore dei pacchetti del client.
+Puoi aprire la schermata usando il metodo `setScreen` di `Gui` - puoi farlo da vari posti, come un'associazione a un tasto, un comando, o un gestore dei pacchetti del client.
 
 ```java
-Minecraft.getInstance().setScreen(
+Minecraft.getInstance().gui.setScreen(
   new CustomScreen(Component.empty())
 );
 ```
@@ -49,7 +50,7 @@ Minecraft.getInstance().setScreen(
 Se vuoi chiudere lo schermo, semplicemente imposta la schermata a `null`:
 
 ```java
-Minecraft.getInstance().setScreen(null);
+Minecraft.getInstance().gui.setScreen(null);
 ```
 
 Se vuoi essere sofisticato e tornare alla schermata precedente, puoi passare la schermata corrente nel costruttore `CustomScreen` e conservala in una variabile, per poi tornare alla schermata precedente usando il metodo `close`.
@@ -59,8 +60,8 @@ Se vuoi essere sofisticato e tornare alla schermata precedente, puoi passare la 
 Ora, aprendo la schermata personalizzata, puoi passare la schermata corrente come secondo argomento - quindi quando chiami `CustomScreen#close`, ritornerà alla schermata precedente.
 
 ```java
-Screen currentScreen = Minecraft.getInstance().currentScreen;
-Minecraft.getInstance().setScreen(
+Screen currentScreen = Minecraft.getInstance().gui.screen();
+Minecraft.getInstance().gui.setScreen(
   new CustomScreen(Component.empty(), currentScreen)
 );
 ```

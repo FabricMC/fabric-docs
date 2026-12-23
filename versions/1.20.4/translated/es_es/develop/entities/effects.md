@@ -3,14 +3,13 @@ title: Efectos de Estado
 description: Aprende a añadir efectos de estado personalizados.
 authors:
   - dicedpixels
-  - YanisBft
-  - FireBlast
   - Friendly-Banana
   - SattesKrokodil
+  - TheFireBlast
+  - YanisBft
 authors-nogithub:
   - siglong
   - tao0lu
-
 search: false
 ---
 
@@ -26,13 +25,13 @@ En este tutorial añadiremos un nuevo efecto de estado personalizado llamado _Ta
 
 Vamos a crear una para nuestro efecto de estado personalizado extendiendo la clase `MobEffect`, el cual es la clase base para todos los efectos.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/effect/TaterEffect.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/effect/TaterEffect.java)
 
 ### Registrar tu Efecto Personalizado
 
 Similar a la registración de bloques e items, usamos `Registry.register` para registrar nuestro efecto personalizado en el registro de `MOB_EFFECT`. Esto se puede hacer en nuestro inicializador.
 
-@[code lang=java transcludeWith=:::1](@/reference/latest/src/main/java/com/example/docs/effect/ExampleModEffects.java)
+@[code lang=java transcludeWith=:::1](@/reference/1.20.4/src/main/java/com/example/docs/effect/ExampleModEffects.java)
 
 ### Traducciones y Texturas
 
@@ -42,7 +41,7 @@ Puedes asignar un nombre a tu efecto de estado y proveer una textura de ícono p
 
 El ícono del efecto de estado es una imagen PNG de 18x18 pixeles. Coloca tu ícono personalizado en:
 
-```:no-line-numbers
+```text:no-line-numbers
 resources/assets/example-mod/textures/mob_effect/tater.png
 ```
 

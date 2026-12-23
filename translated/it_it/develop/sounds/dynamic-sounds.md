@@ -35,11 +35,7 @@ Ripeto, la maggior parte delle DAW (Workstation Audio Digitali) moderne dovrebbe
 
 Il [suono da cui partiamo](https://freesound.org/people/el-bee/sounds/644881/) proverrà da un motore.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_0.wav" type="audio/wav">
-    
-    Il tuo browser non supporta l'elemento audio.
-</audio>
+![Suono originale del motore](/assets/develop/sounds/dynamic-sounds/step_0.wav)
 
 Carichiamo il file nella DAW che abbiamo scelto.
 
@@ -84,19 +80,11 @@ Confrontiamo il file originale con la versione ritoccata.
 
 Nel suono originale puoi distinguere un segnale acustico proveniente forse da un elemento elettrico del motore.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_5_first.ogg" type="audio/ogg">
-    
-    Il tuo browser non supporta l'elemento audio.
-</audio>
+![Suono del motore con ronzio e beep](/assets/develop/sounds/dynamic-sounds/step_5_first.ogg)
 
 Con il filtro EQ siamo riusciti a toglierlo quasi del tutto. Sicuramente è più piacevole da sentire.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_5_second.ogg" type="audio/ogg">
-    
-    Il tuo browser non supporta l'elemento audio.
-</audio>
+![Suono del motore dopo il filtro equalizzatore](/assets/develop/sounds/dynamic-sounds/step_5_second.ogg)
 
 ### Fare in Modo che Vada in Loop {#making-it-loop}
 
@@ -120,11 +108,7 @@ Se non sei certo di come farlo, controlla la pagina [Creare Suoni Personalizzati
 
 Ciò che abbiamo chiamato `ENGINE_LOOP` è il suono in loop del motore completato per il `SoundEvent`.
 
-<audio controls>
-    <source src="/assets/develop/sounds/dynamic-sounds/step_8.ogg" type="audio/ogg">
-    
-    Il tuo browser non supporta l'elemento audio.
-</audio>
+![Suono del motore, completato e ripetibile in loop](/assets/develop/sounds/dynamic-sounds/step_8.ogg)
 
 ## Usare una `SoundInstance` {#using-a-soundinstance}
 
@@ -357,7 +341,7 @@ Per usare questo sistema sonoro, basta sfruttare i metodi di `DynamicSoundManage
 
 Il prodotto finale può regolare il proprio volume in base alla fase di suono, per rendere fluide le transizioni, e cambiare il tono in base a un valore di stress che proviene dalla fonte sonora.
 
-<VideoPlayer src="/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm">BlockEntity Motore con cambiamenti dinamici del suono</VideoPlayer>
+![Entità complessa del motore con cambiamenti dinamici di suono](/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm)
 
 Potresti anche volendo aggiungere un altro valore alla tua fonte sonora, che tiene traccia di un valore "surriscaldamento", e fare in modo che una `SoundInstance` di un fischio/sibilo aumenti lentamente se il valore è sopra a 0; o ancora aggiungere una nuova interfaccia alla tua `SoundInstance` dinamica personalizzata, che assegni un valore di priorità ai tipi di suono, e permette di scegliere quale suono riprodurre se questi vanno in conflitto tra loro.
 

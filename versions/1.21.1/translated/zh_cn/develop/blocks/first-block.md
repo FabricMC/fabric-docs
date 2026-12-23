@@ -3,8 +3,8 @@ title: 创建你的第一个方块
 description: 学习如何在 Minecraft 中创建你的第一个自定义方块。
 authors:
   - IMB11
-  - xEobardThawne
   - its-miroma
+  - xEobardThawne
 ---
 
 方块是构成 Minecraft 世界的主要组成部分——和 Minecraft 的其他一切一样，是储存在注册表中的。
@@ -21,7 +21,7 @@ Mojang 对原版方块的处理方法和这个也非常相似，你可以参考 
 
 像物品一样，你需要确保类被加载，这样所有包含方块实体的静态字段都会初始化。
 
-你可以添加一个 `initialize` 方法，并在模组的[初始化](./getting-started/project-structure#entrypoints)中调用以进行静态初始化。
+你可以添加一个 `initialize` 方法，并在模组的[初始化](../getting-started/project-structure#entrypoints)中调用以进行静态初始化。
 
 :::info
 如果不知道什么是静态初始化，那么这里说下，这是初始化类中的所有静态字段的过程。 JVM 加载类时，以及创建类的任何实例之前，都会完成这一过程。
@@ -57,7 +57,7 @@ public class ModBlocks {
 
 由于 `BlockItem` 是自动创建和注册的，要将其添加到物品组中，必须使用 `Block.asItem()` 方法来获得 `BlockItem` 实例。
 
-例如，我们使用在[自定义物品组](../items/custom-item-groups)页面中创建的自定义物品组。
+例如，我们使用在[自定义物品组](../items/custom-creative-tabs)页面中创建的自定义物品组。
 
 @[code transcludeWith=:::3](@/reference/1.21.1/src/main/java/com/example/docs/block/ModBlocks.java)
 

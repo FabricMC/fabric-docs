@@ -2,9 +2,9 @@
 title: 첫 번째 아이템 만들기
 description: 간단한 아이템을 등록하고, 텍스처와 모델, 이름을 적용하는 방법에 대해 알아보세요.
 authors:
-  - IMB11
   - dicedpixels
-  - RaphProductions
+  - IMB11
+  - raphm4044
 ---
 
 이 페이지에서는 아이템과 관련된 주요 개념과 등록 방법, 그리고 어떻게 텍스처와 모델, 이름을 적용하는지 설명합니다.
@@ -50,7 +50,7 @@ If you want to change your item's stack size, you can use the `maxStackSize` met
 ## 아이템 그룹에 아이템 추가하기 {#adding-the-item-to-an-item-group}
 
 :::info
-아이템을 사용자 지정 `CreativeModeTab`에 추가하고자 한다면, 자세한 내용은 [사용자 지정 아이템 그룹](./custom-item-groups)을 참조하십시오.
+아이템을 사용자 지정 `CreativeModeTab`에 추가하고자 한다면, 자세한 내용은 [사용자 지정 아이템 그룹](./custom-creative-tabs)을 참조하십시오.
 :::
 
 예제에서는 아이템을 재료 `CreativeModeTab`에 추가할 것이며, 이를 위해선 Fabric API 아이템 그룹 이벤트(정확히는 `ItemGroupEvents.modifyEntriesEvent`)를 이용해야 합니다.

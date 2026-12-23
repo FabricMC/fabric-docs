@@ -39,6 +39,8 @@ Se vuoi aggiungere effetti ai giocatori quando mangiano il tuo cibo, devi aggiun
 
 Come nell'esempio della pagina [Creare il Tuo Primo Oggetto](./first-item), useremo la componente sopra:
 
+<<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#poisonous_apple
+
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#poisonous_apple
 
 Questo rende l'oggetto:
@@ -46,4 +48,4 @@ Questo rende l'oggetto:
 - Sempre edibile, può essere mangiato indipendentemente dal livello di fame.
 - Fornisce sempre Avvelenamento II per 6 secondi appena consumato.
 
-<VideoPlayer src="/assets/develop/items/food_0.webm">Mangiare la Mela Avvelenata</VideoPlayer>
+![Consumare la mela avvelenata](/assets/develop/items/food_0.webm)

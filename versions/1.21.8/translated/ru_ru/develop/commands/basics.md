@@ -2,18 +2,18 @@
 title: Создание команд
 description: Создавайте команды со сложными аргументами и действиями.
 authors:
-  - atakku
+  - Atakku
   - dicedpixels
-  - haykam
+  - haykam821
   - i509VCB
   - Juuxel
   - modmuss50
   - mschae23
   - natanfudge
-  - pyrofab
-  - solidblock
-  - technici4n
-  - treeways
+  - Pyrofab
+  - SolidBlock-cn
+  - Technici4n
+  - Treeways
   - xpple
 ---
 
@@ -61,10 +61,10 @@ Command<ServerCommandSource> command = context -> {
 Команды регистрируются в `CommandRegistrationCallback`, предоставляемый Fabric API.
 
 :::info
-Сведения о регистрации обратных вызовов смотрите в [События](../events).
+Сведения о регистрации обратных вызовов смотрите в [События](../events/).
 :::
 
-Событие должно быть зарегистрировано в вашем [инициализаторе мода](./getting-started/project-structure#entrypoints).
+Событие должно быть зарегистрировано в вашем [инициализаторе мода](../getting-started/project-structure#entrypoints).
 
 Обратный вызов имеет три аргумента:
 

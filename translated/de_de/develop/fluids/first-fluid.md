@@ -12,13 +12,14 @@ authors:
   - Earthcomputer
   - florensie
   - Fusion-Flux
-  - InfinityChances
+  - infinitychances
   - Kilip1000
   - MaxURhino
+  - NotNightSky
   - SolidBlock-cn
   - SuperSoupr
-  - Virtuoel
   - UpcraftLP
+  - Virtuoel
 authors-nogithub:
   - alfiejfs
   - salvopelux
@@ -36,7 +37,7 @@ Dieses Beispiel wird die Erstellung einer Säureflüssigkeit behandeln, die Enti
 
 ## Eine Flüssigkeitsklasse erstellen {#creating-the-fluid-class}
 
-Zunächst erstellen wir eine abstrakte Klasse, in diesem Fall mit dem Namen `AcidFluid`, die von der Basisklasse `FlowingFluid` erbt. Dann werden wir alle Methoden überschreiben, die für die Quelle und die fließende Flüssigkeit gleich sein sollen.
+Zunächst erstellen wir eine abstrakte Klasse, in diesem Fall mit dem Namen `AcidFluid`, die von der Basisklasse `FlowingFluid` erbt. Dann beginnen wir damit, Methoden zu überschreiben.
 
 Achte besonders auf die folgenden Methoden:
 
@@ -48,27 +49,25 @@ Wenn wir all das zusammenfassen, erhalten wir folgende Klasse:
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#abstract_fluid
 
-Innerhalb von `AcidFluid` werden wir zwei Unterklassen für die Flüssigkeiten `Source` und `Flowing` erstellen.
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#fluid_subclasses
-
 ### Flüssigkeiten registrieren {#registering-fluids}
 
 Als Nächstes werden wir eine Klasse erstellen, um alle Flüssigkeits-IDs zu speichern. Wir nennen diese `ModFluidIds`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/ModFluidIds.java#register
 
-Wir werden diese IDs in einer neuen Klasse verwenden, um alle Flüssigkeits-Instanzen zu registrieren. Wir nennen sie `ModFluids`.
+Wir werden diese IDs in einer neuen Klasse verwenden, um unsere Flüssigkeit zu registrieren. Wir nennen sie `ModFluids`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/fluid/ModFluids.java#register
 
+Wie Blöcke haben auch Flüssigkeiten Eigenschaften. Eine dieser Eigenschaften ist, welcher Eimer zum Aufnehmen dieser Flüssigkeit verwendet wird. Wir haben zwar noch keinen Eimer, können aber bereits jetzt seine Item-ID zu unseren Flüssigkeits-Eigenschaften hinzufügen und diese ID später zur Registrierung des Items verwenden.
+
+Öffne deine Klasse `ModItemIds` und füge den folgenden `ResourceKey` hinzu:
+
+<<< @/reference/latest/src/main/java/com/example/docs/item/ModItemIds.java#acid_bucket
+
 Genau wie bei Blöcken musst du sicherstellen, dass die Klasse geladen ist, damit alle statischen Felder, die deine Flüssigkeits-Instanzen enthalten, initialisiert werden. Du kannst dies tun, indem du eine Dummy-Methode `initialize` erstellst, die in deinem [Mod-Initialisierer](../getting-started/project-structure#entrypoints) aufgerufen werden kann, um die statische Initialisierung auszulösen.
 
-Kehren nun zur Klasse `AcidFluid` zurück und füge diese Methoden hinzu, um die registrierten Flüssigkeits-Instanzen mit dieser Flüssigkeit zu verknüpfen:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#sources
-
-Bisher haben wir den Ausgangszustand der Flüssigkeit und ihren Strömungszustand erfasst. Als Nächstes müssen wir einen Eimer und einen `LiquidBlock` dafür registrieren.
+Bis jetzt haben wir den Zustand der Flüssigkeit registriert. Als Nächstes müssen wir einen Eimer und einen `LiquidBlock` dafür registrieren.
 
 ### Flüssigkeitsblöcke registrieren {#fluid-blocks}
 
@@ -94,10 +93,6 @@ Flüssigkeiten werden in Minecraft normalerweise in Eimern aufbewahrt. Schauen w
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/ModItems.java#acid_bucket
 
-Überschreibe dann diese Methode in `AcidFluid`, um deinen Eimer mit der Flüssigkeit zu verknüpfen:
-
-<<< @/reference/latest/src/main/java/com/example/docs/fluid/custom/AcidFluid.java#bucket
-
 Denke daran, dass Items eine Übersetzung, eine [Textur](../items/first-item#adding-a-texture), ein [Modell](../items/first-item#adding-a-model) und ein [Client-Item](../items/first-item#creating-the-client-item) mit dem Namen `acid_bucket` benötigen, damit sie korrekt dargestellt werden. Eine Beispiel-Textur ist unten aufgeführt.
 
 <DownloadEntry visualURL="/assets/develop/fluids/acid_bucket.png" downloadURL="/assets/develop/fluids/acid_bucket_small.png">Textur</DownloadEntry>
@@ -112,19 +107,11 @@ Benutzer von [Datengenerierung](../data-generation/tags) möchten möglicherweis
 
 :::
 
-Da eine Flüssigkeit im fließenden und im ruhenden Zustand als zwei getrennte Blöcke betrachtet wird, wird häufig ein Tag verwendet, um beide Zustände gemeinsam zu überprüfen. Wir erstellen ein Flüssigkeits-Tag in `data/example-mod/tags/fluid/acid.json`:
-
-<<< @/reference/latest/src/main/generated/data/example-mod/tags/fluid/acid.json
-
-::: tip
-
-Minecraft bietet außerdem weitere Tags, mit denen sich das Verhalten von Flüssigkeiten steuern lässt:
+Minecraft bietet Tags (definiert in `FluidTags`) an, um das Verhalten von Flüssigkeiten zu steuern:
 
 - Wenn die Flüssigkeit deines Mods sich wie Wasser verhalten soll (Wassernebel, von Schwämmen aufgesaugt, schwimmbar, verlangsamt Entitäten ...), solltest du in Erwägung ziehen, sie dem Flüssigkeits-Tag `minecraft:water` hinzuzufügen.
 - Wenn sie sich wie Lava verhalten soll (Lavanebel, für Striders/Ghasts schwimmbar, verlangsamt Entitäten…), solltest du es dem Flüssigkeits-Tag `minecraft:lava` hinzufügen.
 - Wenn du nur _einige_ dieser Funktionen benötigst, kannst du Mixins verwenden, um das Verhalten genau anzupassen.
-
-:::
 
 Für diese Demo fügen wir außerdem das Tag der Säureflüssigkeit zum Tag Wasserflüssigkeit hinzu, `data/minecraft/tags/fluid/water.json`.
 
@@ -140,7 +127,7 @@ Der Einfachheit halber verwendet diese Demo `BlockTintSources.constant`, um der 
 
 :::
 
-Füge die folgenden Zeilen zu deinem `ClientModInitializer` hinzu, um ein `FluidModel.Unbaked` zu erstellen, das zwei `Material` für die Texturen – eines für die ruhende Quelle und eines für die fließende Flüssigkeit – sowie eine Blockfärbungs-Quelle für die Farbe, mit der es eingefärbt werden soll, verwendet.
+Füge die folgenden Zeilen zu deinem `ClientModInitializer` hinzu, um ein `FluidModel.Unbaked` zu erstellen. Es nimmt drei `Material`-Objekte für die Texturen entgegen – eines für die ruhige Quelle, eines für die fließende Flüssigkeit und eines für die Flüssigkeitsüberlagerung – sowie eine Blockfarbquelle für die Farbe, mit der es eingefärbt werden soll.
 
 <<< @/reference/latest/src/client/java/com/example/docs/appearance/ExampleModAppearanceClient.java#fluid_texture
 
