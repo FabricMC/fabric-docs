@@ -3,8 +3,6 @@ package com.example.docs;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.model.object.equipment.ShieldModel;
-import net.minecraft.client.renderer.special.SpecialModelRenderers;
-import net.minecraft.client.particle.EndRodParticle;
 import net.minecraft.core.Registry;
 import net.minecraft.network.chat.Component;
 
