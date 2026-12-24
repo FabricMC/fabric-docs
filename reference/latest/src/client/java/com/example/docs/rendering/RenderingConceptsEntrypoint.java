@@ -52,16 +52,14 @@ public class RenderingConceptsEntrypoint implements ClientModInitializer {
 			matrices.scale(1 / scaleAmount, 1 / scaleAmount);
 			matrices.translate(60f, 60f);
 			// #region rotating_square
-			// Lerp between 0 and 360 degrees over time.
-			float rotationAmount = this.totalTickProgress / 50F % 360;
+			// Rotate over time. The angle is in radians, so a full turn is 2 * PI.
+			float rotationAmount = this.totalTickProgress / 50F % Mth.TWO_PI;
 			matrices.rotate(rotationAmount);
 			// Shift entire square so that it rotates in its center.
 			matrices.translate(-20f, -40f);
 			// #endregion rotating_square
-			// #endregion hud_layer
 			graphics.fillGradient(5, 20, 35, 60, 0xFF414141, 0xFF000000);
 
-			// #region hud_layer
 			// #region scaling_square
 			// We do not need to manually write to the buffer. GuiGraphics methods write to GUI buffer in `GuiRenderer` at the end of preparation.
 
