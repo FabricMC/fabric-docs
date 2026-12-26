@@ -8,7 +8,7 @@ resources:
   https://docs.neoforged.net/docs/resources/client/i18n/: I18n und L10n - NeoForge Docs (ausgenommen Datengenerator)
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [br, ColorSwatch, u] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [br, ColorSwatch, u] } } -->
 
 Wann immer Minecraft Text im Spiel anzeigt, wird dieser wahrscheinlich mit einem `Component`-Objekt definiert.
 Dieser benutzerdefinierte Typ wird anstelle eines `String` verwendet, um eine erweiterte Formatierung zu ermöglichen, einschließlich Farben, Fettdruck, Verschleierung und Klickereignisse. Sie ermöglichen auch einen einfachen Zugriff auf das Übersetzungssystem, so dass beliebige Elemente der Benutzeroberfläche problemlos in verschiedene Sprachen übersetzt werden können.

@@ -2,6 +2,7 @@
 title: Befehlsvorschläge
 description: Lerne, wie man Spielern Werte für Befehlsargumente vorschlagen kann.
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -23,16 +24,14 @@ Um einen Vorschlaganbieter zu verwenden, musst du die Methode `suggests` auf dem
 
 Es gibt einige eingebaute Vorschlaganbieter, du verwenden kannst:
 
-| Vorschlaganbieter                         | Beschreibung                                                              |
-| ----------------------------------------- | ------------------------------------------------------------------------- |
-| `SuggestionProviders.SUMMONABLE_ENTITIES` | Schläft alle Entitäten vor, die beschworen werden können. |
-| `SuggestionProviders.AVAILABLE_SOUNDS`    | Schlägt alle Klänge vor, die abgespielt werden können.    |
-| `LootCommand.SUGGESTION_PROVIDER`         | Zeigt alle verfügbaren Loottabellen an.                   |
-| `SuggestionProviders.ALL_BIOMES`          | Schlägt alle Biome vor, die verfügbar sind.               |
+| Vorschlaganbieter                | Beschreibung                                                              |
+| -------------------------------- | ------------------------------------------------------------------------- |
+| `SuggestSummonableEntities.TYPE` | Schläft alle Entitäten vor, die beschworen werden können. |
+| `SuggestAvailableSounds.TYPE`    | Schlägt alle Klänge vor, die abgespielt werden können.    |
 
 ## Erstellen eines benutzerdefinierten Vorschlagsanbieters {#creating-a-custom-suggestion-provider}
 
-Wenn ein eingebauter Anbieter deine Anforderungen nicht erfüllt, kannst du einen eigenen Vorschlaganbieter erstellen. Zu diesem Zweck musst du eine Klasse erstellen, die das Interface `SuggestionProvider` implementiert und die Methode `getSuggestions` überschreibt.
+Wenn ein eingebauter Anbieter deine Anforderungen nicht erfüllt, kannst du einen eigenen Vorschlaganbieter erstellen. Um dies zu erledigen, werden wir `SuggestionProviders.serverOnly` verwenden, um eine Methode zu erstellen, die Serverdaten verwendet um Argumente vorzuschlagen.
 
 In diesem Beispiel erstellen wir einen Vorschlaganbieter, der alle Benutzernamen der Spieler auf dem Server vorschlägt.
 

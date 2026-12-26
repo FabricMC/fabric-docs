@@ -90,7 +90,8 @@ resources:
 
 :::
 
-_Тс-с-с, нікому не кажи! >:)_
+<!-- Shhh, don't tell anyone! >:) -->
+
 ![Я додав стільки шкідливих зіллів у цю юшку](/assets/develop/recipes/stew_spiking.png)
 
 ## Каменеріз {#stonecutter}

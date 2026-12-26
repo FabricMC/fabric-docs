@@ -60,7 +60,7 @@ Quando hai finito, puoi cliccare su `Avanti` e continuare con l'installazione.
 
 A volte i programmi di Windows potrebbero non rilevare che Java è stato installato finché riavvii il sistema.
 
-**Assicurati di riavviare il tuo computer prima di continuare!**
+Assicurati di **riavviare il tuo computer** prima di continuare!
 
 :::
 

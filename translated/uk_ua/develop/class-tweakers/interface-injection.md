@@ -104,8 +104,6 @@ inject-interface    <targetClassName>    <injectedInterfaceName>
 
 :::
 
-<!---->
-
 Додані методи тепер можна використовувати в екземплярах класу, в який було впроваджено інтерфейс:
 
 <<< @/reference/latest/src/main/java/com/example/docs/interface_injection/ExampleModInterfaceInjection.java#interface_injection_using_added_method

@@ -23,7 +23,7 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 ## Overridable Events {#overridable-events}
 
-Luckily, the Item class has many methods that can be overriden to add extra functionality to your items.
+Luckily, the Item class has many methods that can be overridden to add extra functionality to your items.
 
 ::: info
 

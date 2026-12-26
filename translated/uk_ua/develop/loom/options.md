@@ -30,6 +30,11 @@ loom {
  enableTransitiveAccessWideners = true
  // When enabled log4j will only be on the runtime classpath, forcing the use of SLF4j.
  runtimeOnlyLog4j = false
+ // Keep LWJGL's OpenGL and Vulkan bindings on the runtime classpath only.
+ runtimeOnlyLwjglGraphics = true
+
+ // Avoid compressing nested jars twice.
+ uncompressNestedJars = true
 
  // When set only server related features and jars will be setup.
  serverOnlyMinecraftJar()
@@ -63,10 +68,19 @@ loom {
    generateRunConfig = true
    // When true, generated IDE run configurations prefer using the corresponding Gradle run task.
    preferGradleTask = false
+   // Load extra mods at runtime for Gradle runs.
+   mods.from("mods/example-mod.jar")
+   // Enable Mixin hot swapping for Gradle runs.
+   mixinAgent = true
    // Group the run configuration under this folder in IntelliJ IDEA.
    ideConfigFolder = "Minecraft"
    // The true entrypoint, usually dev launch injector. This should not normally be changed.
    devLaunchMainClass = "net.fabricmc.devlaunchinjector.Main"
+
+   // Configure the runClient Gradle task.
+   task {
+    group = "Minecraft"
+   }
 
    // Configure run config with the default client options.
    client()

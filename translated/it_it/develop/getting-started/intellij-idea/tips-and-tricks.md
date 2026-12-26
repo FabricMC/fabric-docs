@@ -322,7 +322,7 @@ Usa i Modelli Live per generare il tuo codice ripetitivo personalizzato più vel
 
 Anton Arhipov di Jetbrains ha anche tenuto un discorso approfondito riguardo a Corrispondenza Regex, Completamento di Codice, Debugging e molti altri argomenti legati a IntelliJ.
 
-!["IntelliJ talk" di Anton Arhipov su YouTube](https://youtu.be/V8lss58zBPI)
+![Conferenza di Anton Arhipov riguardo a IntelliJ su YouTube](https://youtu.be/V8lss58zBPI)
 
 Per ulteriori informazioni, controlla il [sito di Trucchi e Consigli di Jetbrains](https://blog.jetbrains.com/idea/category/tips-tricks) e la [documentazione di IntelliJ](https://www.jetbrains.com/help/idea/getting-started).
 Tanti dei loro post possono essere applicati anche all'ecosistema Fabric.

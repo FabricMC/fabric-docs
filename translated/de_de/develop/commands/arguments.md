@@ -1,12 +1,12 @@
 ---
 title: Befehlsargumente
 description: Lerne, wie man Befehle mit komplexen Parametern erstellt.
-
-# TODO: add authors
+authors:
+  - cassiancc
 ---
 
-Parameter werden in den meisten Befehlen verwendet. Manchmal sind sie optional, das heißt, wenn du diesen Parameter nicht angibst, wird der Befehl dennoch ausgeführt. Ein Knoten kann mehrere Parametertypen haben, aber es ist zu beachten, dass die Möglichkeit einer
-Mehrdeutigkeit besteht, die vermieden werden sollte.
+Parameter werden in den meisten Befehlen verwendet. Manchmal sind sie optional, das heißt, wenn du diesen Parameter nicht angibst, wird der Befehl dennoch ausgeführt. Ein Knoten kann mehrere Argumente haben, aber beachte, dass dabei das Risiko von
+Mehrdeutigkeiten besteht, das vermieden werden sollte.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#command_with_arg{3}
 
@@ -14,7 +14,9 @@ Mehrdeutigkeit besteht, die vermieden werden sollte.
 
 In diesem Fall musst du nach dem Befehlstext `/command_with_arg` eine ganze Zahl eingeben. Wenn du zum Beispiel `/command_with_arg 3` ausführst, erhältst du eine Rückmeldungsnachricht:
 
-> Aufruf von /command_with_arg mit Wert = 3
+```text
+Aufruf von /command_with_arg mit Wert = 3
+```
 
 Wenn du `/command_with_arg` ohne Argumente eingibst, kann der Befehl nicht korrekt geparst werden.
 
@@ -32,37 +34,37 @@ Du kannst es unnötig finden, ähnliche Ausführungen zweimal anzugeben. Daher k
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#execute_common
 
-## Benutzerdefinierte Argumenttypen {#custom-argument-types}
+## Benutzerdefinierte Argumente {#custom-arguments}
 
-Wenn Vanilla nicht den von dir benötigten Argumenttyp verfügt, kannst du deinen eigenen erstellen. Dazu musst du eine Klasse erstellen, die das Interface `ArgumentType<T>` erbt, wobei `T` der Typ des Arguments ist.
+Wenn Vanilla nicht das von dir benötigte Argument hat, kannst du dein eigenes erstellen. Dazu musst du eine Klasse erstellen, die von dem Interface `SerializableArgument<T>` erbt, wobei `T` der Typ des Arguments ist.
 
-Du musst die Methode "parse" implementieren, die die Eingabezeichenfolge zu dem gewünschten Typ parst.
+Du musst die Methode `parse` implementieren, die den String der Eingabe in den gewünschten Typ parst, sowie die Methode `type`, die einen Codec bereitstellt, mit dem das Argument serialisiert wird.
 
-Du kannst zum Beispiel einen Argumenttyp erstellen, der eine `BlockPos` aus einer Zeichenkette mit dem folgenden Format parst: `{x, y, z}`
+Du kannst zum Beispiel ein Argument erstellen, das eine `BlockPos` aus einem String mit dem folgenden Format parst: `{x, y, z}`
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/BlockPosArgument.java#custom_argument_types
 
-### Benutzerdefinierte Argumenttypen registrieren {#registering-custom-argument-types}
+### Benutzerdefinierte Argumente registrieren {#registering-custom-argument-types}
 
 ::: warning
 
-Du musst den benutzerdefinierten Argumenttyp sowohl im Server als auch im Client registrieren, sonst wird der Befehl nicht funktionieren!
+Du musst das benutzerdefinierte Argument sowohl im Server als auch im Client registrieren, sonst wird der Befehl nicht funktionieren!
 
 :::
 
-Du kannst deinen benutzerdefinierten Argumenttyp in der Methode `onInitialize` deines [Mod-Initialisierers](../getting-started/project-structure#entrypoints) mit der Klasse `ArgumentTypeRegistry` registrieren:
+Du kannst dein benutzerdefiniertes Argument in der Methode `onInitialize` deines [Mod-Initialisierers](../getting-started/project-structure#entrypoints) registrieren.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#register_custom_arg
 
-### Benutzerdefinierte Argumenttypen verwenden {#using-custom-argument-types}
+### Benutzerdefinierte Argumente verwenden {#using-custom-arguments}
 
-Wir können unseren benutzerdefinierten Argumenttyp in einem Befehl verwenden, indem wir eine Instanz davon an die Methode `.argument` im Builder des Befehls übergeben.
+Wir können unser benutzerdefiniertes Argument in einem Befehl verwenden, indem wir eine Instanz davon an die Methode `.argument` im Builder des Befehls übergeben.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#custom_arg_command{3}
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#execute_custom_arg_command{2}
 
-Durch das Ausführen des Befehls, können wir testen, ob der Argumenttyp funktioniert oder nicht:
+Durch das Ausführen des Befehls, können wir testen, ob das Argument funktioniert oder nicht:
 
 ![Ungültiges Argument](/assets/develop/commands/custom-arguments_fail.png)
 

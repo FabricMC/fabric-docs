@@ -17,6 +17,8 @@ resources:
   https://dexman545.github.io/outlet-database/floaderValidator: Fabric Loader Werkzeug zum Vergleich von Versionen
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Range] } } -->
+
 Die Datei `fabric.mod.json` ist eine Metadatendatei, die vom Fabric Loader zum Laden von Mods verwendet wird. Die Datei muss im Stammverzeichnis der JAR abgelegt werden, damit der Mod geladen wird.
 
 Eine vordefinierte `fabric.mod.json`-Datei ist im Vorlagen-Mod enthalten oder kann [mit Fabric Loom generiert werden](../loom/tasks#fabric-mod-json).
@@ -203,7 +205,7 @@ Wenn du Java nicht verwendest, solltest du die Dokumentation des Sprachadapters 
 
 ### Provides {#provides}
 
-- **`provides`**： Ein Array an Mod-IDs, die als Aliase für den Mod dienen. Der Fabric Loader behandelt diese IDs so, als ob die entsprechenden Mods vorhanden wären. Wenn ein anderer Mod eines davon verwendet, wird er nicht geladen.
+- **`provides`**: Ein Array an Mod-IDs, die als Aliase für den Mod dienen. Der Fabric Loader behandelt diese IDs so, als ob die entsprechenden Mods vorhanden wären. Wenn ein anderer Mod eines davon verwendet, wird er nicht geladen.
 
 ```json
 "provides": [

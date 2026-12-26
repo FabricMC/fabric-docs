@@ -17,6 +17,8 @@ resources:
   https://dexman545.github.io/outlet-database/floaderValidator: Fabric Loader 版本比较工具
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Range] } } -->
+
 `fabric.mod.json` 文件是 Fabric Loader 加载模组时使用的元数据文件。它必须放置在 JAR 包的根目录下，模组才能被正常加载。
 
 模组模板中包含了一个预定义的 `fabric.mod.json` 文件，你也可以[通过 Fabric Loom 生成](../loom/tasks#fabric-mod-json)它。
@@ -200,7 +202,7 @@ Fabric Loader 提供了这三个主要入口点，但其他模组也可以提供
 
 ### 提供 {#provides}
 
-- **`provides`**：作为该模组别名的模组 ID 数组。 Fabric Loader 将视这些 ID 所对应的模组已经存在。如果有其他模组使用了其中之一，该模组将不会被加载。
+- **`provides`**：将作为该模组别名的模组ID数组。 Fabric Loader 将视这些 ID 所对应的模组已经存在。如果有其他模组使用了其中之一，该模组将不会被加载。
 
 ```json
 "provides": [

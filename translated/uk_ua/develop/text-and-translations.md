@@ -8,7 +8,7 @@ resources:
   https://docs.neoforged.net/docs/resources/client/i18n/: I18n і L10n — Документація NeoForge (крім генерації даних)
 ---
 
-<!-- markdownlint-configure-file { MD033: { allowed_elements: [br, ColorSwatch, u] } } -->
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [br, ColorSwatch, u] } } -->
 
 Щоразу, коли Minecraft промальовує текст у грі, він, ймовірно, визначається за допомогою об’єкта `Component`.
 Цей настроюваний тип використовується замість `String`, щоб уможливити розширене форматування, включаючи кольори, жирність, обфускацію та події натискання. Вони також забезпечують легкий доступ до системи перекладу, що полегшує переклад будь-якого елемента інтерфейсу різними мовами.

@@ -2,6 +2,7 @@
 title: 命令建议
 description: 学习如何向用户建议命令参数的值。
 authors:
+  - cassiancc
   - IMB11
 ---
 
@@ -23,16 +24,14 @@ Minecraft 有个强大的命令建议系统，用在很多地方，例如 `/give
 
 你可以使用一些内置的建议提供器：
 
-| 建议提供器                                     | 描述           |
-| ----------------------------------------- | ------------ |
-| `SuggestionProviders.SUMMONABLE_ENTITIES` | 建议所有可召唤的实体。  |
-| `SuggestionProviders.AVAILABLE_SOUNDS`    | 建议所有可播放的声音。  |
-| `LootCommand.SUGGESTION_PROVIDER`         | 建议所有可用的战利品表。 |
-| `SuggestionProviders.ALL_BIOMES`          | 建议所有可用的生物群系。 |
+| 建议提供器                            | 描述          |
+| -------------------------------- | ----------- |
+| `SuggestSummonableEntities.TYPE` | 建议所有可召唤的实体。 |
+| `SuggestAvailableSounds.TYPE`    | 建议所有可播放的声音。 |
 
 ## 创建自定义的建议提供器{#creating-a-custom-suggestion-provider}
 
-如果内置的建议提供器无法满足你的需要，可以创建自己的建议提供器。为此，需要创建一个实现 `SuggestionProvider` 接口的类，并重写 `getSuggestions` 方法。
+如果内置的建议提供器无法满足你的需要，可以创建自己的建议提供器。为此，我们将使用 `SuggestionProviders.serverOnly` 创建一个使用服务器数据来建议参数的方法。
 
 对此示例，我们需要制作一个建议提供器，建议所有在服务器上的玩家的名称。
 

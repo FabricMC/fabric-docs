@@ -9,13 +9,19 @@ Minecraft hat eine große Auswahl an Sounds, aus denen du wählen kannst. Schau 
 
 ## Sounds in deinem Mod verwenden {#using-sounds}
 
+::: important
+
 Stelle sicher, dass du die Methode `playSound()` auf der logischen Serverseite ausführst, wenn du Sounds verwendest!
 
-In diesem Beispiel wird die Methode `interactLivingEntity()` und `useOn()` für ein benutzerdefiniertes interaktives Item verwendet, um einen "platzierenden Kupferblock" und einen Plünderer-Sound abzuspielen.
+:::
+
+In diesem Beispiel spielt die Methode `interactLivingEntity()` für ein benutzerdefiniertes interaktives Item einen Plünderer-Sound ab:
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#interact
 
-Die Methode `playSound()` wird mit dem `LivingEntity` Objekt verwendet. Nur das SoundEvent, die Lautstärke und die Tonhöhe müssen angegeben werden. Du kannst auch die Methode `playSound()` aus der Levelinstanz verwenden werden, um mehr Möglichkeiten bei der Parameterauswahl zu haben.
+Beachte, wie `playSound()` für eine Instanz von `LivingEntity` aufgerufen wurde.
+
+In diesem anderen Beispiel ruft `useOn()`, um den Sound "Platzieren eines Kupferblock" abzuspielen, die Methode `playSound()` auf der Level-Instanz selbst auf und übergibt dabei einige Argumente mehr als zuvor. Da dieser Sound Teil eines [Block-Sound-Sets](https://minecraft.wiki/w/Block_sound_set_definition) ist, überprüfen wir vor der Wiedergabe dessen Existenz.
 
 <<< @/reference/latest/src/main/java/com/example/docs/item/custom/CustomSoundItem.java#use_on
 

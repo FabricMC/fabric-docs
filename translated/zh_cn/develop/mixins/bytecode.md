@@ -9,6 +9,8 @@ resources:
   https://en.wikipedia.org/wiki/List_of_JVM_bytecode_instructions: JVM 字节码指令列表 - 维基百科（英文）
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [init] } } -->
+
 mixin 是在 Java 字节码上操作的，所以要理解 mixin 需要对字节码有所了解。
 
 要了解如何在你的 IDE 中查看一个类的字节码，请查询[技巧和提示](../getting-started/tips-and-tricks)页面的“查看字节码”一节。
@@ -476,11 +478,7 @@ LVT 槽位 0 包含 `level`。不包含 `this`，因为方法是静态的。
 
 从 LVT 槽位 0（`level`）加载变量，将其值推入操作数栈。
 
-<!-- markdownlint-disable no-inline-html -->
-
 == invokespecial <init>
-
-<!-- markdownlint-enable no-inline-html -->
 
 | 索引 | 局部变量表   | 操作数栈      |
 | -- | ------- | --------- |

@@ -23,7 +23,7 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 ## 可重写事件 {#overridable-events}
 
-`Item` 类有许多方法可以被重写，从而为物品添加额外的功能。
+幸运的是，`Item` 类中有许多可以重写的方法，用于为你的物品添加额外功能。
 
 ::: info
 

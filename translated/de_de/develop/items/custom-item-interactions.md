@@ -23,7 +23,7 @@ InteractionResult.SUCCESS.heldItemTransformedTo().success(heldStack);
 
 ## Überschreibbare Events {#overridable-events}
 
-Glücklicherweise verfügt die Klasse Item über viele Methoden, die überschrieben werden können, um zusätzliche Funktionen zu deinen Items hinzuzufügen.
+Glücklicherweise verfügt die Item-Klasse über viele Methoden, die überschrieben werden können, um zusätzliche Funktionen zu deinen Items hinzuzufügen.
 
 ::: info
 

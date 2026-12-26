@@ -3,13 +3,15 @@ title: Інструкції щодо внеску
 description: Інструкції щодо внесків до документації Fabric.
 ---
 
-Цей сайт використовує [VitePress](https://vitepress.dev/) для створення статичного HTML з різних файлів Markdown. Ви повинні ознайомитися з розширеннями [Markdown, які підтримує VitePress](https://vitepress.dev/guide/markdown#features).
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
 
-Ви можете зробити свій внесок у розвиток цього сайту трьома способами:
+Ця сторінка використовує [VitePress](https://vitepress.dev/) для створення статичного HTML з різних файлів Markdown. Ви повинні ознайомитися з розширеннями [Markdown, які підтримує VitePress](https://vitepress.dev/guide/markdown#features).
+
+Ви можете зробити свій внесок у розвиток цієї сторінки трьома способами:
 
 - [Переклад документації](#translating-documentation)
-- [Доповнення вмісту](#contributing-content)
-- [Доповнення фреймворку](#contributing-framework)
+- [Додатковий уміст](#contributing-content)
+- [Додатковий каркас](#contributing-framework)
 
 Усі внески мають відповідати нашим [правилам стилю](#style-guidelines).
 
@@ -19,7 +21,7 @@ description: Інструкції щодо внесків до документ�
 
 <!-- markdownlint-disable titlecase-rule -->
 
-## <Badge type="tip">new-content</Badge> Доповнення вмісту {#contributing-content}
+## <Badge type="tip">new-content</Badge> Додатковий вміст {#contributing-content}
 
 <!-- markdownlint-enable titlecase-rule -->
 
@@ -33,14 +35,14 @@ description: Інструкції щодо внесків до документ�
 4. <Badge type="tip">stage:cleanup</Badge> — граматика, лінтування…
 5. <Badge type="tip">stage:ready</Badge>: — готово до об’єднання!
 
-Весь вміст має відповідати нашим [правилам стилю](#style-guidelines).
+Весь уміст має відповідати нашим [правилам стилю](#style-guidelines).
 
 ### 1. Підготуйте свої зміни {#1-prepare-your-changes}
 
 Ця сторінка має відкритий код у репозиторії GitHub, що означає, що ми покладаємося на потік GitHub:
 
 1. [Форк репозиторію GitHub](https://github.com/FabricMC/fabric-docs/fork)
-2. Створіть нову гілку у вашому форку
+2. Створіть нову гілку вашого форка
 3. Унесіть зміни в цю гілку
 4. Відкрийте запит на зміни в початковому репозиторії
 
@@ -48,7 +50,7 @@ description: Інструкції щодо внесків до документ�
 
 Ви можете вносити зміни за допомогою вебінтерфейсу на GitHub або розробляти та переглядати сторінку локально.
 
-#### Клонування вашого форку {#clone-your-fork}
+#### Клонування вашого форка {#clone-your-fork}
 
 Якщо ви хочете розробляти локально, вам потрібно буде встановити [Git](https://git-scm.com/).
 
@@ -129,7 +131,7 @@ git push
 
 - Виправлення будь-яких граматичних проблем за допомогою [LanguageTool](https://languagetool.org/)
 - Лінтування всіх файлів Markdown за допомогою [`markdownlint`](https://github.com/DavidAnson/markdownlint)
-- Форматування всього коду Java за допомогою [Checkstyle](https://checkstyle.sourceforge.io/)
+- Форматування усього коду Java за допомогою [Checkstyle](https://checkstyle.sourceforge.io/)
 - Інші різноманітні виправлення та покращення
 
 ## <Badge type="tip">framework</Badge> — Доповнення фреймворку {#contributing-framework}

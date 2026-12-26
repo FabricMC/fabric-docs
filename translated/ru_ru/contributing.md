@@ -3,6 +3,8 @@ title: Руководство по внесению вклада
 description: Руководство по внесению вклада в документацию Fabric
 ---
 
+<!-- markdownlint-configure-file { no-inline-html: { allowed_elements: [Badge] } } -->
+
 Этот сайт использует [VitePress](https://vitepress.dev/) для генерации статического HTML-кода из различных Markdown-файлов. Вы можете ознакомиться с Markdown-расширениями для VitePress [здесь](https://vitepress.dev/guide/markdown#features).
 
 Есть три пути для внесения своего вклада для сайта:

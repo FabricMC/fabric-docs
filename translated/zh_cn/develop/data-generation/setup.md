@@ -36,7 +36,7 @@ authors-nogithub:
 
 ### 手动 {#manually-enabling-data-generation}
 
-首先，我们需要在 `build.gradle` 文件中启用 datagen。
+首先，我们需要在 `build.gradle` 文件中启用 datagen。请确保将 `example-mod` 替换为你的模组 ID。
 
 <<< @/reference/build.gradle#datagen_setup_configure
 

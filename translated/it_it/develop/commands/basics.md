@@ -107,7 +107,7 @@ Se vuoi, puoi anche assicurarti che un comando venga registrato solo sotto circo
 
 ### Requisiti dei Comandi {#command-requirements}
 
-Immagina di avere un comando e vuoi che solo i moderatori lo possano eseguire. Questo è dove il metodo `requires()` entra in gioco. Il metodo `requires()` ha un solo argomento `Predicate<S>` che fornirà una `CommandSourceStack` con cui testare e determinare se la `CommandSource` può eseguire il comando.
+Immagina di avere un comando e vuoi che solo i moderatori lo possano eseguire. Questo è dove il metodo `requires()` entra in gioco. Il metodo `requires()` ha un solo argomento `PermissionProviderCheck` che usa una `CommandSourceStack` per testare e determinare se la `CommandSource` può eseguire il comando. Come esempio vanilla, vedi `Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#required_command{3}
 
@@ -164,6 +164,8 @@ Brigadier [reinderizzerà soltanto i nodi di comandi contenenti parametri](https
 - Controlla il metodo `sendSuccess()` - Potresti aver dimenticato di fornire un valore booleano come secondo argomento. Ricordati anche che, da Minecraft 1.20, il primo parametro è `Supplier<Component>` anziché `Component`.
 
 - Un Command dovrebbe restituire un intero - Quando registri comandi, il metodo `executes()` accetta un oggetto `Command`, che è solitamente una lambda. La lambda dovrebbe restituire un intero, anziché altri tipi.
+
+- Assicurati che i tipi degli argomenti estendano `StringRepresentableArgument` e siano registrati in `BuiltInRegistries#COMMAND_ARGUMENT_TYPE`, che i controlli dei permessi implementino `PermissionProviderCheck`, non soltanto `Predicate`, e che i suggerimenti implementino `SerializableCustomSuggestion` e siano registrati in `BuiltInRegistries.COMMAND_SUGGESTION_TYPE`. In alternativa, i suggerimenti lato server esclusivi useranno `SuggestionProviders.serverOnly`.
 
 ### Posso Registrare Comandi al Runtime? {#can-i-register-commands-at-runtime}
 

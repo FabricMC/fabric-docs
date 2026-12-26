@@ -35,7 +35,7 @@ Ripeto, la maggior parte delle DAW (Workstation Audio Digitali) moderne dovrebbe
 
 Il [suono da cui partiamo](https://freesound.org/people/el-bee/sounds/644881/) proverrà da un motore.
 
-![Original engine sound](/assets/develop/sounds/dynamic-sounds/step_0.wav)
+![Suono originale del motore](/assets/develop/sounds/dynamic-sounds/step_0.wav)
 
 Carichiamo il file nella DAW che abbiamo scelto.
 
@@ -80,11 +80,11 @@ Confrontiamo il file originale con la versione ritoccata.
 
 Nel suono originale puoi distinguere un segnale acustico proveniente forse da un elemento elettrico del motore.
 
-![Engine sound with a humming and beeping](/assets/develop/sounds/dynamic-sounds/step_5_first.ogg)
+![Suono del motore con ronzio e beep](/assets/develop/sounds/dynamic-sounds/step_5_first.ogg)
 
 Con il filtro EQ siamo riusciti a toglierlo quasi del tutto. Sicuramente è più piacevole da sentire.
 
-![Engine sound after the EQ filter](/assets/develop/sounds/dynamic-sounds/step_5_second.ogg)
+![Suono del motore dopo il filtro equalizzatore](/assets/develop/sounds/dynamic-sounds/step_5_second.ogg)
 
 ### Fare in Modo che Vada in Loop {#making-it-loop}
 
@@ -108,7 +108,7 @@ Se non sei certo di come farlo, controlla la pagina [Creare Suoni Personalizzati
 
 Ciò che abbiamo chiamato `ENGINE_LOOP` è il suono in loop del motore completato per il `SoundEvent`.
 
-![Finished looping engine sound](/assets/develop/sounds/dynamic-sounds/step_8.ogg)
+![Suono del motore, completato e ripetibile in loop](/assets/develop/sounds/dynamic-sounds/step_8.ogg)
 
 ## Usare una `SoundInstance` {#using-a-soundinstance}
 
@@ -341,7 +341,7 @@ Per usare questo sistema sonoro, basta sfruttare i metodi di `DynamicSoundManage
 
 Il prodotto finale può regolare il proprio volume in base alla fase di suono, per rendere fluide le transizioni, e cambiare il tono in base a un valore di stress che proviene dalla fonte sonora.
 
-![BlockEntity Motore con cambiamenti dinamici del suono](/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm)
+![Entità complessa del motore con cambiamenti dinamici di suono](/assets/develop/sounds/dynamic-sounds/engine-block-sound.webm)
 
 Potresti anche volendo aggiungere un altro valore alla tua fonte sonora, che tiene traccia di un valore "surriscaldamento", e fare in modo che una `SoundInstance` di un fischio/sibilo aumenti lentamente se il valore è sopra a 0; o ancora aggiungere una nuova interfaccia alla tua `SoundInstance` dinamica personalizzata, che assegni un valore di priorità ai tipi di suono, e permette di scegliere quale suono riprodurre se questi vanno in conflitto tra loro.
 

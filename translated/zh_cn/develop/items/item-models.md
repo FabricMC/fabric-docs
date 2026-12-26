@@ -147,7 +147,9 @@ resources:
 3. `<texture_variable>`：_字符串_。创建一个变量并分配一个纹理。稍后可以使用 `#` 前缀引用（例如 `"top": "namespace:path"` ⇒ `#top`）。
 
 :::warning 重要
+
 仅当 `parent` 设为 `item/generated` 时 `<layerN>` 才有效！
+
 :::
 
 ### GUI 光照 {#gui-light}
