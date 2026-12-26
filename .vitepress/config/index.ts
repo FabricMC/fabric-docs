@@ -1,4 +1,5 @@
 import defineVersionedConfig from "@fabricmc/vitepress-versioning-plugin";
+import classtweaker from "classtweaker-tmgrammar/grammars/classtweaker.tmLanguage.json" with { type: "json" };
 // @ts-expect-error
 import transclusionsPlugin from "markdown-it-vuepress-code-snippet-enhanced";
 import fs from "node:fs";
@@ -85,10 +86,11 @@ export default defineVersionedConfig(
       footnote: false,
       gfmAlerts: false,
       image: { lazyLoad: true },
-      languageAlias: { classtweaker: "text", gradle: "groovy" },
+      languageAlias: { gradle: "groovy" },
       languages: [
-        { ...(bytecode as any), name: "bytecode" },
-        { ...(mcfunction as any), name: "mcfunction" },
+        { ...bytecode, name: "bytecode" },
+        { ...classtweaker, name: "classtweaker", aliases: ["accesswidener"] },
+        { ...mcfunction, name: "mcfunction" },
       ],
       lineNumbers: true,
       shikiSetup: async (shiki) => {
