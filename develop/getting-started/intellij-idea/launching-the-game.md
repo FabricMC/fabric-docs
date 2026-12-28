@@ -49,34 +49,34 @@ You're still quite limited though:
 
 However, by using the [JetBrains Runtime](https://github.com/JetBrains/JetBrainsRuntime), you are able to circumvent most of the limitations, and even add or remove classes and methods. This should allow most changes to take effect without restarting the game.
 
-Don't forget to add the following to the VM Arguments option in your Minecraft run configuration:
+Add the following to your build script, then sync your Gradle changes to add the VM argument to the run configuration:
 
 ```text:no-line-numbers
--XX:+AllowEnhancedClassRedefinition
+loom {
+  runs {
+    client {
+      jvmArguments.add("-XX:+AllowEnhancedClassRedefinition")
+    }
+  }
+}
 ```
 
 ## Hotswapping Mixins {#hotswapping-mixins}
 
 If you're using Mixins, you can hotswap your Mixin classes without restarting the game. This is useful for quickly testing changes to your Mixins.
 
-You will need to install the Mixin Java agent for this to work though.
+You will need to add the Mixin Java agent to the run configuration for this to work. Fabric Loom 1.20 and newer has a convenient way to do this.
 
-### 1. Locate the Mixin Library Jar {#1-locate-the-mixin-library-jar}
-
-In IntelliJ IDEA, you can find the mixin library jar in the "External Libraries" section of the "Project" section:
-
-![Mixin Library](/assets/develop/getting-started/mixin-library.png)
-
-You will need to copy the jar's "Absolute Path" for the next step.
-
-### 2. Add the `-javaagent` VM Argument {#2-add-the--javaagent-vm-argument}
-
-In your "Minecraft Client" and or "Minecraft Server" run configuration, add the following to the VM Arguments option:
+For example, to add the Mixin Java agent to the client run configuration:
 
 ```text:no-line-numbers
--javaagent:"path to mixin library jar here"
+loom {
+  runs {
+    client {
+      mixinAgent.set(true)
+    }
+  }
+}
 ```
 
-![VM Arguments Screenshot](/assets/develop/getting-started/vm-arguments.png)
-
-Now, you should be able to modify the contents of your mixin methods during debugging and have the changes take effect without restarting the game.
+Don't forget to sync your Gradle changes.
