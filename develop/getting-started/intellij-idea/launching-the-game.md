@@ -54,12 +54,14 @@ loom {
   }
 }
 ```
+
 Some common arguments:
-| Argument                              | Description                                                                                   |
-| ------------------------------------- | --------------------------------------------------------------------------------------------- |
-| `-Xmx<size>`                          | Sets the maximum heap size                                             |
-| `-Dfabric.log.level=debug`            | Enables debug-level logging.Loader.                                               |
-| `-Dmixin.debug.export=true`           | Exports Mixin-transformed classes to the `.mixin.out` directory               |
+
+| Argument                              | Description                                                       |
+| ------------------------------------- | ----------------------------------------------------------------- |
+| `-Xmx<size>`                          | Sets the maximum heap size.                                       |
+| `-Dfabric.log.level=debug`            | Enables debug-level logging from Fabric Loader.                   |
+| `-Dmixin.debug.export=true`           | Exports Mixin-transformed classes to the `.mixin.out` directory.  |
 | `-XX:+AllowEnhancedClassRedefinition` | Allows adding or removing classes and methods during hotswapping. |
 
 ### Program Arguments {#program-arguments}
@@ -79,7 +81,9 @@ loom {
   }
 }
 ```
-Some common argumets:
+
+Some common arguments:
+
 | Argument                           | Description                                        |
 | ---------------------------------- | -------------------------------------------------- |
 | `--username <name>`                | Sets the player's username.                        |
