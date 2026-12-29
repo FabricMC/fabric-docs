@@ -57,11 +57,11 @@ loom {
 
 Some common arguments:
 
-| Argument                              | Description                                                       |
-| ------------------------------------- | ----------------------------------------------------------------- |
-| `-Xmx<size>`                          | Sets the maximum heap size.                                       |
-| `-Dfabric.log.level=debug`            | Enables debug-level logging from Fabric Loader.                   |
-| `-Dmixin.debug.export=true`           | Exports Mixin-transformed classes to the `.mixin.out` directory.  |
+| Argument                    | Description                                                      |
+| --------------------------- | ---------------------------------------------------------------- |
+| `-Xmx<size>`                | Sets the maximum heap size.                                      |
+| `-Dfabric.log.level=debug`  | Enables debug-level logging from Fabric Loader.                  |
+| `-Dmixin.debug.export=true` | Exports Mixin-transformed classes to the `.mixin.out` directory. |
 
 ### Program Arguments {#program-arguments}
 
