@@ -62,7 +62,6 @@ Some common arguments:
 | `-Xmx<size>`                          | Sets the maximum heap size.                                       |
 | `-Dfabric.log.level=debug`            | Enables debug-level logging from Fabric Loader.                   |
 | `-Dmixin.debug.export=true`           | Exports Mixin-transformed classes to the `.mixin.out` directory.  |
-| `-XX:+AllowEnhancedClassRedefinition` | Allows adding or removing classes and methods during hotswapping. |
 
 ### Program Arguments {#program-arguments}
 
