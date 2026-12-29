@@ -37,6 +37,58 @@ If you're using the command line, you can use the following Gradle commands to s
 
 The only problem with this approach is that you can't easily debug your code. If you want to debug your code, you'll need to use the launch profiles in IntelliJ IDEA or via your IDE's Gradle integration.
 
+## Configuring Run Arguments {#configuring-run-arguments}
+
+The run configurations used by IntelliJ IDEA are generated from your build script. You can customize them by adding JVM and program arguments in the `runs` block of your `build.gradle`, then syncing your Gradle changes.
+
+### JVM Arguments {#jvm-arguments}
+
+JVM arguments are passed to the Java runtime that runs Minecraft. They control things such as memory allocation, logging, and JVM behavior:
+
+```groovy:no-line-numbers
+loom {
+  runs {
+    client {
+      jvmArguments.add("-Dfabric.log.level=debug")
+    }
+  }
+}
+```
+Some common arguments:
+| Argument                              | Description                                                                                   |
+| ------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `-Xmx<size>`                          | Sets the maximum heap size                                             |
+| `-Dfabric.log.level=debug`            | Enables debug-level logging.Loader.                                               |
+| `-Dmixin.debug.export=true`           | Exports Mixin-transformed classes to the `.mixin.out` directory               |
+| `-XX:+AllowEnhancedClassRedefinition` | Allows adding or removing classes and methods during hotswapping. |
+
+### Program Arguments {#program-arguments}
+
+Program arguments are passed to the game itself. They control things such as the player's identity and which world or server to open:
+
+```groovy:no-line-numbers
+loom {
+  runs {
+    client {
+      programArguments.addAll(
+        "--username", "Player",
+        "--uuid", "00000000-0000-0000-0000-000000000000",
+        "--quickPlaySingleplayer", "MyWorld"
+      )
+    }
+  }
+}
+```
+Some common argumets:
+| Argument                           | Description                                        |
+| ---------------------------------- | -------------------------------------------------- |
+| `--username <name>`                | Sets the player's username.                        |
+| `--uuid <uuid>`                    | Sets the player's UUID.                            |
+| `--quickPlaySingleplayer <world>`  | Loads the specified singleplayer world on startup. |
+| `--quickPlayMultiplayer <address>` | Joins the specified multiplayer server on startup. |
+
+See [Minecraft's client arguments](https://minecraft.wiki/w/Java_Edition_client_command_line_arguments#Game_arguments) for a full list of program arguments.
+
 ## Hotswapping Classes {#hotswapping-classes}
 
 When you run the game in debug mode, you can hotswap your classes without restarting the game. This is useful for quickly testing changes to your code.
@@ -51,7 +103,7 @@ However, by using the [JetBrains Runtime](https://github.com/JetBrains/JetBrains
 
 Add the following to your build script, then sync your Gradle changes to add the VM argument to the run configuration:
 
-```text:no-line-numbers
+```groovy:no-line-numbers
 loom {
   runs {
     client {
@@ -69,11 +121,11 @@ You will need to add the Mixin Java agent to the run configuration for this to w
 
 For example, to add the Mixin Java agent to the client run configuration:
 
-```text:no-line-numbers
+```groovy:no-line-numbers
 loom {
   runs {
     client {
-      mixinAgent.set(true)
+      mixinAgent = true
     }
   }
 }
