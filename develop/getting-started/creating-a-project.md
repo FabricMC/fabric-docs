@@ -2,6 +2,7 @@
 title: Creating a Project
 description: A step-by-step guide on how to create a new mod project using the Fabric template mod generator.
 authors:
+  - beizilaoshi
   - Cactooz
   - evelynmeowww
   - IMB11
@@ -92,3 +93,7 @@ Once the project has been imported, you should modify the project's details to m
 - Make sure to update the versions of Minecraft, the mappings, the Loader and the Loom - all of which can be queried through the [Develop site](https://fabricmc.net/develop/) - to match the versions you wish to target.
 
 You can then change the package name and the mod's main class to match your mod's details.
+
+## Using the Fabric CLI {#using-the-fabric-cli}
+
+For advanced users who frequently create mods, the [Fabric CLI](https://fabricmc.net/develop/cli/) can also generate a mod project from the terminal. If you are new to Fabric, we recommend using the Fabric Template Mod Generator above.
