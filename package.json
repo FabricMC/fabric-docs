@@ -26,6 +26,7 @@
     "@iconify-json/material-icon-theme": "1.2.78",
     "@iconify-json/simple-icons": "1.2.106",
     "@types/node": "24.19.4",
+    "classtweaker-tmgrammar": "1.0.2",
     "gray-matter": "4.0.3",
     "markdown-it-vuepress-code-snippet-enhanced": "github:IMB11/md-it-enhanced-snippets#dfb9fa25527b2f772d50ca37ae526484c890b8ae",
     "markdownlint-cli2": "0.24.2",
