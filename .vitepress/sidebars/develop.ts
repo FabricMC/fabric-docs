@@ -176,6 +176,7 @@ export default {
             "/advancements",
             "/enchantments",
             "/loot-tables",
+            "/painting-variant",
             "/recipes",
             "/tags",
             {
