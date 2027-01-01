@@ -3,6 +3,7 @@ title: Creating a Project
 description: A step-by-step guide on how to create a new mod project using the Fabric template mod generator.
 authors:
   - Cactooz
+  - CelDaemon
   - evelynmeowww
   - IMB11
   - Thomas1034
@@ -87,7 +88,7 @@ For more information, please check out the [Setting Up Your IDE](./setting-up) p
 
 Once the project has been imported, you should modify the project's details to match your mod's details:
 
-- Modify the project's `gradle.properties` file to change the `maven_group` and `archive_base_name` properties to match your mod's details.
+- Modify the project's `gradle.properties` file to change the `group` property to match your mod's maven group.
 - Modify the `fabric.mod.json` file to change the `id`, `name`, and `description` properties to match your mod's details.
 - Make sure to update the versions of Minecraft, the mappings, the Loader and the Loom - all of which can be queried through the [Develop site](https://fabricmc.net/develop/) - to match the versions you wish to target.
 
