@@ -2,6 +2,7 @@
 title: Automatisiertes Testen
 description: Ein Leitfaden zum Schreiben von automatisierten Tests mit Fabric Loader JUnit.
 authors:
+  - Earthcomputer
   - kevinthegreat1
 ---
 
@@ -86,6 +87,12 @@ Füge dies, unterhalb des Schrittes `./gradlew build`, zu deiner Datei `.github/
       **/build/test-results/
 ```
 
+### Mixins überprüfen {#auditing-mixins}
+
+Mixins können in einem Unit-Test überprüft werden, sodass du sicherstellen kannst, dass alle deine Mixins angewendet werden, ohne das Spiel starten zu müssen. Dazu wird [Fabric Loader JUnit](#setting-up-fabric-loader-junit) benötigt.
+
+<<< @/reference/latest/src/test/java/com/example/MixinApplyTest.java#mixin_apply_test
+
 ## Spiel-Tests {#game-tests}
 
 Minecraft bietet ein Test-Framework für das Testen serverseitiger Funktionen. Fabric bietet zusätzlich Client-Spiel-Tests zum Testen clientseitiger Funktionen, ähnlich einem Ende-zu-Ende-Test.
@@ -128,6 +135,12 @@ Du kannst jetzt Server- und Client-Tests im Verzeichnis `src/gametest/java` erst
 
 Für weitere Informationen siehe die entsprechenden Javadocs in der Fabric API.
 
+::: warning
+
+Bei einem Client-Spieltest werden Aktionen auf dem Client, wie beispielsweise Benutzereingaben wie das Betätigen eines Hebels im Spiel, unter Umständen nicht sofort auf dem Server erfasst und umgekehrt werden Aktionen auf dem Server, wie beispielsweise das Platzieren eines Blocks, möglicherweise nicht sofort auf dem Client erfasst. Verwende `TestServerConnection.waitForServerboundPackets` und `TestServerConnection.waitForClientboundPackets`, um die Verzögerung zu berücksichtigen, die durch das Senden von Paketen zwischen Client und Server entsteht. Darüber hinaus benötigst du möglicherweise zusätzliche Aufrufe von `waitTick`, wenn Änderungen gebündelt werden.
+
+:::
+
 ### Spieltests ausführen {#running-game-tests}
 
 Server-Spieltests werden automatisch mit dem `build` Gradle Task ausgeführt. Du kannst Client Spiel-Tests mit dem `runClientGameTest` Gradle Task ausführen.
@@ -135,12 +148,6 @@ Server-Spieltests werden automatisch mit dem `build` Gradle Task ausgeführt. Du
 ### Spieltests bei GitHub Actions ausführen {#run-game-tests-on-github-actions}
 
 Bestehende GitHub Action-Workflows, die `build` verwenden, führen automatisch die Server-Spieltests durch. Um Client-Spieltests mit GitHub Actions auszuführen, füge den folgenden Ausschnitt zu deiner `build.gradle`-Datei und den folgenden Job zu deinem Workflow hinzu. Das Gradle-Snippet führt Client-Spieletests mit [Looms Produktionslauf-Aufgaben](./loom/production-run-tasks) durch, und der Job führt die Produktionslauf-Aufgabe in dem CI aus.
-
-::: warning
-
-Derzeit kann der Spieltest aufgrund eines Fehlers im Netzwerksynchronisierer auf GitHub Actions fehlschlagen. Wenn dieser Fehler auftritt, kannst du `-Dfabric.client.gametest.disableNetworkSynchronizer=true` zu den JVM-Argumenten in deiner Deklaration Produktionslauf-Aufgaben hinzufügen.
-
-:::
 
 <<< @/reference/latest/build.gradle#automatic_testing_game_test_2
 

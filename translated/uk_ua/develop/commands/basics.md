@@ -107,7 +107,7 @@ Command<CommandSourceStack> command = context -> {
 
 ### Вимоги до команд {#command-requirements}
 
-Припустімо, у вас є команда, яку ви хочете, щоб її могли виконувати лише модератори. Тут знаходиться метод `requires()` вступає в гру. Метод `requires()` має один аргумент `Predicate<S>`, який забезпечить `CommandSourceStack` для перевірки та визначення, чи може `CommandSource` виконати команду.
+Припустімо, у вас є команда, яку ви хочете, щоб її могли виконувати лише модератори. Тут знаходиться метод `requires()` вступає в гру. Метод `requires()` приймає один аргумент типу `PermissionProviderCheck`, який використовує `CommandSourceStack` для перевірки та визначення того, чи може `CommandSource` виконати команду. Як простий приклад, див. `Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)`.
 
 <<< @/reference/latest/src/main/java/com/example/docs/command/ExampleModCommands.java#required_command{3}
 
@@ -163,6 +163,8 @@ Brigadier [перенаправлятиме лише ноди команди з 
 - Перевірте метод `sendSuccess()` — можливо, ви забули вказати логічне значення як другий аргумент. Також пам’ятайте, що, починаючи з Minecraft 1.20, першим параметром є `Supplier<Component>` замість `Component`.
 
 - Команда має повертати ціле число. Під час реєстрації команд метод `executes()` приймає об’єкт `Command`, який зазвичай є лямбда. Лямбда має повертати ціле число замість інших типів.
+
+- Переконайтеся, що ваші типи аргументів успадковують `StringRepresentableArgument` і зареєстровані в `BuiltInRegistries#COMMAND_ARGUMENT_TYPE`, перевірки прав доступу реалізують `PermissionProviderCheck` і не просто `Predicate`, а пропозиції реалізують `SerializableCustomSuggestion` і зареєстровані в `BuiltInRegistries.COMMAND_SUGGESTION_TYPE`. Як варіант, для пропозицій, доступних лише на сервері, можна використовувати `SuggestionProviders.serverOnly`.
 
 ### Чи можу я зареєструвати команди під час виконання? {#can-i-register-commands-at-runtime}
 

@@ -2,6 +2,7 @@
 title: 自动化测试
 description: 使用 Fabric Loader JUnit 写自动化测试的指南。
 authors:
+  - Earthcomputer
   - kevinthegreat1
 ---
 
@@ -86,6 +87,12 @@ authors:
       **/build/test-results/
 ```
 
+### 审计 Mixin {#auditing-mixins}
+
+可以在单元测试中审计 Mixin，让你无需运行游戏即可确保所有 Mixin 均成功应用。这需要[Fabric Loader JUnit](#setting-up-fabric-loader-junit)。
+
+<<< @/reference/latest/src/test/java/com/example/MixinApplyTest.java#mixin_apply_test
+
 ## 游戏测试 {#game-tests}
 
 Minecraft 提供了用于测试服务器端功能的游戏测试框架。 Fabric 还提供客户端游戏测试来测试客户端功能，类似于端到端测试。
@@ -128,6 +135,12 @@ Minecraft 提供了用于测试服务器端功能的游戏测试框架。 Fabric
 
 有关详细信息，请参阅 Fabric API 中的相应 Javadoc。
 
+::: warning
+
+在客户端游戏测试中，客户端上的操作（例如在游戏内拨动拉杆等用户输入）可能不会立即在服务器上被观察到，而服务器上的操作（例如放置方块）也可能不会立即在客户端上被观察到。使用 `TestServerConnection.waitForServerboundPackets` 和 `TestServerConnection.waitForClientboundPackets` 来应对客户端与服务器之间发送数据包所造成的延迟。此外，如果更改是批量处理的，你可能需要额外的 `waitTick`。
+
+:::
+
 ### 运行游戏测试 {#running-game-tests}
 
 服务器游戏测试将通过 Gradle 任务 `build` 自动运行。你可以使用 Gradle 任务 `runClientGameTest` 运行客户端游戏测试。
@@ -135,12 +148,6 @@ Minecraft 提供了用于测试服务器端功能的游戏测试框架。 Fabric
 ### 在 GitHub Actions 上运行游戏测试 {#run-game-tests-on-github-actions}
 
 使用 `build` 的现有 GitHub Action 工作流将自动运行服务器游戏测试。要使用 GitHub Actions 运行客户端游戏测试，请将以下代码片段添加到 `build.gradle` 文件，并将以下作业添加到你的工作流。 Gradle 代码片段将使用 [Loom 的生产运行任务](./loom/production-run-tasks)运行客户端游戏测试，该作业将在 CI 中执行生产运行任务。
-
-::: warning
-
-目前，由于网络同步器出现错误，游戏测试可能会在 GitHub Actions 上失败。如果遇到此错误，你可以在生产运行任务声明中将 `-Dfabric.client.gametest.disableNetworkSynchronizer=true` 添加到 JVM 参数中。
-
-:::
 
 <<< @/reference/latest/build.gradle#automatic_testing_game_test_2
 
