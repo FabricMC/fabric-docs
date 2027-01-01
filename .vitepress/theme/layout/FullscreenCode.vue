@@ -1,10 +1,9 @@
 <script setup lang="ts">
-import { usePreferredReducedMotion } from "@vueuse/core";
+import { useEventListener, usePreferredReducedMotion } from "@vueuse/core";
 import { onContentUpdated, useData } from "vitepress";
 import { VPIcon } from "vitepress/theme";
-import { computed, nextTick, onUnmounted, ref } from "vue";
+import { computed, ref } from "vue";
 import type { ThemeConfig } from "../../types.d.ts";
-import { useIconSpan } from "../composables/iconSpan.ts";
 
 const prefersReducedMotion = usePreferredReducedMotion();
 const data = useData<ThemeConfig>();
@@ -13,43 +12,13 @@ const markdown = computed(() => data.site.value.locales[data.localeIndex.value].
 const options = computed(() => data.theme.value.code);
 const copyOptions = computed(() => markdown.value.codeCopyButton!);
 
-const icon = useIconSpan("lucide:maximize-2");
-
 const dialog = ref<HTMLDialogElement>();
 const originalCopyButton = ref<HTMLButtonElement>();
-
 const originalTabs = ref<HTMLInputElement[]>([]);
-const originalCodeBlocks = ref<HTMLDivElement[]>([]);
 
 const isClosing = ref(false);
 const isWrapped = ref(false);
 const isCopied = ref(false);
-
-const loadCodeBlock = async (originalCodeBlock: HTMLDivElement) => {
-  if (!dialog.value) {
-    return;
-  }
-
-  originalCopyButton.value =
-    originalCodeBlock.querySelector<HTMLButtonElement>("button.copy") || undefined;
-
-  const clonedCodeBlock = originalCodeBlock.cloneNode(true) as HTMLDivElement;
-  clonedCodeBlock.style.viewTransitionName = "code-block-view-transition";
-  clonedCodeBlock.querySelector<HTMLDivElement>("div.line-numbers-wrapper")?.remove();
-  clonedCodeBlock
-    .querySelectorAll<HTMLButtonElement>("button.copy, button.fullscreen")
-    .forEach((b) => b.remove());
-
-  const onViewTransition = () => {
-    dialog.value?.querySelector<HTMLDivElement>("div.slot")?.replaceChildren(clonedCodeBlock);
-  };
-
-  if (prefersReducedMotion.value === "reduce" || !document.startViewTransition) {
-    return onViewTransition();
-  }
-
-  await document.startViewTransition(onViewTransition).ready;
-};
 
 const handleEnterFullscreen = async (originalCodeBlock: HTMLDivElement) => {
   if (!dialog.value) {
@@ -61,12 +30,26 @@ const handleEnterFullscreen = async (originalCodeBlock: HTMLDivElement) => {
     originalTabs.value = [
       ...originalCodeGroup.querySelectorAll<HTMLInputElement>("div.tabs > input[type='radio']"),
     ];
-    originalCodeBlocks.value = [
-      ...originalCodeGroup.querySelectorAll<HTMLDivElement>("div.blocks div[class*='language-']"),
-    ];
   }
 
-  await loadCodeBlock(originalCodeBlock);
+  originalCopyButton.value =
+    originalCodeBlock.querySelector<HTMLButtonElement>("button.copy") || undefined;
+
+  const clonedCodeBlock = originalCodeBlock.cloneNode(true) as HTMLDivElement;
+  clonedCodeBlock.style.viewTransitionName = "code-block-view-transition";
+  clonedCodeBlock.querySelector<HTMLDivElement>("div.line-numbers-wrapper")?.remove();
+  clonedCodeBlock.querySelectorAll<HTMLButtonElement>("button").forEach((b) => b.remove());
+
+  const onViewTransition = () => {
+    dialog.value?.querySelector<HTMLDivElement>("div.slot")?.replaceChildren(clonedCodeBlock);
+  };
+
+  if (prefersReducedMotion.value === "reduce" || !document.startViewTransition) {
+    onViewTransition();
+  } else {
+    await document.startViewTransition(onViewTransition).ready;
+  }
+
   dialog.value.showModal();
   if (document.activeElement instanceof HTMLElement) {
     document.activeElement.blur();
@@ -74,12 +57,16 @@ const handleEnterFullscreen = async (originalCodeBlock: HTMLDivElement) => {
 };
 
 const handleTabChange = (index: number) => {
-  if (!originalTabs.value[index] || !originalCodeBlocks.value[index]) {
+  const tab = originalTabs.value[index];
+  const codeBlock = tab
+    .closest<HTMLDivElement>("div.vp-code-group")
+    ?.querySelectorAll<HTMLDivElement>("div[class*='language-']")[index];
+  if (!codeBlock) {
     return;
   }
 
-  originalTabs.value[index].click();
-  loadCodeBlock(originalCodeBlocks.value[index]);
+  tab.click();
+  handleEnterFullscreen(codeBlock);
 };
 
 const handleCopy = () => {
@@ -112,7 +99,6 @@ const handleExitFullscreen = () => {
     isClosing.value = false;
     originalCopyButton.value = undefined;
     originalTabs.value = [];
-    originalCodeBlocks.value = [];
 
     dialog.value?.close();
     dialog.value?.querySelector<HTMLDivElement>("div.slot")?.replaceChildren();
@@ -125,51 +111,26 @@ const handleExitFullscreen = () => {
   dialog.value.addEventListener("animationend", onAnimationend, { once: true });
 };
 
-onContentUpdated(() =>
-  nextTick(async () => {
-    if (!dialog.value) {
-      return;
-    }
+onContentUpdated(handleExitFullscreen);
 
-    handleExitFullscreen();
+useEventListener("click", (event) => {
+  if (!(event.target instanceof Element)) {
+    return;
+  }
 
-    const codeBlocks = //
-      document.querySelectorAll<HTMLDivElement>("div.vp-doc:not(.slot) div[class*='language-']");
+  const button = event.target.closest<HTMLButtonElement>("button.fullscreen");
+  if (!button) {
+    return;
+  }
 
-    for (const codeBlock of codeBlocks) {
-      const originalCopyButton = codeBlock.querySelector<HTMLButtonElement>("button.copy");
-      if (!originalCopyButton) {
-        continue;
-      }
+  const codeBlock = button.closest<HTMLDivElement>("div[class*='language-']");
+  if (!codeBlock) {
+    return;
+  }
 
-      const enterFullscreenButton =
-        codeBlock.querySelector<HTMLButtonElement>("button.fullscreen")
-        || document.createElement("button");
-      enterFullscreenButton.title = options.value.enterFullscreen;
-      enterFullscreenButton.setAttribute("aria-label", options.value.enterFullscreen);
-      enterFullscreenButton.className = "fullscreen";
-      enterFullscreenButton.innerHTML = icon;
-      enterFullscreenButton.onclick = (event) => {
-        if (!(event.currentTarget instanceof HTMLButtonElement)) {
-          return;
-        }
-
-        event.currentTarget.blur();
-
-        const codeBlock = event.currentTarget.closest<HTMLDivElement>("div[class*='language-']");
-        if (!codeBlock) {
-          return;
-        }
-
-        handleEnterFullscreen(codeBlock);
-      };
-
-      codeBlock.prepend(enterFullscreenButton);
-    }
-  })
-);
-
-onUnmounted(() => dialog.value?.close());
+  button.blur();
+  handleEnterFullscreen(codeBlock);
+});
 </script>
 
 <template>

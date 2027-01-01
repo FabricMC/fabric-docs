@@ -62,11 +62,6 @@ export interface ThemeConfig extends Versioned.ThemeConfig {
 
   code: {
     /**
-     * @default "Full Screen"
-     */
-    enterFullscreen: string;
-
-    /**
      * @default "Exit Full Screen"
      */
     exitFullscreen: string;
