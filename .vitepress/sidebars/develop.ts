@@ -174,6 +174,7 @@ export default {
           items: [
             //
             "/advancements",
+            "/dynamic-registry",
             "/enchantments",
             "/loot-tables",
             "/recipes",
