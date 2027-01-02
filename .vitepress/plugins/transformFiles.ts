@@ -8,7 +8,7 @@ const FILE_PATH_RE = /(?:^<<< *([^[{#\n]+))|(?:^@\[[^\]]*\]\(([^)]*)\))/gm;
 
 export const transformFile = (src: string, id: string) => {
   const { data, content } = matter(src, {});
-  const relativePath = path.relative(AT, id);
+  const relativePath = path.relative(AT, id).replaceAll(path.sep, path.posix.sep);
   const split = relativePath.split("/");
 
   if (split[0] === "versions") {
