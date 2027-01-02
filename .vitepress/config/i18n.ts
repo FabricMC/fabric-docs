@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import * as tinyglobby from "tinyglobby";
 import { ALL_VERSIONS, AT, LATEST_VERSION, LOCALES, OLD_VERSIONS } from "../constants.ts";
 import type { Config, Sidebar, ThemeConfig, Translations } from "../types.d.ts";
@@ -56,7 +57,7 @@ const sidebars = await Promise.all(
       onlyFiles: true,
       absolute: true,
     })
-    .map(async (f) => (await import(f)).default as Sidebar)
+    .map(async (f) => (await import(pathToFileURL(f).href)).default as Sidebar)
 );
 
 const files = new Set(
